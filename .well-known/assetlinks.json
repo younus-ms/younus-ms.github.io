@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.younusms.mishi",
+      "sha256_cert_fingerprints": [
+        "93:A8:C3:6E:D0:A3:87:B3:92:BD:10:DA:1D:E4:57:4D:2D:4D:05:6D:DA:32:00:3B:B4:3A:1B:F0:A3:EE:24:C4"
+      ]
+    }
+  }
+]
