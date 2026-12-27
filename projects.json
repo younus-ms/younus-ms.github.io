@@ -1,5 +1,23 @@
 [
   {
+    "repo": "abacus-lab",
+    "url": "https://github.com/younus-ms/abacus-lab",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "arithmetic",
+      "education",
+      "english",
+      "interactive-lab",
+      "mathematics"
+    ],
+    "nameAr": "مختبر الأباكوس والعد الذهني",
+    "nameEn": "Abacus Lab",
+    "descAr": "مختبر الأباكوس والعد الذهني — ١٠٠ محطة تفاعلية على المعداد: الخرزات تتحرك والقيمة تتغيّر، من أول خرزة للمعداد الذهني والتدريبات الموقوتة. ملف واحد يعمل أوفلاين، عربي وإنجليزي.",
+    "descEn": "Abacus & Mental Arithmetic Lab — 100 interactive abacus stations: real beads, live values, from the first bead to the mental abacus and timed drills. One offline HTML…",
+    "group": "apps"
+  },
+  {
     "repo": "africa-atlas",
     "url": "https://github.com/younus-ms/africa-atlas",
     "language": "JavaScript",
@@ -72,6 +90,24 @@
     "group": "apps"
   },
   {
+    "repo": "ai-ml-lab",
+    "url": "https://github.com/younus-ms/ai-ml-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "artificial-intelligence",
+      "education",
+      "english",
+      "interactive-lab",
+      "machine-learning"
+    ],
+    "nameAr": "مختبر الذكاء الاصطناعي وتعلّم الآلة",
+    "nameEn": "AI / ML Lab",
+    "descAr": "مختبر الذكاء الاصطناعي وتعلّم الآلة — ١٠٠ محطة يتدرّب فيها نموذج حقيقي داخل الصفحة: الخسارة والدقة والأوزان والانتباه تتغيّر أمامك. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "AI / ML / DL Lab — 100 stations where a real model trains inside the page: loss, accuracy, weights and attention move as you change the data. One offline HTML file, Arabic and…",
+    "group": "apps"
+  },
+  {
     "repo": "amis-agricultural-market-data",
     "url": "https://github.com/younus-ms/amis-agricultural-market-data",
     "language": "HTML",
@@ -106,8 +142,8 @@
     "topics": [],
     "nameAr": "نماذج كامل للعربية",
     "nameEn": "CAMeLBERT Arabic NLP models",
-    "descAr": "تطبيق بيانات مفتوحة من ملف واحد (index.html) يعمل بمجرد الضغط عليه، بلا إنترنت ولا مكتبات خارجية. يعرض مفردات العربية وتكراراتها ونتائج نماذج CAMeLBERT الثمانية كما نُشرت، مع 119 تحليلًا مرقّمًا و302…",
-    "descEn": "A single-file open-data app (index.html): double-click it, no internet, no external libraries. It shows Arabic vocabulary and its frequencies, plus the published results of the eight CAMeLBERT models,…",
+    "descAr": "نماذج CAMeLBERT العربية: 119 تحليلًا و302 رقمًا محسوبًا وخمس محاكاة تسأل أي النماذج أكبر؟ وعلى أي بيانات عربية دُرّبت؟",
+    "descEn": "CAMeLBERT Arabic models: 119 analyses, 302 computed figures and five simulations asking which models are largest and which Arabic corpora they were trained on.",
     "group": "data"
   },
   {
@@ -184,7 +220,13 @@
     "repo": "egypt-education-world-bank-api-and-unesco-uis-sdg-4",
     "url": "https://github.com/younus-ms/egypt-education-world-bank-api-and-unesco-uis-sdg-4",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "مؤشرات تعليم مصر",
     "nameEn": "Egypt education indicators",
     "descAr": "مؤشرات تعليم مصر من واجهة البنك الدولي للتنمية وملف اليونسكو للهدف الرابع: 103 تحليلات مرقّمة في أحد عشر قسمًا عن الالتحاق وفجوة النوع.",
@@ -427,8 +469,8 @@
     "topics": [],
     "nameAr": "كتالوجات تغذيات النقل المفتوحة — تحليل ومحاكاة",
     "nameEn": "Open Transit Feed Catalogues",
-    "descAr": "كل رقم فيه محسوب من ملفات خام محفوظة في أرشيف المصدر المرفق، ولا رقم مكتوب بيد.",
-    "descEn": "Open transit-feed catalogues — analysis and simulation",
+    "descAr": "كتالوجات تغذيات النقل: 121 تحليلًا في عشرة أقسام تسأل أي المدن تنشر GTFS فعلًا؟ وأي المشغّلين بلا ترخيص واضح؟",
+    "descEn": "Transit feed catalogues: 121 analyses in ten sections asking which cities actually publish GTFS and how many operators declare no usable licence.",
     "group": "data"
   },
   {
@@ -438,8 +480,8 @@
     "topics": [],
     "nameAr": "خرائط الشارع المفتوحة — مصر",
     "nameEn": "OpenStreetMap Egypt extract",
-    "descAr": "لقطة كاملة من مستخرج OpenStreetMap لمصر من Geofabrik: 21,546,568 نقطة، 2,436,937 خط، 6,912 علاقة، اتحللت كلها واتجمعت على 27 محافظة.",
-    "descEn": "a complete snapshot of the Geofabrik OpenStreetMap extract for Egypt: 21,546,568 nodes, 2,436,937 ways and 6,912 relations, parsed and aggregated onto the 27 governorates.",
+    "descAr": "مستخرج OpenStreetMap لمصر: 21.5 مليون نقطة و2.4 مليون خط، و102 تحليل في 9 أقسام تسأل أين تتكدس الطرق والمباني؟ وأي المحافظات أكثر نقاط اهتمام؟",
+    "descEn": "The OpenStreetMap Egypt extract: 21.5 million nodes and 2.4 million ways, 102 analyses in nine sections asking where roads and buildings cluster and which governorates hold the most points of interest.",
     "group": "data"
   },
   {
@@ -535,8 +577,8 @@
     "topics": [],
     "nameAr": "سميثسونيان — المجموعات المفتوحة",
     "nameEn": "Smithsonian Open Access",
-    "descAr": "لقطة كاملة من بيانات Open Access الرسمية لمؤسسة سميثسونيان: 16,768,964 سجل من 9,472 ملفاً عبر 36 متحفاً وإدارة وأرشيفاً، بتاريخ 26 ديسمبر 2026. مفيش عيّنة ومفيش تقدير: كل رقم عدد حقيقي من السجلات.",
-    "descEn": "a complete snapshot of the Smithsonian Open Access metadata: 16,768,964 records from 9,472 files across 36 museums, departments and archives, scanned on 26 December 2026. Nothing is sampled and nothing is…",
+    "descAr": "سميثسونيان المفتوحة: 16.7 مليون سجل، و100 تحليل في 12 قسمًا تسأل ما الذي تحتفظ به المتاحف الأمريكية عن مصر؟ وكم منها مفتوح الاستخدام؟",
+    "descEn": "Smithsonian Open Access: 16.7 million records, 100 analyses in twelve sections asking what American museums hold about Egypt and how much of it is openly reusable.",
     "group": "data"
   },
   {

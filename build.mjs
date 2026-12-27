@@ -47,6 +47,7 @@ const OVERRIDES = {
   'agent-office-plan': { nameAr: 'خطة عمل Agent Office', nameEn: 'Agent Office Plan' },
   premo: { nameAr: 'PreMo — تجهيز بيانات', nameEn: 'PreMo data preparation' },
   'lab-shield-linux': { nameAr: 'معمل ودرع لينكس', nameEn: 'Lab and Shield Linux' },
+  'ai-ml-lab': { nameEn: 'AI / ML Lab' },
   'camelbert-arabic-nlp-models': { nameAr: 'نماذج كامل للعربية', nameEn: 'CAMeLBERT Arabic NLP models' },
   'masader-arabic-nlp-catalogue': { nameAr: 'كتالوج مسادر', nameEn: 'Masader Arabic NLP catalogue' },
   'egypt-education-world-bank-api-and-unesco-uis-sdg-4': { nameAr: 'مؤشرات تعليم مصر', nameEn: 'Egypt education indicators' },
@@ -159,7 +160,7 @@ function headings(md) {
 /* Take the Arabic part of a heading: "Mishi (مِشية) — gait analysis…" → "مِشية",
  * "Agent Office — مكتب الوكلاء" → "مكتب الوكلاء". */
 function arabicSide(heading) {
-  const parts = heading.split(/\s+[—–-]\s+/);
+  const parts = heading.split(/\s*·\s*|\s+[—–]\s+|\s+-\s+/);
   const arParts = parts.filter(hasAr);
   let s = arParts.length ? arParts.join(' — ') : heading;
   const paren = s.match(/^[^()\u0600-\u06FF]*\(([^)]*[\u0600-\u06FF][^)]*)\)\s*$/);
