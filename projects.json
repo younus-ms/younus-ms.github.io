@@ -1491,6 +1491,17 @@
     "group": "data"
   },
   {
+    "repo": "nasa-nex-gddp-egypt-climate-projections",
+    "url": "https://github.com/younus-ms/nasa-nex-gddp-egypt-climate-projections",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "توقعات المناخ الإقليمية لمصر والجيران",
+    "nameEn": "NASA NEX-GDDP-CMIP6 v2.0",
+    "descAr": "NASA NEX-GDDP: توقعات مناخية إقليمية لمصر والجيران حتى 2100، 118 تحليلاً وتطبيق واحد يعمل بلا إنترنت",
+    "descEn": "NASA NEX-GDDP: regional climate projections for Egypt and its neighbours to 2100, 118 analyses and one fully offline app.",
+    "group": "data"
+  },
+  {
     "repo": "natural-earth-map-data",
     "url": "https://github.com/younus-ms/natural-earth-map-data",
     "language": "HTML",
