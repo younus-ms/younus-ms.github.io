@@ -46,6 +46,25 @@ const OVERRIDES = {
   zenodo: { nameAr: 'مستودع زينودو', nameEn: 'Zenodo' },
   'agent-office-plan': { nameAr: 'خطة عمل Agent Office', nameEn: 'Agent Office Plan' },
   premo: { nameAr: 'PreMo — تجهيز بيانات', nameEn: 'PreMo data preparation' },
+  'lab-shield-linux': { nameAr: 'معمل ودرع لينكس', nameEn: 'Lab and Shield Linux' },
+  'camelbert-arabic-nlp-models': { nameAr: 'نماذج كامل للعربية', nameEn: 'CAMeLBERT Arabic NLP models' },
+  'masader-arabic-nlp-catalogue': { nameAr: 'كتالوج مسادر', nameEn: 'Masader Arabic NLP catalogue' },
+  'egypt-education-world-bank-api-and-unesco-uis-sdg-4': { nameAr: 'مؤشرات تعليم مصر', nameEn: 'Egypt education indicators' },
+  'openstreetmap-egypt-extract-geofabrik': { nameAr: 'خرائط الشارع المفتوحة — مصر', nameEn: 'OpenStreetMap Egypt extract' },
+  'amis-agricultural-market-data': {
+    descAr: 'لقطة من قاعدة بيانات AMIS التي تنشرها الفاو: أربعة محاصيل — القمح والأرز والذرة وفول الصويا — لكل واحد ميزان كامل، و105 تحليلات مرقّمة في 12 قسمًا.',
+    descEn: 'A snapshot of the FAO-published AMIS database: wheat, rice, maize and soybean, each with a full balance sheet, and 105 numbered analyses in 12 sections.',
+  },
+  'masader-arabic-nlp-catalogue': {
+    descAr: 'تحليل كتالوج «مسادر» للبيانات العربية: 1,164 سجلاً ببياناتها الوصفية (اللهجة والشكل والحجم والترخيص والمهام والجهة والسنة)، و101 تحليل في ثمانية أقسام.',
+    descEn: 'An analysis of the Masader catalogue of Arabic datasets: 1,164 records with full metadata (dialect, form, volume, licence, tasks, provider, year), and 101 analyses in eight sections.',
+  },
+  'egypt-education-world-bank-api-and-unesco-uis-sdg-4': {
+    nameAr: 'مؤشرات تعليم مصر',
+    nameEn: 'Egypt education indicators',
+    descAr: 'مؤشرات تعليم مصر من واجهة البنك الدولي للتنمية وملف اليونسكو للهدف الرابع: 103 تحليلات مرقّمة في أحد عشر قسمًا عن الالتحاق وفجوة النوع.',
+    descEn: 'Egypt education indicators from the World Bank development API and the UNESCO SDG 4 profile: 103 numbered analyses on enrolment and the gender gap.',
+  },
 };
 
 /* Groups, in the order they appear on the page. */
@@ -165,11 +184,33 @@ function quoteLines(md) {
   return [...md.matchAll(/^>[ \t]?(.*)$/gm)].map((m) => clean(m[1])).filter((s) => s.length > 8);
 }
 
+/* Lines that are never a description: images, links, tables, headings, bullets
+ * and the bold labels these READMEs use ("**أسئلة يجيبها:**", "**الملف:**"). */
+const NOISE = /^\s*(#|\||!\[|```|<|[-*+]\s)|\]\(|^\s*\*\*[^*]{1,45}[::]\*\*/;
+
 function paragraphs(md) {
   return md
     .split(/\n\s*\n/)
-    .map((p) => clean(p.replace(/^#.*$/gm, '').replace(/^\|.*$/gm, '')))
-    .filter((p) => p.length > 20 && !/^https?:/.test(p) && !p.startsWith('```'));
+    .map((block) =>
+      clean(
+        block
+          .split('\n')
+          .filter((line) => !NOISE.test(line))
+          .join(' '),
+      ),
+    )
+    .filter((p) => p.length > 20 && !/^https?:/.test(p));
+}
+
+/* The first real paragraph of the README's Arabic section ("## العربية",
+ * "## بالعربي", "### إيه ده؟"), where most of these repos say what the app does. */
+function arabicSectionParagraphs(md) {
+  const lines = md.split('\n');
+  const start = lines.findIndex((l) => /^#{1,4}\s*(العربية|بالعربي|العربي|ما هذا|إيه ده|ايه ده)\s*$/.test(l.trim()));
+  if (start === -1) return [];
+  const rest = lines.slice(start + 1);
+  const end = rest.findIndex((l) => /^##\s/.test(l));
+  return paragraphs((end === -1 ? rest : rest.slice(0, end)).join('\n'));
 }
 
 function pick(lines, wantArabic) {
@@ -216,19 +257,41 @@ function projectName(repo, md, overrides) {
 function describe(repo, md, overrides) {
   const fromDesc = splitDescription(repo.description);
   const quotes = quoteLines(md);
+  const arSection = arabicSectionParagraphs(md);
   const paras = paragraphs(md);
-  let ar = overrides.descAr || fromDesc.ar || pick(quotes, true) || pick(paras, true);
+  let ar = overrides.descAr || fromDesc.ar || pick(arSection, true) || pick(quotes, true) || pick(paras, true);
   let en = overrides.descEn || fromDesc.en || pick(quotes, false) || pick(paras, false) || clean(repo.description);
+  /* These READMEs open with the same housekeeping sentence; it says nothing
+   * about what the app analyses, so drop it and keep the specific part. */
+  const stripBoilerplate = (s) => {
+    const ar = s.replace(/^تطبيق واحد[^.\n]{0,160}\.\s*/, '').replace(/^جواه\s+/, '');
+    const en = s.replace(
+      /^One HTML file that opens with a double click, works fully offline,? and holds\s+/i,
+      '',
+    );
+    const en2 = en.replace(/^(an?|the)\s/, (m) => m.toLowerCase());
+    return s === ar ? en2 : ar;
+  };
+  const clamp = (s) => {
+    if (s.length <= 210) return s;
+    const cut = s.slice(0, 205);
+    const at = Math.max(cut.lastIndexOf('.'), cut.lastIndexOf('،'), cut.lastIndexOf(' '));
+    return (at > 120 ? cut.slice(0, at) : cut).replace(/[.،]$/, '') + '…';
+  };
   const tidy = (s) =>
     s
       .replace(/\s*\|+\s*$/, '')
       .replace(/\s+([.،؛:!؟])/g, '$1')
       .replace(/[ \t]+/g, ' ')
       .trim();
-  ar = tidy(ar);
-  en = tidy(en);
+  ar = clamp(tidy(stripBoilerplate(ar)).replace(/\s+[—–]\s+[^\u0600-\u06FF]{6,}$/, ''));
+  en = clamp(tidy(stripBoilerplate(en)));
   return { ar: ar || en, en: en || ar };
 }
+
+/* Repositories whose topics have not been set yet but whose names say plainly
+ * that they belong with the open data analyses. */
+const DATA_NAME_HINTS = /(open-data|open-transit|openstreetmap|-data$|-data-|dataset|catalogue|catalog|indicators|atlas|smithsonian|masader|camelbert|amis-|world-bank|unesco|unicef|faostat|zenodo|europeana|ucdp|ember-|nasa-|natural-earth|sportsr)/i;
 
 function groupOf(repo, overrides) {
   if (overrides.group) return overrides.group;
@@ -237,6 +300,7 @@ function groupOf(repo, overrides) {
   if (t.has('quran') || t.has('tafsir') || t.has('tajweed')) return 'books';
   if (t.has('reader') && t.has('arabic')) return 'books';
   if (t.has('open-data') || t.has('data-analysis') || t.has('interactive-map')) return 'data';
+  if (DATA_NAME_HINTS.test(repo.name)) return 'data';
   return 'apps';
 }
 

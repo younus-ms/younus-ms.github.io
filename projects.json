@@ -72,6 +72,17 @@
     "group": "apps"
   },
   {
+    "repo": "amis-agricultural-market-data",
+    "url": "https://github.com/younus-ms/amis-agricultural-market-data",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "أسواق الغذاء والحبوب",
+    "nameEn": "Amis Agricultural Market Data",
+    "descAr": "لقطة من قاعدة بيانات AMIS التي تنشرها الفاو: أربعة محاصيل — القمح والأرز والذرة وفول الصويا — لكل واحد ميزان كامل، و105 تحليلات مرقّمة في 12 قسمًا.",
+    "descEn": "A snapshot of the FAO-published AMIS database: wheat, rice, maize and soybean, each with a full balance sheet, and 105 numbered analyses in 12 sections.",
+    "group": "data"
+  },
+  {
     "repo": "cairo-atlas",
     "url": "https://github.com/younus-ms/cairo-atlas",
     "language": "HTML",
@@ -86,6 +97,17 @@
     "nameEn": "Cairo Atlas",
     "descAr": "سكان أحياء القاهرة من ١٩٩٦ لـ٢٠٢٣ على خريطة تفاعلية.",
     "descEn": "Cairo's district population from 1996 to 2023 on an interactive map.",
+    "group": "data"
+  },
+  {
+    "repo": "camelbert-arabic-nlp-models",
+    "url": "https://github.com/younus-ms/camelbert-arabic-nlp-models",
+    "language": "Python",
+    "topics": [],
+    "nameAr": "نماذج كامل للعربية",
+    "nameEn": "CAMeLBERT Arabic NLP models",
+    "descAr": "تطبيق بيانات مفتوحة من ملف واحد (index.html) يعمل بمجرد الضغط عليه، بلا إنترنت ولا مكتبات خارجية. يعرض مفردات العربية وتكراراتها ونتائج نماذج CAMeLBERT الثمانية كما نُشرت، مع 119 تحليلًا مرقّمًا و302…",
+    "descEn": "A single-file open-data app (index.html): double-click it, no internet, no external libraries. It shows Arabic vocabulary and its frequencies, plus the published results of the eight CAMeLBERT models,…",
     "group": "data"
   },
   {
@@ -156,6 +178,17 @@
     "nameEn": "Egypt Atlas",
     "descAr": "سكان محافظات مصر من ١٩٩٦ لـ٢٠٢٣.",
     "descEn": "Egypt's governorate population from 1996 to 2023 on an interactive map.",
+    "group": "data"
+  },
+  {
+    "repo": "egypt-education-world-bank-api-and-unesco-uis-sdg-4",
+    "url": "https://github.com/younus-ms/egypt-education-world-bank-api-and-unesco-uis-sdg-4",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "مؤشرات تعليم مصر",
+    "nameEn": "Egypt education indicators",
+    "descAr": "مؤشرات تعليم مصر من واجهة البنك الدولي للتنمية وملف اليونسكو للهدف الرابع: 103 تحليلات مرقّمة في أحد عشر قسمًا عن الالتحاق وفجوة النوع.",
+    "descEn": "Egypt education indicators from the World Bank development API and the UNESCO SDG 4 profile: 103 numbered analyses on enrolment and the gender gap.",
     "group": "data"
   },
   {
@@ -263,6 +296,28 @@
     "group": "apps"
   },
   {
+    "repo": "lab-shield-linux",
+    "url": "https://github.com/younus-ms/lab-shield-linux",
+    "language": "Python",
+    "topics": [],
+    "nameAr": "معمل ودرع لينكس",
+    "nameEn": "Lab and Shield Linux",
+    "descAr": "نسختان لينكس من قاعدة ديبيان 12: «معمل» للمدارس والمعاهد و«درع» لأجهزة العمل على حماية البيانات",
+    "descEn": "Both screenshots are of the running applications, not mockups. The Lab shot follows the real end-to-end test (tests/labhub_e2e.py): four registered machines, one command executed and its result returned…",
+    "group": "apps"
+  },
+  {
+    "repo": "masader-arabic-nlp-catalogue",
+    "url": "https://github.com/younus-ms/masader-arabic-nlp-catalogue",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "كتالوج مسادر",
+    "nameEn": "Masader Arabic Nlp Catalogue",
+    "descAr": "تحليل كتالوج «مسادر» للبيانات العربية: 1,164 سجلاً ببياناتها الوصفية (اللهجة والشكل والحجم والترخيص والمهام والجهة والسنة)، و101 تحليل في ثمانية أقسام.",
+    "descEn": "An analysis of the Masader catalogue of Arabic datasets: 1,164 records with full metadata (dialect, form, volume, licence, tasks, provider, year), and 101 analyses in eight sections.",
+    "group": "data"
+  },
+  {
     "repo": "minisiem",
     "url": "https://github.com/younus-ms/minisiem",
     "language": "JavaScript",
@@ -366,6 +421,28 @@
     "group": "data"
   },
   {
+    "repo": "open-transit-feed-catalogues",
+    "url": "https://github.com/younus-ms/open-transit-feed-catalogues",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "كتالوجات تغذيات النقل المفتوحة — تحليل ومحاكاة",
+    "nameEn": "Open Transit Feed Catalogues",
+    "descAr": "كل رقم فيه محسوب من ملفات خام محفوظة في أرشيف المصدر المرفق، ولا رقم مكتوب بيد.",
+    "descEn": "Open transit-feed catalogues — analysis and simulation",
+    "group": "data"
+  },
+  {
+    "repo": "openstreetmap-egypt-extract-geofabrik",
+    "url": "https://github.com/younus-ms/openstreetmap-egypt-extract-geofabrik",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "خرائط الشارع المفتوحة — مصر",
+    "nameEn": "OpenStreetMap Egypt extract",
+    "descAr": "لقطة كاملة من مستخرج OpenStreetMap لمصر من Geofabrik: 21,546,568 نقطة، 2,436,937 خط، 6,912 علاقة، اتحللت كلها واتجمعت على 27 محافظة.",
+    "descEn": "a complete snapshot of the Geofabrik OpenStreetMap extract for Egypt: 21,546,568 nodes, 2,436,937 ways and 6,912 relations, parsed and aggregated onto the 27 governorates.",
+    "group": "data"
+  },
+  {
     "repo": "pdpl-shield",
     "url": "https://github.com/younus-ms/pdpl-shield",
     "language": "JavaScript",
@@ -450,6 +527,17 @@
     "descAr": "تمارين عملية في الأمن السيبراني وحماية البيانات، بالعربي والإنجليزي.",
     "descEn": "Hands-on secure coding and data privacy exercises, in Arabic and English.",
     "group": "apps"
+  },
+  {
+    "repo": "smithsonian-open-access",
+    "url": "https://github.com/younus-ms/smithsonian-open-access",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "سميثسونيان — المجموعات المفتوحة",
+    "nameEn": "Smithsonian Open Access",
+    "descAr": "لقطة كاملة من بيانات Open Access الرسمية لمؤسسة سميثسونيان: 16,768,964 سجل من 9,472 ملفاً عبر 36 متحفاً وإدارة وأرشيفاً، بتاريخ 26 ديسمبر 2026. مفيش عيّنة ومفيش تقدير: كل رقم عدد حقيقي من السجلات.",
+    "descEn": "a complete snapshot of the Smithsonian Open Access metadata: 16,768,964 records from 9,472 files across 36 museums, departments and archives, scanned on 26 December 2026. Nothing is sampled and nothing is…",
+    "group": "data"
   },
   {
     "repo": "sportsr-sports-and-athletics-datasets",
