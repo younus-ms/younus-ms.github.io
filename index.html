@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد سالم — المشاريع · Mohamed Salem — Projects</title>
+<meta name="description" content="مشاريع محمد سالم على GitHub: تطبيقات تحليل بيانات مفتوحة، وأدوات محاكاة، وكتب عربية تعمل دون إنترنت. Projects by Mohamed Salem on GitHub.">
+<meta name="color-scheme" content="light dark">
+<script>
+(function(){var l=null;try{l=localStorage.getItem('younus-projects-lang');}catch(e){}var m=location.search.match(/[?&]lang=(ar|en)(?:&|$)/);if(m){l=m[1];}if(l==='ar'||l==='en'){var r=document.documentElement;r.setAttribute('data-lang',l);r.setAttribute('lang',l);r.setAttribute('dir',l==='ar'?'rtl':'ltr');}})();
+</script>
+<style>
+:root{
+  --bg:#fbfaf7; --panel:#ffffff; --ink:#16181d; --muted:#5d6470; --line:#e3e0d8;
+  --accent:#0f766e; --accent-soft:#e6f2f0; --chip:#f0ede6;
+  --shadow:0 1px 2px rgba(20,22,26,.05), 0 8px 24px rgba(20,22,26,.05);
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#101317; --panel:#171b21; --ink:#eceff3; --muted:#a2aab6; --line:#262c34;
+         --accent:#5eead4; --accent-soft:#12312e; --chip:#1e242c;
+         --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+  font-size:16px; line-height:1.65;
+}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+[data-lang="ar"] .en-only{display:none}
+[data-lang="en"] .ar-only{display:none}
+
+header.hero{border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--accent-soft),transparent 70%)}
+.hero-inner{padding:44px 0 30px;display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start;justify-content:space-between}
+h1{margin:0;font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.25;letter-spacing:-.01em}
+h1 .n-alt{font-weight:500;font-size:.62em;color:var(--muted);margin-inline-start:.5em}
+.tagline{margin:.55rem 0 0;max-width:44ch;color:var(--ink);font-size:1.02rem}
+.about{margin:1.1rem 0 0;max-width:62ch;color:var(--muted)}
+.meta{margin:1rem 0 0;color:var(--muted);font-size:.94rem}
+.meta a{color:var(--accent);text-decoration:none;font-weight:600}
+.meta a:hover{text-decoration:underline}
+
+.lang-switch{display:flex;align-self:flex-start;gap:4px;padding:4px;background:var(--panel);border:1px solid var(--line);border-radius:999px;box-shadow:var(--shadow)}
+.lang-switch button{
+  font:inherit;font-size:.9rem;border:0;background:transparent;color:var(--muted);
+  padding:.35rem .85rem;border-radius:999px;cursor:pointer
+}
+.lang-switch button[aria-pressed="true"]{background:var(--accent);color:#fff}
+@media (prefers-color-scheme: dark){ .lang-switch button[aria-pressed="true"]{color:#08201d} }
+
+nav.jump{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+nav.jump .wrap::-webkit-scrollbar{display:none}
+nav.jump a{
+  flex:0 0 auto;text-decoration:none;font-size:.9rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;background:var(--panel);white-space:nowrap
+}
+nav.jump a:hover{color:var(--ink);border-color:var(--accent)}
+.nav-count{color:var(--accent);font-weight:600}
+
+main{padding:8px 0 20px}
+.group{padding:34px 0 6px;scroll-margin-top:64px}
+.group-head{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+h2{margin:0;font-size:clamp(1.2rem,2.6vw,1.5rem);letter-spacing:-.01em}
+.count{font-size:.9rem;color:var(--accent);font-weight:700;background:var(--accent-soft);border-radius:999px;padding:.1rem .6rem}
+.blurb{margin:.35rem 0 1.2rem;color:var(--muted);max-width:70ch}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{
+  display:flex;flex-direction:column;gap:.7rem;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease
+}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card-top{display:flex;gap:.7rem;align-items:flex-start}
+.mono{
+  flex:0 0 auto;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  font-weight:700;font-size:1.05rem;line-height:1;
+  background:hsl(var(--hue) 45% 92%);color:hsl(var(--hue) 45% 28%);
+  border:1px solid hsl(var(--hue) 30% 84%)
+}
+@media (prefers-color-scheme: dark){
+  .mono{background:hsl(var(--hue) 32% 20%);color:hsl(var(--hue) 60% 78%);border-color:hsl(var(--hue) 25% 28%)}
+}
+.name{margin:0;font-size:1.05rem;line-height:1.4;font-weight:700}
+.name a{text-decoration:none;display:flex;flex-direction:column;gap:.1rem}
+.name a:hover .n-ar,.name a:hover .n-en{color:var(--accent)}
+.name .n-ar,.name .n-en{display:block}
+.name .n-en{font-weight:500;font-size:.82em;color:var(--muted)}
+[data-lang="en"] .name .n-en{font-weight:700;font-size:1em;color:inherit;order:1}
+[data-lang="en"] .name .n-ar{font-weight:500;font-size:.82em;color:var(--muted);order:2}
+[dir="rtl"] .name .n-en{direction:ltr;text-align:right}
+[dir="ltr"] .name .n-ar{direction:rtl;text-align:left}
+
+.desc{margin:0;font-size:.95rem;color:var(--ink)}
+.topics{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.topics li{
+  font-size:.76rem;color:var(--muted);background:var(--chip);border-radius:6px;padding:.1rem .45rem;
+  direction:ltr;unicode-bidi:isolate
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.badge{font-size:.76rem;font-weight:600;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:.1rem .45rem;direction:ltr}
+.repo{font-size:.86rem;font-weight:600;color:var(--accent);text-decoration:none;display:inline-flex;gap:.3rem;align-items:center}
+.repo:hover{text-decoration:underline}
+
+footer{border-top:1px solid var(--line);margin-top:34px;padding:22px 0 40px;color:var(--muted);font-size:.9rem}
+footer a{color:var(--accent);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+@media (max-width:520px){
+  .hero-inner{padding:30px 0 22px;flex-direction:column;align-items:flex-start}
+  .wrap{padding:0 16px}
+  nav.jump .wrap{padding:8px 16px}
+  .grid{grid-template-columns:1fr}
+  .card{padding:16px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <h1><span class="ar-only">محمد سالم</span><span class="en-only">Mohamed Salem</span>
+        <span class="n-alt ar-only" dir="ltr">Mohamed Salem</span><span class="n-alt en-only" dir="rtl">محمد سالم</span></h1>
+      <p class="tagline ar-only">مدرّب في الذكاء الاصطناعي والأمن السيبراني. أبني أدوات عربية أولًا: أنظمة متعددة الوكلاء، ودعم قراءة لذوي الديسلكسيا، ومصاحف تعمل دون إنترنت.</p>
+      <p class="tagline en-only">AI and cyber-security instructor. I build Arabic-first AI tools: multi-agent systems, dyslexia reading support, offline Quran apps.</p>
+      <p class="about ar-only">هذه الصفحة فهرس مشاريعي على GitHub. كل مشروع منشور بكوده كاملًا، لا ملفات مضغوطة: افتح أي مشروع، اقرأ الكود، أو شغّله عندك.</p>
+      <p class="about en-only">This page indexes my projects on GitHub. Every project is published as its full source, not an archive: open one, read the code, or run it yourself.</p>
+      <p class="meta">
+        <span class="ar-only">٣٦ مشروعًا · </span><span class="en-only">36 projects · </span>
+        <a href="https://github.com/younus-ms" target="_blank" rel="noopener">github.com/younus-ms</a>
+      </p>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language / اللغة">
+      <button type="button" data-set-lang="ar" aria-pressed="true" lang="ar">العربية</button>
+      <button type="button" data-set-lang="en" aria-pressed="false" lang="en">English</button>
+    </div>
+  </div>
+</header>
+
+<nav class="jump" aria-label="Sections / الأقسام">
+  <div class="wrap">
+        <a href="#data"><span class="ar-only">تطبيقات تحليل البيانات المفتوحة</span><span class="en-only">Open data analysis apps</span> <span class="nav-count"><span class="ar-only">١٣</span><span class="en-only">13</span></span></a>
+        <a href="#apps"><span class="ar-only">تطبيقاتي وأدوات المحاكاة</span><span class="en-only">My applications and simulators</span> <span class="nav-count"><span class="ar-only">١٨</span><span class="en-only">18</span></span></a>
+        <a href="#books"><span class="ar-only">الكتب</span><span class="en-only">The books</span> <span class="nav-count"><span class="ar-only">٣</span><span class="en-only">3</span></span></a>
+        <a href="#other"><span class="ar-only">أشياء أخرى</span><span class="en-only">Anything else</span> <span class="nav-count"><span class="ar-only">٢</span><span class="en-only">2</span></span></a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+    <section id="data" class="group" aria-labelledby="data-h">
+      <div class="group-head">
+        <h2 id="data-h"><span class="ar-only">تطبيقات تحليل البيانات المفتوحة</span><span class="en-only">Open data analysis apps</span></h2>
+        <span class="count"><span class="ar-only">١٣</span><span class="en-only">13</span></span>
+      </div>
+      <p class="blurb"><span class="ar-only">تطبيقات تحلّل بيانات رسمية مفتوحة: كل رقم فيها معاد حسابه من الملفات الأصلية، وكل تحليل يطرح سؤالًا ويجيب عنه.</span><span class="en-only">Apps that analyse official open data: every number is recomputed from the original files, and every analysis asks a question and answers it.</span></p>
+      <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:232">أ</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/africa-atlas"><span class="n-ar">أطلس أفريقيا</span><span class="n-en">Africa Atlas</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">أطلس تفاعلي لسكان أفريقيا عبر ستة عقود، عربي وإنجليزي.</p>
+        <p class="desc en-only">An interactive atlas of Africa's population across six decades, in Arabic and English.</p>
+        <ul class="topics"><li>africa</li><li>arabic</li><li>data-visualization</li><li>interactive-map</li><li>javascript</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/africa-atlas" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:174">أ</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/cairo-atlas"><span class="n-ar">أطلس القاهرة</span><span class="n-en">Cairo Atlas</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">سكان أحياء القاهرة من ١٩٩٦ لـ٢٠٢٣ على خريطة تفاعلية.</p>
+        <p class="desc en-only">Cairo's district population from 1996 to 2023 on an interactive map.</p>
+        <ul class="topics"><li>arabic</li><li>cairo</li><li>data-visualization</li><li>interactive-map</li><li>population</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/cairo-atlas" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:338">س</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/ucdp-conflict-data"><span class="n-ar">سجل النزاع — بيانات UCDP</span><span class="n-en">Conflict Record — UCDP data</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">UCDP إصدار 26.1: ستة ملفات رسمية من 1946 إلى 2025 لمصر و11 دولة، ومئة تحليل تسأل: هل تراجع العنف المنظّم؟ وأين يتركّز؟</p>
+        <p class="desc en-only">UCDP release 26.1: six official files from 1946 to 2025 for Egypt and eleven neighbours, with 100 analyses asking whether organised violence declined and where it concentrates.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/ucdp-conflict-data" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:81">أ</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/egypt-atlas"><span class="n-ar">أطلس مصر</span><span class="n-en">Egypt Atlas</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">سكان محافظات مصر من ١٩٩٦ لـ٢٠٢٣.</p>
+        <p class="desc en-only">Egypt's governorate population from 1996 to 2023 on an interactive map.</p>
+        <ul class="topics"><li>arabic</li><li>data-visualization</li><li>egypt</li><li>interactive-map</li><li>population</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/egypt-atlas" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:163">إ</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/ember-electricity"><span class="n-ar">إمبر — كهرباء العالم</span><span class="n-en">Ember electricity data</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">إمبر: توليد الكهرباء وقدرتها وانبعاثاتها لكل دولة، و104 تحليلات ومحاكاة أمامية وعكسية تسأل: من أين جاءت الزيادة؟ وماذا لو تغيّر خليط الطاقة؟</p>
+        <p class="desc en-only">Ember: generation, capacity and emissions for every country, 104 analyses and a two-way simulation asking where the growth came from and what a different mix would do.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/ember-electricity" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:330">ي</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/europeana"><span class="n-ar">يوروبيانا</span><span class="n-en">Europeana</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">يوروبيانا: فهرس وصفي لـ63.6 مليون شيء تراثي رقمي، و106 تحليلات تسأل: أي بلد أنتج أكثر؟ وما نسبة المادة الحرة الاستخدام؟</p>
+        <p class="desc en-only">Europeana: a descriptive index of 63.6 million digital heritage objects, 106 analyses asking which country produced the most and how much of it is openly reusable.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/europeana" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:64">ف</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/faostat"><span class="n-ar">فاوستات — مصر والغذاء والزراعة</span><span class="n-en">FAOSTAT — Egypt, food and farming</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">فاوستات: 39 مؤشرًا زراعيًا وغذائيًا لمصر وتسع دول، و105 تحليلًا تسأل: هل يكفي إنتاج القمح؟ وأين ذهبت المساحة المزروعة؟</p>
+        <p class="desc en-only">FAOSTAT: 39 farm and food series for Egypt and nine comparators, 105 analyses on whether wheat output keeps up and where the harvested area went.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/faostat" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:161">ت</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/nasa-ceres-top-of-atmosphere-radiation"><span class="n-ar">توازن الإشعاع الأرضي — ناسا</span><span class="n-en">NASA CERES radiation balance</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">ناسا CERES: توازن الإشعاع عند حد الغلاف الجوي، و110 تحليلات وست محاكاة تسأل: هل تتسع فجوة الطاقة؟ وأي منطقة تحبس الحرارة أكثر؟</p>
+        <p class="desc en-only">NASA CERES: the top-of-atmosphere radiation balance in 110 analyses and six simulations, asking whether the energy imbalance is widening and which region traps most heat.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">Python</span>
+          <a class="repo" href="https://github.com/younus-ms/nasa-ceres-top-of-atmosphere-radiation" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:114">ب</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/natural-earth-map-data"><span class="n-ar">بيانات الخرائط الطبيعية</span><span class="n-en">Natural Earth map data</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">Natural Earth: 24 طبقة خرائط و101 تحليل يفحص الحدود والمحافظات والمطارات والموانئ ويسأل: أي دولة لها أكثر جيران بريين؟ وأين تتكدس المدن؟</p>
+        <p class="desc en-only">Natural Earth: 24 map layers and 101 analyses testing borders, governorates, airports and ports, asking which country has the most land neighbours and where cities cluster.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/natural-earth-map-data" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:95">ب</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/sportsr-sports-and-athletics-datasets"><span class="n-ar">بيانات الرياضة والألعاب</span><span class="n-en">sportsR</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">sportsR: 123 موسمًا إنجليزيًا و91 إيطاليًا وسجلات تنس وسلة، و125 تحليلًا تسأل: هل ما زالت الأرض تفوز؟ وهل تراجع الحضور؟</p>
+        <p class="desc en-only">sportsR: 123 English and 91 Italian football seasons plus tennis and basketball records, 125 analyses asking whether home advantage is fading and attendance falling.</p>
+        
+        <div class="card-foot">
+          <span class="badge">Python</span>
+          <a class="repo" href="https://github.com/younus-ms/sportsr-sports-and-athletics-datasets" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:188">أ</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/unicef-open-data"><span class="n-ar">أطفال مصر والعالم — يونيسف</span><span class="n-en">UNICEF open data</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">يونيسف: 26 مؤشرًا عن الأطفال والنساء لمصر وخمس دول، و58 تحليلًا تسأل: هل تراجع موت الأطفال؟ وهل وصل التطعيم إلى الجميع؟</p>
+        <p class="desc en-only">UNICEF: 26 child and maternal indicators for Egypt and five comparators, 58 analyses on whether child mortality fell and whether immunisation reached everyone.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/unicef-open-data" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:28">ا</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/world-bank-development-indicators"><span class="n-ar">البنك الدولي — مؤشرات التنمية</span><span class="n-en">World Bank Development Indicators</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">البنك الدولي 1990–2024: عشرة مؤشرات لمصر وست دول، ومئة تحليل تسأل: هل تحسّن نصيب الفرد فعلًا؟ ومتى انفصل نمو السكان عن الكهرباء؟</p>
+        <p class="desc en-only">World Bank 1990-2024: ten indicators for Egypt and six comparators, 100 analyses asking whether income per person really improved and when population growth stopped tracking electricity.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/world-bank-development-indicators" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:55">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/zenodo"><span class="n-ar">مستودع زينودو</span><span class="n-en">Zenodo</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">زينودو (CERN): سجلات بحثية لثماني دول و104 تحليلات تسأل: أي مجال يهيمن على الإيداع؟ وهل المادة المفتوحة هي الغالب فعلًا؟</p>
+        <p class="desc en-only">Zenodo (CERN): research records for eight countries, 104 analyses asking which field dominates deposits and whether open material really is the majority.</p>
+        <ul class="topics"><li>arabic</li><li>data-analysis</li><li>english</li><li>offline-app</li><li>open-data</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/zenodo" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section id="apps" class="group" aria-labelledby="apps-h">
+      <div class="group-head">
+        <h2 id="apps-h"><span class="ar-only">تطبيقاتي وأدوات المحاكاة</span><span class="en-only">My applications and simulators</span></h2>
+        <span class="count"><span class="ar-only">١٨</span><span class="en-only">18</span></span>
+      </div>
+      <p class="blurb"><span class="ar-only">برامج كاملة أبنيها وأستخدمها: وكلاء، أمن، تعليم، صحة، وحسابات، وأدوات محاكاة تعمل دون إنترنت.</span><span class="en-only">Complete programs I build and use: agents, security, education, health, finance and simulators that run offline.</span></p>
+      <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:292">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/agent-office"><span class="n-ar">مكتب الوكلاء</span><span class="n-en">Agent Office</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">مكتب وكلاء ذكاء اصطناعي محلي: أدوار ومهام ومحركات ومتابعة.</p>
+        <p class="desc en-only">A local office of AI agents: roles, tasks, engines and oversight.</p>
+        <ul class="topics"><li>ai-agents</li><li>arabic</li><li>llm</li><li>multi-agent</li><li>nodejs</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/agent-office" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:102">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/card-generator"><span class="n-ar">مولد كروت الشحن الموحّد (CardGen)</span><span class="n-en">CardGen Unified</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">توليد وإدارة كروت الشحن والاشتراكات بدون إنترنت، بخزنة مشفّرة.</p>
+        <p class="desc en-only">Generate and manage recharge and subscription cards offline, with an encrypted vault.</p>
+        <ul class="topics"><li>arabic</li><li>nodejs</li><li>offline</li><li>prepaid-cards</li><li>qr-code</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/card-generator" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:153">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/date-converter"><span class="n-ar">محوّل التواريخ: هجري • قبطي • ميلادي</span><span class="n-en">Date Converter</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">تحويل بين الهجري والقبطي والميلادي مع التقويم الجدولي.</p>
+        <p class="desc en-only">Convert between Hijri, Coptic and Gregorian dates, with a table view.</p>
+        <ul class="topics"><li>arabic</li><li>calendar</li><li>coptic</li><li>date-conversion</li><li>hijri</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/date-converter" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:6">إ</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/higgsfield-video"><span class="n-ar">إعلان ستوديو (I3lan Studio)</span><span class="n-en">I3lan Studio</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">واجهة لتوليد إعلانات منتجات قصيرة: صورة، قالب، نص، معاينة.</p>
+        <p class="desc en-only">A studio for short product ads: image, template, copy, live preview.</p>
+        <ul class="topics"><li>ad-generator</li><li>ai-video</li><li>arabic</li><li>web-app</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/higgsfield-video" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:105">ف</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/invoice-ar"><span class="n-ar">فاتورة</span><span class="n-en">Invoice AR</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">تطبيق فواتير عربي يعمل بدون إنترنت للعاملين بالحساب الحر والمحلات الصغيرة.</p>
+        <p class="desc en-only">An Arabic invoicing app that works offline, for freelancers and small shops.</p>
+        <ul class="topics"><li>arabic</li><li>freelancers</li><li>invoicing</li><li>offline</li><li>pwa</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/invoice-ar" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:48">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/java-development-lab"><span class="n-ar">مختبر تدريب جافا</span><span class="n-en">Java Development Lab</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">مختبر تدريب جافا يعمل بدون إنترنت في ملف HTML واحد: ٣٥ تحدّيًا لاكتشاف الأخطاء في الكود، ومحاكي جافا، و٩ معامل موجّهة، مع وضع المدرّب وتصدير CSV.</p>
+        <p class="desc en-only">Offline Java practice lab in one HTML file: 35 code-defect challenges, a Java code simulator, 9 guided labs, trainer mode with CSV export.</p>
+        <ul class="topics"><li>code-review</li><li>education</li><li>java</li><li>offline</li><li>secure-coding</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/java-development-lab" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:349">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/minisiem"><span class="n-ar">ميني سيم</span><span class="n-en">MiniSIEM</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">تحليل سجلات وكشف أحداث أمنية بقواعد قابلة للتعديل.</p>
+        <p class="desc en-only">Log analysis and security event detection with editable rules.</p>
+        <ul class="topics"><li>detection-rules</li><li>log-analysis</li><li>nodejs</li><li>security</li><li>siem</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/minisiem" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:328">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/mishi"><span class="n-ar">مِشية</span><span class="n-en">Mishi</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">تطبيق ويب عربي يحلّل المشي من فيديو هاتف، على الجهاز نفسه. الفيديو لا يُرفع لأي خادم.</p>
+        <p class="desc en-only">Gait analysis from phone video. Arabic PWA that runs fully on the device; no video is uploaded.</p>
+        <ul class="topics"><li>arabic</li><li>computer-vision</li><li>gait-analysis</li><li>on-device</li><li>pwa</li></ul>
+        <div class="card-foot">
+          <span class="badge">Python</span>
+          <a class="repo" href="https://github.com/younus-ms/mishi" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:51">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/trainer-platform"><span class="n-ar">مدربي — منصة المدربين</span><span class="n-en">Mudarribi Platform</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">دليل مدربين بحجز وتوصية آلية وتقييمات.</p>
+        <p class="desc en-only">A trainer directory with booking, recommendations and ratings.</p>
+        <ul class="topics"><li>arabic</li><li>booking</li><li>marketplace</li><li>nodejs</li><li>recommendations</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/trainer-platform" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:270">د</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/pdpl-shield"><span class="n-ar">درع PDPL</span><span class="n-en">PDPL Shield</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">تقييم جاهزية للامتثال لقانون حماية البيانات الشخصية المصري.</p>
+        <p class="desc en-only">A readiness assessment for Egypt's personal data protection law.</p>
+        <ul class="topics"><li>arabic</li><li>compliance</li><li>data-protection</li><li>egypt</li><li>pdpl</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/pdpl-shield" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:350">ق</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/ai-competitions-qaraa"><span class="n-ar">قراءة (Qaraa)</span><span class="n-en">Qaraa</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">أداة تقارن قراءة الطفل بالنص وتشرح الفروق كلمة بكلمة.</p>
+        <p class="desc en-only">A tool that compares a child's reading to the text and explains each difference.</p>
+        <ul class="topics"><li>accessibility</li><li>arabic</li><li>assistive-technology</li><li>dyslexia</li><li>edtech</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/ai-competitions-qaraa" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:264">د</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/remote-support"><span class="n-ar">دعم فني عن بُعد</span><span class="n-en">RemoteSupport</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">سيرفر وسيط وعميل ويندوز ولوحات ويب لجلسات دعم فني.</p>
+        <p class="desc en-only">A relay server, a Windows client and web consoles for remote support sessions.</p>
+        <ul class="topics"><li>nodejs</li><li>relay-server</li><li>remote-support</li><li>windows-client</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/remote-support" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:336">م</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/restaurant-cs"><span class="n-ar">مساعد طلبات المطاعم</span><span class="n-en">Restaurant Order Assistant</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">نظام خدمة عملاء لمطعم: مساعد آلي للطلبات ولوحة إدارة.</p>
+        <p class="desc en-only">A restaurant customer-service system: an order assistant and an admin panel.</p>
+        <ul class="topics"><li>admin-dashboard</li><li>chatbot</li><li>customer-service</li><li>nodejs</li><li>restaurant</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/restaurant-cs" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:120">ا</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/secure-coding"><span class="n-ar">استوديو الكود الآمن</span><span class="n-en">SecureCode Studio</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">تمارين عملية في الأمن السيبراني وحماية البيانات، بالعربي والإنجليزي.</p>
+        <p class="desc en-only">Hands-on secure coding and data privacy exercises, in Arabic and English.</p>
+        <ul class="topics"><li>appsec</li><li>bilingual</li><li>labs</li><li>privacy</li><li>secure-coding</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/secure-coding" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:211">د</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/stepway"><span class="n-ar">دليل ستيب واي</span><span class="n-en">Stepway</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">تطبيق ويب عربي (RTL) لملاك رينو ستيب واي في مصر: الأعطال، لمبات التابلوه، الصيانة، وقايمة فحص قبل الشراء. يعمل بدون إنترنت بعد أول فتح.</p>
+        <p class="desc en-only">Arabic offline-first owners guide for the Renault Stepway in Egypt: faults, dashboard lights, maintenance, pre-purchase checklist.</p>
+        <ul class="topics"><li>arabic</li><li>automotive</li><li>offline</li><li>pwa</li><li>renault-stepway</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/stepway" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:306">ت</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/toddler-app"><span class="n-ar">تطبيق تعليمي للأطفال تحت ثلاث سنوات</span><span class="n-en">Toddler App</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">ألعاب تعليمية بسيطة للأطفال أقل من ثلاث سنوات، بدون إنترنت.</p>
+        <p class="desc en-only">Simple learning games for children under three, offline.</p>
+        <ul class="topics"><li>arabic</li><li>edtech</li><li>games</li><li>offline</li><li>pwa</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/toddler-app" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:236">ي</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/younis-ai"><span class="n-ar">يونس AI</span><span class="n-en">Younis AI</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">مساعد عربي لمتلازمة داون: بوتات موضوعية بمصادر، وسجل حالات.</p>
+        <p class="desc en-only">An Arabic assistant for Down syndrome: topic bots with sources, and a case registry.</p>
+        <ul class="topics"><li>accessibility</li><li>arabic</li><li>case-registry</li><li>chatbot</li><li>down-syndrome</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/younis-ai" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:206">ز</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/ziyara"><span class="n-ar">زيارة</span><span class="n-en">Ziyara</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">منصة وسيطة بين الشركات والفنيين لزيارات ميدانية بدفع داخل المنصة.</p>
+        <p class="desc en-only">A marketplace connecting companies with field technicians, with in-platform payment.</p>
+        <ul class="topics"><li>arabic</li><li>field-service</li><li>it-support</li><li>marketplace</li><li>nodejs</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/ziyara" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section id="books" class="group" aria-labelledby="books-h">
+      <div class="group-head">
+        <h2 id="books-h"><span class="ar-only">الكتب</span><span class="en-only">The books</span></h2>
+        <span class="count"><span class="ar-only">٣</span><span class="en-only">3</span></span>
+      </div>
+      <p class="blurb"><span class="ar-only">قارئات كتب عربية كاملة، تعمل دون إنترنت والنص كما هو دون تغيير.</span><span class="en-only">Readers for complete Arabic books, offline, with the text left unchanged.</span></p>
+      <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:357">ت</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/duaa-app"><span class="n-ar">تطبيق الأدعية والأسماء الحسنى</span><span class="n-en">Duaa App</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">قارئ أوفلاين لكتابين عربيين في الأدعية، بالنص كما هو.</p>
+        <p class="desc en-only">An offline reader for two Arabic books of supplications, with the text unchanged.</p>
+        <ul class="topics"><li>android</li><li>arabic</li><li>offline-first</li><li>pwa</li><li>reader</li></ul>
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/duaa-app" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:314">ا</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/mushaf"><span class="n-ar">المصحف</span><span class="n-en">Mushaf</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">قارئ مصحف المدينة كامل، ٦٠٤ صفحة و١٥ سطراً، مع التفسير الميسر — يعمل بدون إنترنت.</p>
+        <p class="desc en-only">A complete Madinah-mushaf reader, 604 pages with 15 lines each, with Al-Muyassar tafsir, fully offline.</p>
+        <ul class="topics"><li>android</li><li>arabic</li><li>offline</li><li>quran</li><li>reader</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/mushaf" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:284">ا</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/mushaf-muyassar"><span class="n-ar">المصحف الميسّر المجوّد</span><span class="n-en">Mushaf Muyassar Mujawwad</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">مصحف مجوّد ملوّن مجاني يعمل بدون إنترنت، مصمّم ليكون أوضح للقراءة.</p>
+        <p class="desc en-only">A free, offline, colour-coded tajweed mushaf designed to be easier to read.</p>
+        <ul class="topics"><li>accessibility</li><li>arabic</li><li>offline</li><li>quran</li><li>tajweed</li></ul>
+        <div class="card-foot">
+          <span class="badge">JavaScript</span>
+          <a class="repo" href="https://github.com/younus-ms/mushaf-muyassar" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section id="other" class="group" aria-labelledby="other-h">
+      <div class="group-head">
+        <h2 id="other-h"><span class="ar-only">أشياء أخرى</span><span class="en-only">Anything else</span></h2>
+        <span class="count"><span class="ar-only">٢</span><span class="en-only">2</span></span>
+      </div>
+      <p class="blurb"><span class="ar-only">مذكرات بحثية وأدوات صغيرة لا تنتمي إلى بقية الأقسام.</span><span class="en-only">Research notes and small tools that fit nowhere else.</span></p>
+      <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:314">خ</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/agent-office-plan"><span class="n-ar">خطة عمل Agent Office</span><span class="n-en">Agent Office Plan</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">مذكرة عن توجيه المهام بين موديلات الذكاء الاصطناعي.</p>
+        <p class="desc en-only">Research note on routing tasks across AI models (LLM routing) and turning the idea into a product. Documents only.</p>
+        <ul class="topics"><li>ai</li><li>arabic</li><li>documentation</li><li>llm-routing</li><li>product-plan</li></ul>
+        <div class="card-foot">
+          
+          <a class="repo" href="https://github.com/younus-ms/agent-office-plan" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:277">ت</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/premo"><span class="n-ar">PreMo — تجهيز بيانات</span><span class="n-en">PreMo data preparation</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">سكربت بايثون يحوّل بيانات PreMo لصيغة تعليمات جاهزة للتدريب.</p>
+        <p class="desc en-only">A Python script that turns PreMo data into instruction data ready for training.</p>
+        <ul class="topics"><li>data-processing</li><li>dataset</li><li>healthcare</li><li>llm-training</li><li>python</li></ul>
+        <div class="card-foot">
+          <span class="badge">Python</span>
+          <a class="repo" href="https://github.com/younus-ms/premo" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+      </div>
+    </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="ar-only">آخر تحديث: ٢٧ ديسمبر ٢٠٢٦ · الصفحة مولّدة آليًا من مستودعات GitHub.</span>
+    <span class="en-only">Last updated: 27 December 2026 · Generated from the GitHub repositories.</span>
+    <a href="https://github.com/younus-ms/younus-ms.github.io" target="_blank" rel="noopener">
+      <span class="ar-only"> · كود هذه الصفحة</span><span class="en-only"> · Page source</span>
+    </a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var KEY='younus-projects-lang';
+  var root=document.documentElement;
+  function apply(l){
+    root.setAttribute('data-lang',l);
+    root.setAttribute('lang',l);
+    root.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var btns=document.querySelectorAll('[data-set-lang]');
+    for(var i=0;i<btns.length;i++){
+      btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-set-lang')===l ? 'true':'false');
+    }
+  }
+  var btns=document.querySelectorAll('[data-set-lang]');
+  for(var i=0;i<btns.length;i++){
+    btns[i].addEventListener('click',function(){
+      var l=this.getAttribute('data-set-lang');
+      apply(l);
+      try{localStorage.setItem(KEY,l);}catch(e){}
+    });
+  }
+})();
+</script>
+</body>
+</html>

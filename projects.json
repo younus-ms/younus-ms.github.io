@@ -1,0 +1,622 @@
+[
+  {
+    "repo": "africa-atlas",
+    "url": "https://github.com/younus-ms/africa-atlas",
+    "language": "JavaScript",
+    "topics": [
+      "africa",
+      "arabic",
+      "data-visualization",
+      "interactive-map",
+      "javascript",
+      "offline",
+      "population"
+    ],
+    "nameAr": "أطلس أفريقيا",
+    "nameEn": "Africa Atlas",
+    "descAr": "أطلس تفاعلي لسكان أفريقيا عبر ستة عقود، عربي وإنجليزي.",
+    "descEn": "An interactive atlas of Africa's population across six decades, in Arabic and English.",
+    "group": "data"
+  },
+  {
+    "repo": "agent-office",
+    "url": "https://github.com/younus-ms/agent-office",
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "arabic",
+      "llm",
+      "multi-agent",
+      "nodejs",
+      "orchestration"
+    ],
+    "nameAr": "مكتب الوكلاء",
+    "nameEn": "Agent Office",
+    "descAr": "مكتب وكلاء ذكاء اصطناعي محلي: أدوار ومهام ومحركات ومتابعة.",
+    "descEn": "A local office of AI agents: roles, tasks, engines and oversight.",
+    "group": "apps"
+  },
+  {
+    "repo": "agent-office-plan",
+    "url": "https://github.com/younus-ms/agent-office-plan",
+    "language": "",
+    "topics": [
+      "ai",
+      "arabic",
+      "documentation",
+      "llm-routing",
+      "product-plan"
+    ],
+    "nameAr": "خطة عمل Agent Office",
+    "nameEn": "Agent Office Plan",
+    "descAr": "مذكرة عن توجيه المهام بين موديلات الذكاء الاصطناعي.",
+    "descEn": "Research note on routing tasks across AI models (LLM routing) and turning the idea into a product. Documents only.",
+    "group": "other"
+  },
+  {
+    "repo": "ai-competitions-qaraa",
+    "url": "https://github.com/younus-ms/ai-competitions-qaraa",
+    "language": "JavaScript",
+    "topics": [
+      "accessibility",
+      "arabic",
+      "assistive-technology",
+      "dyslexia",
+      "edtech",
+      "offline"
+    ],
+    "nameAr": "قراءة (Qaraa)",
+    "nameEn": "Qaraa",
+    "descAr": "أداة تقارن قراءة الطفل بالنص وتشرح الفروق كلمة بكلمة.",
+    "descEn": "A tool that compares a child's reading to the text and explains each difference.",
+    "group": "apps"
+  },
+  {
+    "repo": "cairo-atlas",
+    "url": "https://github.com/younus-ms/cairo-atlas",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "cairo",
+      "data-visualization",
+      "interactive-map",
+      "population"
+    ],
+    "nameAr": "أطلس القاهرة",
+    "nameEn": "Cairo Atlas",
+    "descAr": "سكان أحياء القاهرة من ١٩٩٦ لـ٢٠٢٣ على خريطة تفاعلية.",
+    "descEn": "Cairo's district population from 1996 to 2023 on an interactive map.",
+    "group": "data"
+  },
+  {
+    "repo": "card-generator",
+    "url": "https://github.com/younus-ms/card-generator",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "nodejs",
+      "offline",
+      "prepaid-cards",
+      "qr-code",
+      "security"
+    ],
+    "nameAr": "مولد كروت الشحن الموحّد (CardGen)",
+    "nameEn": "CardGen Unified",
+    "descAr": "توليد وإدارة كروت الشحن والاشتراكات بدون إنترنت، بخزنة مشفّرة.",
+    "descEn": "Generate and manage recharge and subscription cards offline, with an encrypted vault.",
+    "group": "apps"
+  },
+  {
+    "repo": "date-converter",
+    "url": "https://github.com/younus-ms/date-converter",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "calendar",
+      "coptic",
+      "date-conversion",
+      "hijri",
+      "pwa"
+    ],
+    "nameAr": "محوّل التواريخ: هجري • قبطي • ميلادي",
+    "nameEn": "Date Converter",
+    "descAr": "تحويل بين الهجري والقبطي والميلادي مع التقويم الجدولي.",
+    "descEn": "Convert between Hijri, Coptic and Gregorian dates, with a table view.",
+    "group": "apps"
+  },
+  {
+    "repo": "duaa-app",
+    "url": "https://github.com/younus-ms/duaa-app",
+    "language": "HTML",
+    "topics": [
+      "android",
+      "arabic",
+      "offline-first",
+      "pwa",
+      "reader"
+    ],
+    "nameAr": "تطبيق الأدعية والأسماء الحسنى",
+    "nameEn": "Duaa App",
+    "descAr": "قارئ أوفلاين لكتابين عربيين في الأدعية، بالنص كما هو.",
+    "descEn": "An offline reader for two Arabic books of supplications, with the text unchanged.",
+    "group": "books"
+  },
+  {
+    "repo": "egypt-atlas",
+    "url": "https://github.com/younus-ms/egypt-atlas",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-visualization",
+      "egypt",
+      "interactive-map",
+      "population"
+    ],
+    "nameAr": "أطلس مصر",
+    "nameEn": "Egypt Atlas",
+    "descAr": "سكان محافظات مصر من ١٩٩٦ لـ٢٠٢٣.",
+    "descEn": "Egypt's governorate population from 1996 to 2023 on an interactive map.",
+    "group": "data"
+  },
+  {
+    "repo": "ember-electricity",
+    "url": "https://github.com/younus-ms/ember-electricity",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "إمبر — كهرباء العالم",
+    "nameEn": "Ember electricity data",
+    "descAr": "إمبر: توليد الكهرباء وقدرتها وانبعاثاتها لكل دولة، و104 تحليلات ومحاكاة أمامية وعكسية تسأل: من أين جاءت الزيادة؟ وماذا لو تغيّر خليط الطاقة؟",
+    "descEn": "Ember: generation, capacity and emissions for every country, 104 analyses and a two-way simulation asking where the growth came from and what a different mix would do.",
+    "group": "data"
+  },
+  {
+    "repo": "europeana",
+    "url": "https://github.com/younus-ms/europeana",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "يوروبيانا",
+    "nameEn": "Europeana",
+    "descAr": "يوروبيانا: فهرس وصفي لـ63.6 مليون شيء تراثي رقمي، و106 تحليلات تسأل: أي بلد أنتج أكثر؟ وما نسبة المادة الحرة الاستخدام؟",
+    "descEn": "Europeana: a descriptive index of 63.6 million digital heritage objects, 106 analyses asking which country produced the most and how much of it is openly reusable.",
+    "group": "data"
+  },
+  {
+    "repo": "faostat",
+    "url": "https://github.com/younus-ms/faostat",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "فاوستات — مصر والغذاء والزراعة",
+    "nameEn": "FAOSTAT — Egypt, food and farming",
+    "descAr": "فاوستات: 39 مؤشرًا زراعيًا وغذائيًا لمصر وتسع دول، و105 تحليلًا تسأل: هل يكفي إنتاج القمح؟ وأين ذهبت المساحة المزروعة؟",
+    "descEn": "FAOSTAT: 39 farm and food series for Egypt and nine comparators, 105 analyses on whether wheat output keeps up and where the harvested area went.",
+    "group": "data"
+  },
+  {
+    "repo": "higgsfield-video",
+    "url": "https://github.com/younus-ms/higgsfield-video",
+    "language": "JavaScript",
+    "topics": [
+      "ad-generator",
+      "ai-video",
+      "arabic",
+      "web-app"
+    ],
+    "nameAr": "إعلان ستوديو (I3lan Studio)",
+    "nameEn": "I3lan Studio",
+    "descAr": "واجهة لتوليد إعلانات منتجات قصيرة: صورة، قالب، نص، معاينة.",
+    "descEn": "A studio for short product ads: image, template, copy, live preview.",
+    "group": "apps"
+  },
+  {
+    "repo": "invoice-ar",
+    "url": "https://github.com/younus-ms/invoice-ar",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "freelancers",
+      "invoicing",
+      "offline",
+      "pwa"
+    ],
+    "nameAr": "فاتورة",
+    "nameEn": "Invoice AR",
+    "descAr": "تطبيق فواتير عربي يعمل بدون إنترنت للعاملين بالحساب الحر والمحلات الصغيرة.",
+    "descEn": "An Arabic invoicing app that works offline, for freelancers and small shops.",
+    "group": "apps"
+  },
+  {
+    "repo": "java-development-lab",
+    "url": "https://github.com/younus-ms/java-development-lab",
+    "language": "HTML",
+    "topics": [
+      "code-review",
+      "education",
+      "java",
+      "offline",
+      "secure-coding",
+      "simulator",
+      "spring-boot",
+      "training"
+    ],
+    "nameAr": "مختبر تدريب جافا",
+    "nameEn": "Java Development Lab",
+    "descAr": "مختبر تدريب جافا يعمل بدون إنترنت في ملف HTML واحد: ٣٥ تحدّيًا لاكتشاف الأخطاء في الكود، ومحاكي جافا، و٩ معامل موجّهة، مع وضع المدرّب وتصدير CSV.",
+    "descEn": "Offline Java practice lab in one HTML file: 35 code-defect challenges, a Java code simulator, 9 guided labs, trainer mode with CSV export.",
+    "group": "apps"
+  },
+  {
+    "repo": "minisiem",
+    "url": "https://github.com/younus-ms/minisiem",
+    "language": "JavaScript",
+    "topics": [
+      "detection-rules",
+      "log-analysis",
+      "nodejs",
+      "security",
+      "siem"
+    ],
+    "nameAr": "ميني سيم",
+    "nameEn": "MiniSIEM",
+    "descAr": "تحليل سجلات وكشف أحداث أمنية بقواعد قابلة للتعديل.",
+    "descEn": "Log analysis and security event detection with editable rules.",
+    "group": "apps"
+  },
+  {
+    "repo": "mishi",
+    "url": "https://github.com/younus-ms/mishi",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "computer-vision",
+      "gait-analysis",
+      "on-device",
+      "pwa"
+    ],
+    "nameAr": "مِشية",
+    "nameEn": "Mishi",
+    "descAr": "تطبيق ويب عربي يحلّل المشي من فيديو هاتف، على الجهاز نفسه. الفيديو لا يُرفع لأي خادم.",
+    "descEn": "Gait analysis from phone video. Arabic PWA that runs fully on the device; no video is uploaded.",
+    "group": "apps"
+  },
+  {
+    "repo": "mushaf",
+    "url": "https://github.com/younus-ms/mushaf",
+    "language": "JavaScript",
+    "topics": [
+      "android",
+      "arabic",
+      "offline",
+      "quran",
+      "reader",
+      "tafsir"
+    ],
+    "nameAr": "المصحف",
+    "nameEn": "Mushaf",
+    "descAr": "قارئ مصحف المدينة كامل، ٦٠٤ صفحة و١٥ سطراً، مع التفسير الميسر — يعمل بدون إنترنت.",
+    "descEn": "A complete Madinah-mushaf reader, 604 pages with 15 lines each, with Al-Muyassar tafsir, fully offline.",
+    "group": "books"
+  },
+  {
+    "repo": "mushaf-muyassar",
+    "url": "https://github.com/younus-ms/mushaf-muyassar",
+    "language": "JavaScript",
+    "topics": [
+      "accessibility",
+      "arabic",
+      "offline",
+      "quran",
+      "tajweed"
+    ],
+    "nameAr": "المصحف الميسّر المجوّد",
+    "nameEn": "Mushaf Muyassar Mujawwad",
+    "descAr": "مصحف مجوّد ملوّن مجاني يعمل بدون إنترنت، مصمّم ليكون أوضح للقراءة.",
+    "descEn": "A free, offline, colour-coded tajweed mushaf designed to be easier to read.",
+    "group": "books"
+  },
+  {
+    "repo": "nasa-ceres-top-of-atmosphere-radiation",
+    "url": "https://github.com/younus-ms/nasa-ceres-top-of-atmosphere-radiation",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "توازن الإشعاع الأرضي — ناسا",
+    "nameEn": "NASA CERES radiation balance",
+    "descAr": "ناسا CERES: توازن الإشعاع عند حد الغلاف الجوي، و110 تحليلات وست محاكاة تسأل: هل تتسع فجوة الطاقة؟ وأي منطقة تحبس الحرارة أكثر؟",
+    "descEn": "NASA CERES: the top-of-atmosphere radiation balance in 110 analyses and six simulations, asking whether the energy imbalance is widening and which region traps most heat.",
+    "group": "data"
+  },
+  {
+    "repo": "natural-earth-map-data",
+    "url": "https://github.com/younus-ms/natural-earth-map-data",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "بيانات الخرائط الطبيعية",
+    "nameEn": "Natural Earth map data",
+    "descAr": "Natural Earth: 24 طبقة خرائط و101 تحليل يفحص الحدود والمحافظات والمطارات والموانئ ويسأل: أي دولة لها أكثر جيران بريين؟ وأين تتكدس المدن؟",
+    "descEn": "Natural Earth: 24 map layers and 101 analyses testing borders, governorates, airports and ports, asking which country has the most land neighbours and where cities cluster.",
+    "group": "data"
+  },
+  {
+    "repo": "pdpl-shield",
+    "url": "https://github.com/younus-ms/pdpl-shield",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "compliance",
+      "data-protection",
+      "egypt",
+      "pdpl",
+      "privacy"
+    ],
+    "nameAr": "درع PDPL",
+    "nameEn": "PDPL Shield",
+    "descAr": "تقييم جاهزية للامتثال لقانون حماية البيانات الشخصية المصري.",
+    "descEn": "A readiness assessment for Egypt's personal data protection law.",
+    "group": "apps"
+  },
+  {
+    "repo": "premo",
+    "url": "https://github.com/younus-ms/premo",
+    "language": "Python",
+    "topics": [
+      "data-processing",
+      "dataset",
+      "healthcare",
+      "llm-training",
+      "python"
+    ],
+    "nameAr": "PreMo — تجهيز بيانات",
+    "nameEn": "PreMo data preparation",
+    "descAr": "سكربت بايثون يحوّل بيانات PreMo لصيغة تعليمات جاهزة للتدريب.",
+    "descEn": "A Python script that turns PreMo data into instruction data ready for training.",
+    "group": "other"
+  },
+  {
+    "repo": "remote-support",
+    "url": "https://github.com/younus-ms/remote-support",
+    "language": "JavaScript",
+    "topics": [
+      "nodejs",
+      "relay-server",
+      "remote-support",
+      "windows-client"
+    ],
+    "nameAr": "دعم فني عن بُعد",
+    "nameEn": "RemoteSupport",
+    "descAr": "سيرفر وسيط وعميل ويندوز ولوحات ويب لجلسات دعم فني.",
+    "descEn": "A relay server, a Windows client and web consoles for remote support sessions.",
+    "group": "apps"
+  },
+  {
+    "repo": "restaurant-cs",
+    "url": "https://github.com/younus-ms/restaurant-cs",
+    "language": "JavaScript",
+    "topics": [
+      "admin-dashboard",
+      "chatbot",
+      "customer-service",
+      "nodejs",
+      "restaurant"
+    ],
+    "nameAr": "مساعد طلبات المطاعم",
+    "nameEn": "Restaurant Order Assistant",
+    "descAr": "نظام خدمة عملاء لمطعم: مساعد آلي للطلبات ولوحة إدارة.",
+    "descEn": "A restaurant customer-service system: an order assistant and an admin panel.",
+    "group": "apps"
+  },
+  {
+    "repo": "secure-coding",
+    "url": "https://github.com/younus-ms/secure-coding",
+    "language": "HTML",
+    "topics": [
+      "appsec",
+      "bilingual",
+      "labs",
+      "privacy",
+      "secure-coding",
+      "training"
+    ],
+    "nameAr": "استوديو الكود الآمن",
+    "nameEn": "SecureCode Studio",
+    "descAr": "تمارين عملية في الأمن السيبراني وحماية البيانات، بالعربي والإنجليزي.",
+    "descEn": "Hands-on secure coding and data privacy exercises, in Arabic and English.",
+    "group": "apps"
+  },
+  {
+    "repo": "sportsr-sports-and-athletics-datasets",
+    "url": "https://github.com/younus-ms/sportsr-sports-and-athletics-datasets",
+    "language": "Python",
+    "topics": [],
+    "nameAr": "بيانات الرياضة والألعاب",
+    "nameEn": "sportsR",
+    "descAr": "sportsR: 123 موسمًا إنجليزيًا و91 إيطاليًا وسجلات تنس وسلة، و125 تحليلًا تسأل: هل ما زالت الأرض تفوز؟ وهل تراجع الحضور؟",
+    "descEn": "sportsR: 123 English and 91 Italian football seasons plus tennis and basketball records, 125 analyses asking whether home advantage is fading and attendance falling.",
+    "group": "data"
+  },
+  {
+    "repo": "stepway",
+    "url": "https://github.com/younus-ms/stepway",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "automotive",
+      "offline",
+      "pwa",
+      "renault-stepway"
+    ],
+    "nameAr": "دليل ستيب واي",
+    "nameEn": "Stepway",
+    "descAr": "تطبيق ويب عربي (RTL) لملاك رينو ستيب واي في مصر: الأعطال، لمبات التابلوه، الصيانة، وقايمة فحص قبل الشراء. يعمل بدون إنترنت بعد أول فتح.",
+    "descEn": "Arabic offline-first owners guide for the Renault Stepway in Egypt: faults, dashboard lights, maintenance, pre-purchase checklist.",
+    "group": "apps"
+  },
+  {
+    "repo": "toddler-app",
+    "url": "https://github.com/younus-ms/toddler-app",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "edtech",
+      "games",
+      "offline",
+      "pwa",
+      "toddlers"
+    ],
+    "nameAr": "تطبيق تعليمي للأطفال تحت ثلاث سنوات",
+    "nameEn": "Toddler App",
+    "descAr": "ألعاب تعليمية بسيطة للأطفال أقل من ثلاث سنوات، بدون إنترنت.",
+    "descEn": "Simple learning games for children under three, offline.",
+    "group": "apps"
+  },
+  {
+    "repo": "trainer-platform",
+    "url": "https://github.com/younus-ms/trainer-platform",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "booking",
+      "marketplace",
+      "nodejs",
+      "recommendations",
+      "sqlite"
+    ],
+    "nameAr": "مدربي — منصة المدربين",
+    "nameEn": "Mudarribi Platform",
+    "descAr": "دليل مدربين بحجز وتوصية آلية وتقييمات.",
+    "descEn": "A trainer directory with booking, recommendations and ratings.",
+    "group": "apps"
+  },
+  {
+    "repo": "ucdp-conflict-data",
+    "url": "https://github.com/younus-ms/ucdp-conflict-data",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "سجل النزاع — بيانات UCDP",
+    "nameEn": "Conflict Record — UCDP data",
+    "descAr": "UCDP إصدار 26.1: ستة ملفات رسمية من 1946 إلى 2025 لمصر و11 دولة، ومئة تحليل تسأل: هل تراجع العنف المنظّم؟ وأين يتركّز؟",
+    "descEn": "UCDP release 26.1: six official files from 1946 to 2025 for Egypt and eleven neighbours, with 100 analyses asking whether organised violence declined and where it concentrates.",
+    "group": "data"
+  },
+  {
+    "repo": "unicef-open-data",
+    "url": "https://github.com/younus-ms/unicef-open-data",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "أطفال مصر والعالم — يونيسف",
+    "nameEn": "UNICEF open data",
+    "descAr": "يونيسف: 26 مؤشرًا عن الأطفال والنساء لمصر وخمس دول، و58 تحليلًا تسأل: هل تراجع موت الأطفال؟ وهل وصل التطعيم إلى الجميع؟",
+    "descEn": "UNICEF: 26 child and maternal indicators for Egypt and five comparators, 58 analyses on whether child mortality fell and whether immunisation reached everyone.",
+    "group": "data"
+  },
+  {
+    "repo": "world-bank-development-indicators",
+    "url": "https://github.com/younus-ms/world-bank-development-indicators",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "البنك الدولي — مؤشرات التنمية",
+    "nameEn": "World Bank Development Indicators",
+    "descAr": "البنك الدولي 1990–2024: عشرة مؤشرات لمصر وست دول، ومئة تحليل تسأل: هل تحسّن نصيب الفرد فعلًا؟ ومتى انفصل نمو السكان عن الكهرباء؟",
+    "descEn": "World Bank 1990-2024: ten indicators for Egypt and six comparators, 100 analyses asking whether income per person really improved and when population growth stopped tracking electricity.",
+    "group": "data"
+  },
+  {
+    "repo": "younis-ai",
+    "url": "https://github.com/younus-ms/younis-ai",
+    "language": "JavaScript",
+    "topics": [
+      "accessibility",
+      "arabic",
+      "case-registry",
+      "chatbot",
+      "down-syndrome",
+      "llm"
+    ],
+    "nameAr": "يونس AI",
+    "nameEn": "Younis AI",
+    "descAr": "مساعد عربي لمتلازمة داون: بوتات موضوعية بمصادر، وسجل حالات.",
+    "descEn": "An Arabic assistant for Down syndrome: topic bots with sources, and a case registry.",
+    "group": "apps"
+  },
+  {
+    "repo": "zenodo",
+    "url": "https://github.com/younus-ms/zenodo",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "مستودع زينودو",
+    "nameEn": "Zenodo",
+    "descAr": "زينودو (CERN): سجلات بحثية لثماني دول و104 تحليلات تسأل: أي مجال يهيمن على الإيداع؟ وهل المادة المفتوحة هي الغالب فعلًا؟",
+    "descEn": "Zenodo (CERN): research records for eight countries, 104 analyses asking which field dominates deposits and whether open material really is the majority.",
+    "group": "data"
+  },
+  {
+    "repo": "ziyara",
+    "url": "https://github.com/younus-ms/ziyara",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "field-service",
+      "it-support",
+      "marketplace",
+      "nodejs",
+      "payments"
+    ],
+    "nameAr": "زيارة",
+    "nameEn": "Ziyara",
+    "descAr": "منصة وسيطة بين الشركات والفنيين لزيارات ميدانية بدفع داخل المنصة.",
+    "descEn": "A marketplace connecting companies with field technicians, with in-platform payment.",
+    "group": "apps"
+  }
+]
