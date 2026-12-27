@@ -68,6 +68,7 @@ const OVERRIDES = {
   'fao-giews-food-price-and-early-warning-data': { nameEn: 'FAO GIEWS food prices and early warning' },
   'mens-olympic-basketball-atlas': { nameEn: "Men's Olympic basketball atlas" },
   'nasa-earthdata-catalogue-atlas': { nameEn: 'NASA Earthdata catalogue atlas' },
+  'nasa-nex-gddp-egypt-climate-projections': { nameEn: 'NASA NEX-GDDP-CMIP6 v2.0' },
   'nasa-gibs-imagery-atlas': { nameEn: 'NASA GIBS imagery atlas' },
   'un-population-census-datasets': { nameEn: 'UN Population census datasets' },
   'who-afro-data-portal': { nameEn: 'WHO AFRO data portal' },
