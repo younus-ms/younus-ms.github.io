@@ -430,8 +430,8 @@ footer a{color:var(--accent);text-decoration:none}
 footer a:hover{text-decoration:underline}
 
 @media (max-width:520px){
-  .hero-inner{padding:30px 0 22px;flex-direction:column;align-items:flex-start}
   .wrap{padding:0 16px}
+  .hero-inner{padding:30px 0 22px;flex-direction:column;align-items:flex-start}
   nav.jump .wrap{padding:8px 16px}
   .grid{grid-template-columns:1fr}
   .card{padding:16px}
