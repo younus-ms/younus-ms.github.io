@@ -111,12 +111,72 @@
     "repo": "amis-agricultural-market-data",
     "url": "https://github.com/younus-ms/amis-agricultural-market-data",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "أسواق الغذاء والحبوب",
     "nameEn": "Amis Agricultural Market Data",
     "descAr": "لقطة من قاعدة بيانات AMIS التي تنشرها الفاو: أربعة محاصيل — القمح والأرز والذرة وفول الصويا — لكل واحد ميزان كامل، و105 تحليلات مرقّمة في 12 قسمًا.",
     "descEn": "A snapshot of the FAO-published AMIS database: wheat, rice, maize and soybean, each with a full balance sheet, and 105 numbered analyses in 12 sections.",
     "group": "data"
+  },
+  {
+    "repo": "astronomy-lab",
+    "url": "https://github.com/younus-ms/astronomy-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "astronomy",
+      "education",
+      "english",
+      "interactive-lab",
+      "physics"
+    ],
+    "nameAr": "مختبر الفلك",
+    "nameEn": "Astronomy Lab",
+    "descAr": "مختبر الفلك — ١٠٠ محطة تفاعلية تحسب السماء من المعادلات: الكرة السماوية، السماء من الأرض، المجموعة الشمسية، المدارات، النجوم والمجرات. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Astronomy Lab — 100 interactive stations that compute the sky from the equations: celestial sphere, sky from the ground, solar system, orbits, stars and galaxies. One offline…",
+    "group": "apps"
+  },
+  {
+    "repo": "aviation-lab",
+    "url": "https://github.com/younus-ms/aviation-lab",
+    "language": "HTML",
+    "topics": [
+      "aerodynamics",
+      "arabic",
+      "aviation",
+      "education",
+      "english",
+      "interactive-lab"
+    ],
+    "nameAr": "مختبر الطيران",
+    "nameEn": "Aviation Lab",
+    "descAr": "مختبر الطيران — ١٠٠ محطة تفاعلية: كل رقم على الشاشة محسوب من معادلة الطيران، من الرفع والسحب والأداء لاستهلاك الوقود والمدارات. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Aviation Lab — 100 interactive stations, every number computed from the flight equation: lift, drag, performance, fuel and orbits. One offline HTML file, Arabic and English.",
+    "group": "apps"
+  },
+  {
+    "repo": "blockchain-crypto-lab",
+    "url": "https://github.com/younus-ms/blockchain-crypto-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "blockchain",
+      "cryptocurrency",
+      "education",
+      "english",
+      "interactive-lab"
+    ],
+    "nameAr": "مختبر البلوك تشين والعملات الرقمية",
+    "nameEn": "Blockchain Crypto Lab",
+    "descAr": "مختبر البلوك تشين والعملات الرقمية — ١٠٠ محطة: الهاش والتعدين، الإجماع، الإقراض، الرول أب، الخصوصية والتهديد الكمومي، كل واحدة حاجة تعملها بإيدك. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Blockchain & Crypto Lab — 100 stations: hashing and mining, consensus, lending, rollups, privacy and the quantum threat, each one something you do yourself. One…",
+    "group": "apps"
   },
   {
     "repo": "cairo-atlas",
@@ -136,10 +196,34 @@
     "group": "data"
   },
   {
+    "repo": "calculus-lab",
+    "url": "https://github.com/younus-ms/calculus-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "calculus",
+      "education",
+      "english",
+      "interactive-lab",
+      "mathematics"
+    ],
+    "nameAr": "مختبر التفاضل والتكامل",
+    "nameEn": "Calculus Lab",
+    "descAr": "مختبر التفاضل والتكامل — ١٠٠ محطة تفاعلية: النهايات، المشتقة، التكامل والمتسلسلات، مرسومة ومحسوبة لحظة بلحظة. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Calculus Lab — 100 interactive stations on limits, derivatives, integrals and series, drawn and computed live. One offline HTML file, Arabic and English.",
+    "group": "apps"
+  },
+  {
     "repo": "camelbert-arabic-nlp-models",
     "url": "https://github.com/younus-ms/camelbert-arabic-nlp-models",
     "language": "Python",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "نماذج كامل للعربية",
     "nameEn": "CAMeLBERT Arabic NLP models",
     "descAr": "نماذج CAMeLBERT العربية: 119 تحليلًا و302 رقمًا محسوبًا وخمس محاكاة تسأل أي النماذج أكبر؟ وعلى أي بيانات عربية دُرّبت؟",
@@ -165,6 +249,61 @@
     "group": "apps"
   },
   {
+    "repo": "crypto-lab",
+    "url": "https://github.com/younus-ms/crypto-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "cryptography",
+      "education",
+      "english",
+      "interactive-lab",
+      "security"
+    ],
+    "nameAr": "مختبر التشفير",
+    "nameEn": "Crypto Lab",
+    "descAr": "مختبر التشفير — ١٠٠ محطة: AES وSHA-256 وHMAC وPBKDF2 وscrypt وArgon2id وChaCha20 وRSA وDiffie-Hellman وECDSA وShamir مكتوبة من الصفر، وفي محطات الهجوم تكسرها بنفسك. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Cryptography Lab — 100 stations: AES, SHA-256, HMAC, PBKDF2, scrypt, Argon2id, ChaCha20, RSA, Diffie-Hellman, ECDSA and Shamir written from scratch,…",
+    "group": "apps"
+  },
+  {
+    "repo": "cybersecurity-lab",
+    "url": "https://github.com/younus-ms/cybersecurity-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "cybersecurity",
+      "education",
+      "english",
+      "interactive-lab",
+      "security"
+    ],
+    "nameAr": "مختبر الأمن السيبراني",
+    "nameEn": "Cybersecurity Lab",
+    "descAr": "مختبر الأمن السيبراني — ١٠٠ محطة هجوم ودفاع على أهداف وهمية داخل الصفحة: حقن SQL، SSRF، تصيّد، اعتراض، حركة جانبية، ثم تفعّل الدفاع وتعيد الهجوم. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Cybersecurity Lab — 100 attack and defence stations against in-page targets: SQL injection, SSRF, phishing, interception, lateral movement, then turn the defence on…",
+    "group": "apps"
+  },
+  {
+    "repo": "databases-lab",
+    "url": "https://github.com/younus-ms/databases-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "databases",
+      "education",
+      "english",
+      "interactive-lab",
+      "sql",
+      "sqlite"
+    ],
+    "nameAr": "مختبر قواعد البيانات",
+    "nameEn": "Databases Lab",
+    "descAr": "مختبر قواعد البيانات — ١٠٠ محطة على محرّك SQLite حقيقي (WebAssembly) جوّه الصفحة: المفاتيح، التطبيع، الفهارس، خطط الاستعلام، المعاملات والصلاحيات. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Databases Lab — 100 stations on a real in-page SQLite engine (WebAssembly): keys, normalisation, indexes, query plans, transactions and privileges. One offline HTML…",
+    "group": "apps"
+  },
+  {
     "repo": "date-converter",
     "url": "https://github.com/younus-ms/date-converter",
     "language": "HTML",
@@ -180,6 +319,42 @@
     "nameEn": "Date Converter",
     "descAr": "تحويل بين الهجري والقبطي والميلادي مع التقويم الجدولي.",
     "descEn": "Convert between Hijri, Coptic and Gregorian dates, with a table view.",
+    "group": "apps"
+  },
+  {
+    "repo": "dive-sub-lab",
+    "url": "https://github.com/younus-ms/dive-sub-lab",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "diving",
+      "education",
+      "english",
+      "interactive-lab",
+      "physics"
+    ],
+    "nameAr": "مختبر الغطس والغواصات",
+    "nameEn": "Diving and Submarine Lab",
+    "descAr": "مختبر الغطس والغواصات — ١٠٠ محطة في فيزياء الغطس: الضغط، العوّامة، الغازات، الأمان والغواصات، وكل رقم محسوب من معادلته لحظة العرض. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Diving & Submarine Lab — 100 stations on the physics of diving and submarines: pressure, buoyancy, gas laws, safety, hulls; every number computed from its equation at render time.…",
+    "group": "apps"
+  },
+  {
+    "repo": "drone-lab",
+    "url": "https://github.com/younus-ms/drone-lab",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "drones",
+      "education",
+      "english",
+      "interactive-lab",
+      "robotics"
+    ],
+    "nameAr": "مختبر الدرونز",
+    "nameEn": "Drone Lab",
+    "descAr": "مختبر الدرونز — ١٠٠ محطة تفاعلية في الطيران متعدد المراوح: الدفع، الثبات، البطارية، الملاحة والمهام. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Drone Lab — 100 interactive stations on multirotor flight: thrust, stability, battery, navigation and missions. One offline HTML file, Arabic and English.",
     "group": "apps"
   },
   {
@@ -285,6 +460,42 @@
     "group": "data"
   },
   {
+    "repo": "h01-brain-cube",
+    "url": "https://github.com/younus-ms/h01-brain-cube",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "education",
+      "english",
+      "interactive-lab",
+      "neuroscience",
+      "visualization"
+    ],
+    "nameAr": "مكعب المليمتر",
+    "nameEn": "H01 brain cube",
+    "descAr": "H01 — مكعب المليمتر: محاكي تفاعلي لمليمتر مكعب واحد من قشرة المخ البشري كما نُشر في Science في مايو ٢٠٢٤، برحلة عبر الأوعية والخلايا والمشابك والنشاط. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "H01 — The Cubic Millimeter: an interactive simulator of one cubic millimetre of human cortex, published as H01 in Science (May 2024), with a journey through…",
+    "group": "apps"
+  },
+  {
+    "repo": "hard-ideas-lab",
+    "url": "https://github.com/younus-ms/hard-ideas-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "education",
+      "english",
+      "interactive-lab",
+      "physics",
+      "science"
+    ],
+    "nameAr": "مختبر الأفكار الصعبة",
+    "nameEn": "Hard Ideas Lab",
+    "descAr": "مختبر الأفكار الصعبة — ١٠٠ محطة محاكاة لأفكار يصعب شرحها بالكلام: النفق الكمومي، الشق المزدوج، تمدد الزمن، تماثل القوة، الانتشار، الإنتروبيا، والاحتباس الحراري. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Hard Ideas Lab — 100 simulation stations for ideas that resist plain explanation: tunnelling, the double slit, time dilation, the square-cube law,…",
+    "group": "apps"
+  },
+  {
     "repo": "higgsfield-video",
     "url": "https://github.com/younus-ms/higgsfield-video",
     "language": "JavaScript",
@@ -352,12 +563,36 @@
     "repo": "masader-arabic-nlp-catalogue",
     "url": "https://github.com/younus-ms/masader-arabic-nlp-catalogue",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "masader",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "كتالوج مسادر",
     "nameEn": "Masader Arabic Nlp Catalogue",
     "descAr": "تحليل كتالوج «مسادر» للبيانات العربية: 1,164 سجلاً ببياناتها الوصفية (اللهجة والشكل والحجم والترخيص والمهام والجهة والسنة)، و101 تحليل في ثمانية أقسام.",
     "descEn": "An analysis of the Masader catalogue of Arabic datasets: 1,164 records with full metadata (dialect, form, volume, licence, tasks, provider, year), and 101 analyses in eight sections.",
     "group": "data"
+  },
+  {
+    "repo": "maths-lab",
+    "url": "https://github.com/younus-ms/maths-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "education",
+      "english",
+      "interactive-lab",
+      "mathematics"
+    ],
+    "nameAr": "مختبر الرياضيات",
+    "nameEn": "Maths Lab",
+    "descAr": "مختبر الرياضيات — ١٠٠ محطة تفاعلية: كل فكرة تتحرك بالرسم والسحب، والأرقام محسوبة على الشاشة لحظة بلحظة. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Maths Lab — 100 interactive stations: every idea moves by drawing and dragging, with the numbers computed live on screen. One offline HTML file, Arabic and English.",
+    "group": "apps"
   },
   {
     "repo": "minisiem",
@@ -391,6 +626,42 @@
     "nameEn": "Mishi",
     "descAr": "تطبيق ويب عربي يحلّل المشي من فيديو هاتف، على الجهاز نفسه. الفيديو لا يُرفع لأي خادم.",
     "descEn": "Gait analysis from phone video. Arabic PWA that runs fully on the device; no video is uploaded.",
+    "group": "apps"
+  },
+  {
+    "repo": "mishi-android",
+    "url": "https://github.com/younus-ms/mishi-android",
+    "language": "Java",
+    "topics": [
+      "android",
+      "arabic",
+      "english",
+      "gait-analysis",
+      "java",
+      "pose-estimation"
+    ],
+    "nameAr": "مِشي — تطبيق أندرويد",
+    "nameEn": "Mishi Android app",
+    "descAr": "مِشي — تطبيق أندرويد لتحليل المشية بالكاميرا: يقرأ هيكل الجسم ونقاطه عبر ML Kit Pose، ومحرّك مشية يحسب الزوايا والإيقاع ويرسم التقرير. كود المصدر كامل بلغة جافا.",
+    "descEn": "Mishi — an Android app that reads gait from the camera: body landmarks through ML Kit Pose, and a gait engine that computes angles and cadence and draws the report. Full Java source.",
+    "group": "apps"
+  },
+  {
+    "repo": "moore-law-lab",
+    "url": "https://github.com/younus-ms/moore-law-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "education",
+      "electronics",
+      "english",
+      "ict",
+      "interactive-lab"
+    ],
+    "nameAr": "معمل قانون مور",
+    "nameEn": "Moore's Law Lab",
+    "descAr": "معمل قانون مور — محاكاة أوفلاين لدرس 1-1 (ICT، البكالوريا، الترم الأول): مقياس لوغاريتمي وخطي، حاسبة التضاعف، مقارنة فترات، وتمارين بتغذية راجعة فورية. ملف واحد، عربي وإنجليزي.",
+    "descEn": "Moore's Law Lab — an offline companion for Baccalaureate ICT Term 1 Lesson 1-1: log and linear scales, a doubling calculator, an era comparison, and repeatable exercises…",
     "group": "apps"
   },
   {
@@ -463,11 +734,71 @@
     "group": "data"
   },
   {
+    "repo": "nazar-vision-app",
+    "url": "https://github.com/younus-ms/nazar-vision-app",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "education",
+      "english",
+      "health",
+      "interactive-lab",
+      "vision"
+    ],
+    "nameAr": "نظر",
+    "nameEn": "Nazar Vision App",
+    "descAr": "نظر — فحص نظر منزلي تقديري وتمارين راحة للعين في ملف واحد يعمل بدون إنترنت: حدة الإبصار، الاستجماتيزم، عمى الألوان، وتنبيه واضح بأنه ليس بديلًا عن طبيب العيون. عربي وإنجليزي.",
+    "descEn": "Nazar — estimated home vision screening and eye-comfort exercises in one offline file: visual acuity, astigmatism, colour vision, with a clear note that it does not…",
+    "group": "apps"
+  },
+  {
+    "repo": "networking-lab",
+    "url": "https://github.com/younus-ms/networking-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "education",
+      "english",
+      "interactive-lab",
+      "networking",
+      "tcp-ip"
+    ],
+    "nameAr": "مختبر الشبكات",
+    "nameEn": "Networking Lab",
+    "descAr": "مختبر الشبكات — ١٠٠ محطة على OSI وEthernet وARP وIP والتوجيه وTCP/UDP وDNS وDHCP وHTTP وTLS وWi-Fi وVLAN وNAT والجدران النارية وVPN والتبديل واستكشاف الأعطال. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Networking Lab — 100 stations on OSI, Ethernet, ARP, IP, routing, TCP/UDP, DNS, DHCP, HTTP, TLS, Wi-Fi, VLAN, NAT, firewalls, VPN, switching and…",
+    "group": "apps"
+  },
+  {
+    "repo": "nuclear-lab",
+    "url": "https://github.com/younus-ms/nuclear-lab",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "education",
+      "english",
+      "interactive-lab",
+      "nuclear-physics",
+      "physics"
+    ],
+    "nameAr": "مختبر الطاقة الذرية والنووية",
+    "nameEn": "Atomic & Nuclear Energy Lab",
+    "descAr": "مختبر الطاقة الذرية والنووية — ١٠٠ محطة في فيزياء الذرة والنواة: الطيف، الربط النووي، الاضمحلال، الجرعات، الانشطار، الاندماج والسلامة، بحدود كل نموذج مكتوبة على الصفحة. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Atomic & Nuclear Energy Lab — 100 stations on atomic and nuclear physics: spectra, binding, decay, dose, fission, fusion and safety, with each…",
+    "group": "apps"
+  },
+  {
     "repo": "open-transit-feed-catalogues",
     "url": "https://github.com/younus-ms/open-transit-feed-catalogues",
     "language": "HTML",
-    "topics": [],
-    "nameAr": "كتالوجات تغذيات النقل المفتوحة — تحليل ومحاكاة",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "كتالوجات تغذيات النقل المفتوحة",
     "nameEn": "Open Transit Feed Catalogues",
     "descAr": "كتالوجات تغذيات النقل: 121 تحليلًا في عشرة أقسام تسأل أي المدن تنشر GTFS فعلًا؟ وأي المشغّلين بلا ترخيص واضح؟",
     "descEn": "Transit feed catalogues: 121 analyses in ten sections asking which cities actually publish GTFS and how many operators declare no usable licence.",
@@ -477,7 +808,13 @@
     "repo": "openstreetmap-egypt-extract-geofabrik",
     "url": "https://github.com/younus-ms/openstreetmap-egypt-extract-geofabrik",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "خرائط الشارع المفتوحة — مصر",
     "nameEn": "OpenStreetMap Egypt extract",
     "descAr": "مستخرج OpenStreetMap لمصر: 21.5 مليون نقطة و2.4 مليون خط، و102 تحليل في 9 أقسام تسأل أين تتكدس الطرق والمباني؟ وأي المحافظات أكثر نقاط اهتمام؟",
@@ -518,6 +855,42 @@
     "descAr": "سكربت بايثون يحوّل بيانات PreMo لصيغة تعليمات جاهزة للتدريب.",
     "descEn": "A Python script that turns PreMo data into instruction data ready for training.",
     "group": "other"
+  },
+  {
+    "repo": "programming-lab",
+    "url": "https://github.com/younus-ms/programming-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "computer-science",
+      "education",
+      "english",
+      "interactive-lab",
+      "programming"
+    ],
+    "nameAr": "مختبر البرمجة",
+    "nameEn": "Programming Lab",
+    "descAr": "مختبر البرمجة — ١٠٠ محطة: برنامج حقيقي يتنفّذ سطرًا بسطر، لوحة متغيّرات، مكدّس استدعاء، ورسم للذاكرة والمؤشرات والشجرة. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Programming Lab — 100 stations: a real program stepping line by line, a variables panel, the call stack, and drawings of memory, pointers and trees. One offline HTML file, Arabic and English.",
+    "group": "apps"
+  },
+  {
+    "repo": "protocol-lab",
+    "url": "https://github.com/younus-ms/protocol-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "education",
+      "english",
+      "interactive-lab",
+      "networking",
+      "protocols"
+    ],
+    "nameAr": "مختبر البروتوكولات",
+    "nameEn": "Protocol Lab",
+    "descAr": "مختبر البروتوكولات — ١٠٠ محطة: كل حقل بايت بايت وآلة الحالة تتحرك قدامك، من TCP وTLS وHTTP وDNS وQUIC لـ SSH وSNMP. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Protocol Lab — 100 stations: every field byte by byte and the state machine moving, from TCP, TLS, HTTP, DNS and QUIC to SSH and SNMP. One offline HTML file, Arabic and English.",
+    "group": "apps"
   },
   {
     "repo": "remote-support",
@@ -574,7 +947,13 @@
     "repo": "smithsonian-open-access",
     "url": "https://github.com/younus-ms/smithsonian-open-access",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "سميثسونيان — المجموعات المفتوحة",
     "nameEn": "Smithsonian Open Access",
     "descAr": "سميثسونيان المفتوحة: 16.7 مليون سجل، و100 تحليل في 12 قسمًا تسأل ما الذي تحتفظ به المتاحف الأمريكية عن مصر؟ وكم منها مفتوح الاستخدام؟",
@@ -591,6 +970,24 @@
     "descAr": "sportsR: 123 موسمًا إنجليزيًا و91 إيطاليًا وسجلات تنس وسلة، و125 تحليلًا تسأل: هل ما زالت الأرض تفوز؟ وهل تراجع الحضور؟",
     "descEn": "sportsR: 123 English and 91 Italian football seasons plus tennis and basketball records, 125 analyses asking whether home advantage is fading and attendance falling.",
     "group": "data"
+  },
+  {
+    "repo": "statistics-lab",
+    "url": "https://github.com/younus-ms/statistics-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-science",
+      "education",
+      "english",
+      "interactive-lab",
+      "statistics"
+    ],
+    "nameAr": "مختبر الإحصائيات",
+    "nameEn": "Statistics Lab",
+    "descAr": "مختبر الإحصائيات — ١٠٠ محطة من وصف البيانات للتوزيعات والاختبارات والإحصاء الطبي، بمتغيّر واحد ورسم يتغيّر معه وأرقام حقيقية. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Statistics Lab — 100 stations from describing data to distributions, tests and medical statistics, with one control, a drawing that follows it and real numbers. One offline HTML file,…",
+    "group": "apps"
   },
   {
     "repo": "stepway",
@@ -678,6 +1075,44 @@
     "descAr": "يونيسف: 26 مؤشرًا عن الأطفال والنساء لمصر وخمس دول، و58 تحليلًا تسأل: هل تراجع موت الأطفال؟ وهل وصل التطعيم إلى الجميع؟",
     "descEn": "UNICEF: 26 child and maternal indicators for Egypt and five comparators, 58 analyses on whether child mortality fell and whether immunisation reached everyone.",
     "group": "data"
+  },
+  {
+    "repo": "virt-lab",
+    "url": "https://github.com/younus-ms/virt-lab",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "containers",
+      "docker",
+      "education",
+      "english",
+      "interactive-lab",
+      "virtualization"
+    ],
+    "nameAr": "مختبر المحاكاة الافتراضية والحاويات",
+    "nameEn": "Virtualization & Containers Lab",
+    "descAr": "مختبر المحاكاة الافتراضية والحاويات — ١٠٠ محطة على الأجهزة الافتراضية والحاويات: العزل، الصور، Docker، Kubernetes، الشبكات والذاكرة. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Virtualization & Containers Lab — 100 stations on virtual machines and containers: isolation, images, Docker, Kubernetes, networking and memory. One offline HTML file, Arabic and…",
+    "group": "apps"
+  },
+  {
+    "repo": "wireless-satellite-lab",
+    "url": "https://github.com/younus-ms/wireless-satellite-lab",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "communications",
+      "education",
+      "english",
+      "interactive-lab",
+      "satellites",
+      "wireless"
+    ],
+    "nameAr": "مختبر الإشارات اللاسلكية واتصالات الأقمار الصناعية",
+    "nameEn": "Wireless Satellite Lab",
+    "descAr": "مختبر الإشارات اللاسلكية واتصالات الأقمار الصناعية — ١٠٠ محطة: الطيف، التضمين، الهوائيات، ميزانية الرابط، المدارات والحمل. ملف واحد أوفلاين، عربي وإنجليزي.",
+    "descEn": "Wireless & Satellite Lab — 100 stations on spectrum, modulation, antennas, link budget, orbits and payloads. One offline HTML file, Arabic and English.",
+    "group": "apps"
   },
   {
     "repo": "world-bank-development-indicators",

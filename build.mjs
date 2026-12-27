@@ -48,6 +48,10 @@ const OVERRIDES = {
   premo: { nameAr: 'PreMo — تجهيز بيانات', nameEn: 'PreMo data preparation' },
   'lab-shield-linux': { nameAr: 'معمل ودرع لينكس', nameEn: 'Lab and Shield Linux' },
   'ai-ml-lab': { nameEn: 'AI / ML Lab' },
+  'moore-law-lab': { nameAr: 'معمل قانون مور', nameEn: "Moore's Law Lab" },
+  'dive-sub-lab': { nameEn: 'Diving and Submarine Lab' },
+  'h01-brain-cube': { nameAr: 'مكعب المليمتر', nameEn: 'H01 brain cube' },
+  'mishi-android': { nameAr: 'مِشي — تطبيق أندرويد', nameEn: 'Mishi Android app' },
   'camelbert-arabic-nlp-models': { nameAr: 'نماذج كامل للعربية', nameEn: 'CAMeLBERT Arabic NLP models' },
   'masader-arabic-nlp-catalogue': { nameAr: 'كتالوج مسادر', nameEn: 'Masader Arabic NLP catalogue' },
   'egypt-education-world-bank-api-and-unesco-uis-sdg-4': { nameAr: 'مؤشرات تعليم مصر', nameEn: 'Egypt education indicators' },
@@ -160,9 +164,12 @@ function headings(md) {
 /* Take the Arabic part of a heading: "Mishi (مِشية) — gait analysis…" → "مِشية",
  * "Agent Office — مكتب الوكلاء" → "مكتب الوكلاء". */
 function arabicSide(heading) {
-  const parts = heading.split(/\s*·\s*|\s+[—–]\s+|\s+-\s+/);
+  const parts = heading.split(/\s*·\s*|\s+[—–]\s+|\s+-\s+|\s*\|\s*/);
   const arParts = parts.filter(hasAr);
   let s = arParts.length ? arParts.join(' — ') : heading;
+  /* A long joined heading is usually the Arabic name plus its tagline; keep the
+   * first Arabic segment then. */
+  if (s.length > 34 && arParts.length > 1) s = arParts[0];
   const paren = s.match(/^[^()\u0600-\u06FF]*\(([^)]*[\u0600-\u06FF][^)]*)\)\s*$/);
   if (paren) s = paren[1];
   return clean(s);
@@ -252,6 +259,8 @@ function projectName(repo, md, overrides) {
     );
     en = h || prettify(repo.name);
   }
+  /* Drop a "— 100 interactive stations" tagline from the English name. */
+  en = clean(en.replace(/\s*[—–|]\s*(?:\d|١٠٠).*$/, ''));
   return { ar: ar || en, en: en || ar };
 }
 
