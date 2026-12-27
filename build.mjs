@@ -72,6 +72,14 @@ const OVERRIDES = {
   'un-population-census-datasets': { nameEn: 'UN Population census datasets' },
   'who-afro-data-portal': { nameEn: 'WHO AFRO data portal' },
   'who-egypt-health-overview': { nameEn: 'WHO Egypt health overview' },
+  'gastat-saudi-open-data': { nameAr: 'البيانات المفتوحة السعودية', nameEn: 'GASTAT Saudi open data' },
+  'who-health-gho': { nameEn: 'WHO global health observatory' },
+  'gbd-results-ihme': { nameEn: 'GBD results (IHME)' },
+  'egypt-ministry-of-electricity-statistics': { nameEn: 'Egypt Ministry of Electricity statistics' },
+  'imf-data': { nameAr: 'صندوق النقد الدولي: مصر والعالم', nameEn: 'IMF data' },
+  'gdelt-global-event-files': { nameAr: 'أحداث العالم (GDELT)' },
+  'barec-10m-arabic-corpus': { nameAr: 'BAREC-10M: مدونة عربية' },
+  'who-afro-dataset-catalogue': { nameAr: 'كتالوج بيانات الصحة لأفريقيا' },
   'camelbert-arabic-nlp-models': { nameAr: 'نماذج كامل للعربية', nameEn: 'CAMeLBERT Arabic NLP models' },
   'masader-arabic-nlp-catalogue': { nameAr: 'كتالوج مسادر', nameEn: 'Masader Arabic NLP catalogue' },
   'egypt-education-world-bank-api-and-unesco-uis-sdg-4': { nameAr: 'مؤشرات تعليم مصر', nameEn: 'Egypt education indicators' },
@@ -195,16 +203,29 @@ function arabicSide(heading) {
   return clean(s);
 }
 
+const KEEP = {
+  ai: 'AI', ml: 'ML', dl: 'DL', llm: 'LLM', pdpl: 'PDPL', ucdp: 'UCDP', faostat: 'FAOSTAT',
+  unicef: 'UNICEF', nasa: 'NASA', ceres: 'CERES', siem: 'SIEM', pwa: 'PWA', api: 'API',
+  sql: 'SQL', html: 'HTML', ui: 'UI', ar: 'AR', en: 'EN', cs: 'CS', eps: 'EPS', mri: 'MRI',
+  co2: 'CO2', ch4: 'CH4', gtfs: 'GTFS', ocr: 'OCR', qnl: 'QNL', esa: 'ESA', cci: 'CCI',
+  nlp: 'NLP', un: 'UN', hdx: 'HDX', acled: 'ACLED', barec: 'BAREC', capmas: 'CAPMAS',
+  cbe: 'CBE', eia: 'EIA', fao: 'FAO', gbd: 'GBD', gdelt: 'GDELT', gastat: 'GASTAT',
+  iea: 'IEA', ihme: 'IHME', imf: 'IMF', noaa: 'NOAA', unodc: 'UNODC', unesco: 'UNESCO',
+  uae: 'UAE', who: 'WHO', esmap: 'ESMAP', idsc: 'IDSC', escwa: 'ESCWA', giews: 'GIEWS',
+  openaire: 'OpenAIRE', openiti: 'OpenITI', statsbomb: 'StatsBomb', '10m': '10M',
+};
+const SMALL = new Set(['of', 'and', 'for', 'the', 'in', 'via', 'to', 'a', 'an', 'on', 'at', 'by']);
+
 function prettify(name) {
-  const keep = {
-    ai: 'AI', ml: 'ML', dl: 'DL', llm: 'LLM', pdpl: 'PDPL', ucdp: 'UCDP', faostat: 'FAOSTAT',
-    unicef: 'UNICEF', nasa: 'NASA', ceres: 'CERES', siem: 'SIEM', pwa: 'PWA', api: 'API',
-    sql: 'SQL', html: 'HTML', ui: 'UI', ar: 'AR', en: 'EN', cs: 'CS', eps: 'EPS',
-    'world-bank': 'World Bank',
-  };
   return name
     .split('-')
-    .map((w) => keep[w] || (w.length <= 2 ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1)))
+    .map((w, i) => {
+      const low = w.toLowerCase();
+      if (KEEP[low]) return KEEP[low];
+      if (i > 0 && SMALL.has(low)) return low;
+      if (w.length <= 2) return w.toUpperCase();
+      return w[0].toUpperCase() + w.slice(1);
+    })
     .join(' ');
 }
 

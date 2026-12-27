@@ -18,6 +18,23 @@
     "group": "apps"
   },
   {
+    "repo": "acled-conflict-data",
+    "url": "https://github.com/younus-ms/acled-conflict-data",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "بيانات النزاع (ACLED)",
+    "nameEn": "ACLED Conflict Data",
+    "descAr": "ACLED: العنف السياسي والاحتجاج في مصر و15 دولة مجاورة، و106 تحليل تسأل أين تراجع العنف؟ وهل يتفق الملف الوطني مع المحافظات؟",
+    "descEn": "ACLED: political violence and protest across Egypt and fifteen neighbours, 106 analyses asking where violence fell and whether the national file agrees with the governorate one.",
+    "group": "data"
+  },
+  {
     "repo": "africa-atlas",
     "url": "https://github.com/younus-ms/africa-atlas",
     "language": "JavaScript",
@@ -125,6 +142,24 @@
     "group": "data"
   },
   {
+    "repo": "arab-development-portal",
+    "url": "https://github.com/younus-ms/arab-development-portal",
+    "language": "JavaScript",
+    "topics": [
+      "arab-development-portal",
+      "arabic",
+      "english",
+      "offline-app",
+      "offline-appdata-analysis",
+      "open-data"
+    ],
+    "nameAr": "بوابة التنمية العربية",
+    "nameEn": "Arab Development Portal",
+    "descAr": "البوابة العربية للتنمية: 105 تحليلات لدليل البيانات ومؤشراته تسأل أي مجموعات قابلة للتنزيل؟ وأيها للعرض فقط؟",
+    "descEn": "The Arab Development Portal: 105 analyses of its data guide and indicators asking which datasets can be downloaded and which are view-only.",
+    "group": "data"
+  },
+  {
     "repo": "arab-development-portal-population-indicators",
     "url": "https://github.com/younus-ms/arab-development-portal-population-indicators",
     "language": "Python",
@@ -177,6 +212,59 @@
     "descAr": "مختبر الطيران — ١٠٠ محطة تفاعلية: كل رقم على الشاشة محسوب من معادلة الطيران، من الرفع والسحب والأداء لاستهلاك الوقود والمدارات. ملف واحد أوفلاين، عربي وإنجليزي.",
     "descEn": "Aviation Lab — 100 interactive stations, every number computed from the flight equation: lift, drag, performance, fuel and orbits. One offline HTML file, Arabic and English.",
     "group": "apps"
+  },
+  {
+    "repo": "barec-10m-arabic-corpus",
+    "url": "https://github.com/younus-ms/barec-10m-arabic-corpus",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "BAREC-10M: مدونة عربية",
+    "nameEn": "BAREC 10M Arabic Corpus",
+    "descAr": "BAREC-10M: مدونة عربية كبيرة و100 تحليل في سبعة أقسام تسأل أي المستويات اللغوية أكثر؟ وأين تختلف عدّة اللمات عن التحليل النحوي؟",
+    "descEn": "BAREC-10M: a large Arabic corpus with 100 analyses in seven sections asking which readability levels dominate and where word counts disagree with syntactic parsing.",
+    "group": "data"
+  },
+  {
+    "repo": "barec-arabic-readability-corpus",
+    "url": "https://github.com/younus-ms/barec-arabic-readability-corpus",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "bareconductive",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "مدونة BAREC العربية",
+    "nameEn": "BAREC Arabic Readability Corpus",
+    "descAr": "BAREC لقابلية القراءة: 49 تحليلًا في سبعة أقسام تسأل أي النصوص أصعب قراءة؟ وهل يطابق التصنيف حكم القارئ؟",
+    "descEn": "BAREC readability: 49 analyses in seven sections asking which texts are hardest to read and whether the assigned level matches a reader's judgement.",
+    "group": "data"
+  },
+  {
+    "repo": "barec-x-system-benchmark",
+    "url": "https://github.com/younus-ms/barec-x-system-benchmark",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "bareconductive",
+      "data-analysis",
+      "englis",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "مقياس الأنظمة على سلم بارك-إكس",
+    "nameEn": "BAREC X System Benchmark",
+    "descAr": "BAREC-X: 117 تحليلًا تقيس دقة ثلاثة أنظمة في تقدير صعوبة النص العربي على سلم بارك تسأل أي نظام أقرب للحكم البشري؟ وأين يخطئ الجميع؟",
+    "descEn": "BAREC-X: 117 analyses measuring how well three systems rate Arabic text difficulty against the BAREC scale, asking which comes closest to human judgement and where all of them miss.",
+    "group": "data"
   },
   {
     "repo": "blockchain-crypto-lab",
@@ -249,6 +337,23 @@
     "group": "data"
   },
   {
+    "repo": "capmas-central-data-catalog",
+    "url": "https://github.com/younus-ms/capmas-central-data-catalog",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "كتالوج تعداد مصر",
+    "nameEn": "CAPMAS Central Data Catalog",
+    "descAr": "الجهاز المركزي للتعبئة العامة والإحصاء: 100 تحليل للكتالوج المركزي تسأل أي الدراسات تتيح ملفاتها؟ وأيها يعلن بيانات غير متاحة؟",
+    "descEn": "Egypt's CAPMAS central data catalog in 100 analyses asking which studies release their files and which declare their data unavailable.",
+    "group": "data"
+  },
+  {
     "repo": "card-generator",
     "url": "https://github.com/younus-ms/card-generator",
     "language": "JavaScript",
@@ -265,6 +370,42 @@
     "descAr": "توليد وإدارة كروت الشحن والاشتراكات بدون إنترنت، بخزنة مشفّرة.",
     "descEn": "Generate and manage recharge and subscription cards offline, with an encrypted vault.",
     "group": "apps"
+  },
+  {
+    "repo": "cbe-statistics",
+    "url": "https://github.com/younus-ms/cbe-statistics",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "cbe",
+      "data-analysi",
+      "english",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "البنك المركزي المصري — الإحصاءات",
+    "nameEn": "CBE Statistics",
+    "descAr": "البنك المركزي المصري: 111 تحليلًا للأسعار والنقد تسأل هل تسارع التضخم بعد التعويم؟ وأين اتسعت فجوة الائتمان؟",
+    "descEn": "Central Bank of Egypt statistics: 111 analyses of prices and money asking whether inflation accelerated after the float and where the credit gap widened.",
+    "group": "data"
+  },
+  {
+    "repo": "common-voice-arabic-speech-dataset",
+    "url": "https://github.com/younus-ms/common-voice-arabic-speech-dataset",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "common-voice",
+      "data-analysis",
+      "englis",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "الأصوات المشتركة العربية",
+    "nameEn": "Common Voice Arabic Speech Dataset",
+    "descAr": "Common Voice العربية: تسجيلات متطوعين في 100 تحليل باثني عشر قسمًا تسأل كم ساعة عربية فعلًا؟ وأي اللهجات أقل تسجيلًا؟",
+    "descEn": "Common Voice Arabic: volunteer recordings in 100 analyses across twelve sections asking how many verified Arabic hours exist and which dialects are least recorded.",
+    "group": "data"
   },
   {
     "repo": "copernicus-global-climate-change-indicators",
@@ -337,6 +478,24 @@
     "descAr": "مختبر قواعد البيانات — ١٠٠ محطة على محرّك SQLite حقيقي (WebAssembly) جوّه الصفحة: المفاتيح، التطبيع، الفهارس، خطط الاستعلام، المعاملات والصلاحيات. ملف واحد أوفلاين، عربي وإنجليزي.",
     "descEn": "Databases Lab — 100 stations on a real in-page SQLite engine (WebAssembly): keys, normalisation, indexes, query plans, transactions and privileges. One offline HTML…",
     "group": "apps"
+  },
+  {
+    "repo": "dataverse-repository-explorer",
+    "url": "https://github.com/younus-ms/dataverse-repository-explorer",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysi",
+      "dataverse",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "مستكشف داتافيرس",
+    "nameEn": "Dataverse Repository Explorer",
+    "descAr": "مستكشف داتافيرس: 105 تحليلات لمستودعات البيانات البحثية تسأل أي المستودعات تنمو؟ وأيها توقف عن استقبال الإيداعات؟",
+    "descEn": "Dataverse repository explorer: 105 analyses of research data repositories asking which are growing and which stopped accepting deposits.",
+    "group": "data"
   },
   {
     "repo": "dataversenl-dataset-inventory",
@@ -444,6 +603,24 @@
     "group": "books"
   },
   {
+    "repo": "egypt-2017-population-and-housing-census",
+    "url": "https://github.com/younus-ms/egypt-2017-population-and-housing-census",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "census",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "تعداد مصر ٢٠١٧",
+    "nameEn": "Egypt 2017 Population and Housing Census",
+    "descAr": "تعداد مصر 2017: 104 تحليلات للمحافظات والمساكن تسأل أين تتكدس الأسرة؟ وأي المحافظات تشيخ أسرع؟",
+    "descEn": "Egypt's 2017 population and housing census: 104 analyses by governorate asking where households concentrate and which governorates are ageing fastest.",
+    "group": "data"
+  },
+  {
     "repo": "egypt-atlas",
     "url": "https://github.com/younus-ms/egypt-atlas",
     "language": "JavaScript",
@@ -458,6 +635,42 @@
     "nameEn": "Egypt Atlas",
     "descAr": "سكان محافظات مصر من ١٩٩٦ لـ٢٠٢٣.",
     "descEn": "Egypt's governorate population from 1996 to 2023 on an interactive map.",
+    "group": "data"
+  },
+  {
+    "repo": "egypt-core-agricultural-data",
+    "url": "https://github.com/younus-ms/egypt-core-agricultural-data",
+    "language": "JavaScript",
+    "topics": [
+      "agriculture",
+      "arabic",
+      "data-analysis",
+      "englis",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "بيانات زراعية مصر الأساسية",
+    "nameEn": "Egypt Core Agricultural Data",
+    "descAr": "زراعة مصر الأساسية: 100 تحليل من بيانات البنك الأفريقي للتنمية تسأل هل زادت المساحة المزروعة؟ وأين تراجع إنتاج الغذاء الأساسي؟",
+    "descEn": "Egypt's core agricultural data from the African Development Bank: 100 analyses asking whether cropped area grew and where staple output fell.",
+    "group": "data"
+  },
+  {
+    "repo": "egypt-education-indicators-world-bank-via-hdx",
+    "url": "https://github.com/younus-ms/egypt-education-indicators-world-bank-via-hdx",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data",
+      "world-bank"
+    ],
+    "nameAr": "تعليم مصر",
+    "nameEn": "Egypt Education Indicators World Bank via HDX",
+    "descAr": "تعليم مصر من البنك الدولي عبر HDX: 105 تحليلات في 13 قسمًا تسأل هل لحقت مصر بجيرانها؟ وأين تباطأ التحاق البنات؟",
+    "descEn": "Egyptian education from the World Bank via HDX: 105 analyses in thirteen sections asking whether Egypt caught up with its neighbours and where girls' enrolment slowed.",
     "group": "data"
   },
   {
@@ -478,6 +691,77 @@
     "group": "data"
   },
   {
+    "repo": "egypt-electricity-transmission-network-esmap",
+    "url": "https://github.com/younus-ms/egypt-electricity-transmission-network-esmap",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "شبكة نقل الكهرباء المصرية",
+    "nameEn": "Egypt Electricity Transmission Network ESMAP",
+    "descAr": "شبكة نقل الكهرباء المصرية من ESMAP: 102 تحليل في 12 قسمًا تسأل أي المحافظات تشهد أحمالًا أعلى؟ وأين تقصر خطوط النقل عن الطلب؟",
+    "descEn": "Egypt's electricity transmission network from ESMAP: 102 analyses in twelve sections asking which governorates carry the heaviest load and where the grid falls short of demand.",
+    "group": "data"
+  },
+  {
+    "repo": "egypt-faostat-crops-and-livestock-hdx",
+    "url": "https://github.com/younus-ms/egypt-faostat-crops-and-livestock-hdx",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysi",
+      "english",
+      "faostat",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "محاصيل وثروة حيوانية مصر (فاوستات)",
+    "nameEn": "Egypt FAOSTAT Crops and Livestock HDX",
+    "descAr": "محاصيل وثروة حيوانية مصر من الفاو عبر HDX: 100 تحليل في 13 قسمًا تسأل هل زاد إنتاج الحبوب؟ وأين تراجعت الثروة الحيوانية؟",
+    "descEn": "Egyptian crops and livestock from FAOSTAT via HDX: 100 analyses in thirteen sections asking whether grain output rose and where livestock numbers fell.",
+    "group": "data"
+  },
+  {
+    "repo": "egypt-food-security-indicators-hdx",
+    "url": "https://github.com/younus-ms/egypt-food-security-indicators-hdx",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "englis",
+      "hdx",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "أمن غذائي مصر (HDX)",
+    "nameEn": "Egypt Food Security Indicators HDX",
+    "descAr": "أمن مصر الغذائي: 108 تحليلات في 12 قسمًا من مؤشرات الأمن الغذائي والتغذية تسأل هل تحسّن سوء التغذية؟ وأين يبقى الفقر الغذائي؟",
+    "descEn": "Egypt's food security: 108 analyses across twelve sections of food and nutrition indicators asking whether malnutrition improved and where food poverty persists.",
+    "group": "data"
+  },
+  {
+    "repo": "egypt-health-indicators-who-via-hdx",
+    "url": "https://github.com/younus-ms/egypt-health-indicators-who-via-hdx",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data",
+      "whois"
+    ],
+    "nameAr": "صحة مصر (HDX)",
+    "nameEn": "Egypt Health Indicators WHO via HDX",
+    "descAr": "صحة مصر من منظمة الصحة عبر HDX: 103 تحليلات تسأل هل تراجع موت الأمهات؟ وأين يبقى نقص التغطية الصحية؟",
+    "descEn": "Egypt's health indicators from WHO via HDX: 103 analyses asking whether maternal mortality fell and where health coverage remains thin.",
+    "group": "data"
+  },
+  {
     "repo": "egypt-idsc-data-dashboards",
     "url": "https://github.com/younus-ms/egypt-idsc-data-dashboards",
     "language": "Python",
@@ -495,6 +779,59 @@
     "group": "data"
   },
   {
+    "repo": "egypt-ministry-of-electricity-statistics",
+    "url": "https://github.com/younus-ms/egypt-ministry-of-electricity-statistics",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "egypt-ministry-of-electricity",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "إحصاءات وزارة الكهرباء المصرية",
+    "nameEn": "Egypt Ministry of Electricity statistics",
+    "descAr": "إحصاءات وزارة الكهرباء المصرية: 104 تحليلات تسأل هل لحق التوليد بالطلب؟ وأين تنقطع سلسلة الأرقام المنشورة؟",
+    "descEn": "Egypt's Ministry of Electricity statistics: 104 analyses asking whether generation kept up with demand and where the published series break.",
+    "group": "data"
+  },
+  {
+    "repo": "egypt-unesco-education-indicators-hdx",
+    "url": "https://github.com/younus-ms/egypt-unesco-education-indicators-hdx",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "تعليم مصر — اليونسكو",
+    "nameEn": "Egypt UNESCO Education Indicators HDX",
+    "descAr": "تعليم مصر من اليونسكو عبر HDX: 112 تحليلًا في تسعة أقسام تسأل هل تحسّن إتمام المرحلة الابتدائية؟ وأين تبقى الفجوة بين المحافظات؟",
+    "descEn": "Egyptian education from UNESCO UIS via HDX: 112 analyses in nine sections asking whether primary completion improved and where the governorate gap remains.",
+    "group": "data"
+  },
+  {
+    "repo": "eia-international-energy-statistics",
+    "url": "https://github.com/younus-ms/eia-international-energy-statistics",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "eia",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "الطاقة في مصر والعالم",
+    "nameEn": "EIA International Energy Statistics",
+    "descAr": "وكالة الطاقة الأمريكية: 104 تحليلات لإحصاءات الطاقة الدولية تسأل كيف تغيّر مزيج مصر؟ وأي الوقود نما أسرع من الطلب؟",
+    "descEn": "US EIA international energy statistics: 104 analyses asking how Egypt's energy mix shifted and which fuel grew faster than demand.",
+    "group": "data"
+  },
+  {
     "repo": "ember-electricity",
     "url": "https://github.com/younus-ms/ember-electricity",
     "language": "HTML",
@@ -509,6 +846,24 @@
     "nameEn": "Ember electricity data",
     "descAr": "إمبر: توليد الكهرباء وقدرتها وانبعاثاتها لكل دولة، و104 تحليلات ومحاكاة أمامية وعكسية تسأل: من أين جاءت الزيادة؟ وماذا لو تغيّر خليط الطاقة؟",
     "descEn": "Ember: generation, capacity and emissions for every country, 104 analyses and a two-way simulation asking where the growth came from and what a different mix would do.",
+    "group": "data"
+  },
+  {
+    "repo": "energy-institute-statistical-review",
+    "url": "https://github.com/younus-ms/energy-institute-statistical-review",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "energy-institute",
+      "englis",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "مراجعة الطاقة الإحصائية",
+    "nameEn": "Energy Institute Statistical Review",
+    "descAr": "مراجعة الطاقة الإحصائية: 103 تحليلات تسأل هل بلغ الطلب ذروته؟ وأي وقود تراجع أولًا في مصر؟",
+    "descEn": "The Energy Institute Statistical Review: 103 analyses asking whether demand has peaked and which fuel fell first in Egypt.",
     "group": "data"
   },
   {
@@ -597,6 +952,77 @@
     "group": "data"
   },
   {
+    "repo": "figshare-research-outputs",
+    "url": "https://github.com/younus-ms/figshare-research-outputs",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "مستودع فيجشير",
+    "nameEn": "Figshare Research Outputs",
+    "descAr": "Figshare: 100 تحليل لمخرجات البحث المنشورة تسأل أي التخصصات تنشر أكثر؟ وكم منها بلا ترخيص يسمح بإعادة الاستخدام؟",
+    "descEn": "Figshare: 100 analyses of published research outputs asking which fields publish most and how many carry no licence that allows reuse.",
+    "group": "data"
+  },
+  {
+    "repo": "gastat-saudi-open-data",
+    "url": "https://github.com/younus-ms/gastat-saudi-open-data",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "gastat",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "البيانات المفتوحة السعودية",
+    "nameEn": "GASTAT Saudi open data",
+    "descAr": "هيئة الإحصاء السعودية: 25 سلسلة رسمية و105 تحليلات في ثمانية أقسام تسأل كيف تغيّر السكان والعمل؟ وأين تنقطع السلاسل؟",
+    "descEn": "Saudi GASTAT: 25 official series and 105 analyses in eight sections asking how population and employment moved and where the series break.",
+    "group": "data"
+  },
+  {
+    "repo": "gbd-results-ihme",
+    "url": "https://github.com/younus-ms/gbd-results-ihme",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "ihme",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "عبء المرض العالمي",
+    "nameEn": "GBD results (IHME)",
+    "descAr": "عبء المرض العالمي (IHME): 106 تحليلات تسأل أي الأمراض تراجعت؟ وأين يبقى عبء مبكر السن؟",
+    "descEn": "The Global Burden of Disease from IHME: 106 analyses asking which diseases receded and where the early-age burden persists.",
+    "group": "data"
+  },
+  {
+    "repo": "gdelt-global-event-files",
+    "url": "https://github.com/younus-ms/gdelt-global-event-files",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "englis",
+      "gdelt",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "أحداث العالم (GDELT)",
+    "nameEn": "GDELT Global Event Files",
+    "descAr": "GDELT: ملفات الأحداث اليومية في 101 تحليل تسأل كيف تغيّر حجم التغطية؟ وأي الأحداث تُضخَّم إعلاميًا؟",
+    "descEn": "GDELT daily event files in 101 analyses asking how coverage volume shifted and which events the media amplified beyond their weight.",
+    "group": "data"
+  },
+  {
     "repo": "google-earth-engine-data-catalog",
     "url": "https://github.com/younus-ms/google-earth-engine-data-catalog",
     "language": "Python",
@@ -666,6 +1092,42 @@
     "group": "apps"
   },
   {
+    "repo": "iea-energy-statistics",
+    "url": "https://github.com/younus-ms/iea-energy-statistics",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "englis",
+      "iea",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "وكالة الطاقة الدولية",
+    "nameEn": "IEA Energy Statistics",
+    "descAr": "وكالة الطاقة الدولية: 86 مؤشرًا في 102 تحليل تسأل هل انخفضت كثافة الطاقة في مصر؟ وأي الوقود يحمل العبء الأكبر؟",
+    "descEn": "IEA energy statistics: 86 indicators across 102 analyses asking whether Egypt's energy intensity fell and which fuel carries the largest share.",
+    "group": "data"
+  },
+  {
+    "repo": "imf-data",
+    "url": "https://github.com/younus-ms/imf-data",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "imf",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "صندوق النقد الدولي: مصر والعالم",
+    "nameEn": "IMF data",
+    "descAr": "صندوق النقد الدولي عبر SDMX: 108 تحليلات تسأل هل تحسّن الحساب الجاري؟ وأين تنكسر السلاسل بين الإصدارات؟",
+    "descEn": "IMF data through SDMX: 108 analyses asking whether the current account improved and where the series break between vintages.",
+    "group": "data"
+  },
+  {
     "repo": "invoice-ar",
     "url": "https://github.com/younus-ms/invoice-ar",
     "language": "JavaScript",
@@ -703,6 +1165,24 @@
     "group": "apps"
   },
   {
+    "repo": "kitab-data-downloads",
+    "url": "https://github.com/younus-ms/kitab-data-downloads",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "kitab",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "مشروع كِتاب",
+    "nameEn": "Kitab Data Downloads",
+    "descAr": "مشروع كِتاب: 105 تحليلات لإعادة استخدام النصوص العربية تسأل أي الكتب تُقتبس أكثر؟ وأين يتشابه النصان حدّ النسخ؟",
+    "descEn": "The KITAB project: 105 analyses of Arabic text reuse asking which books are quoted most and where two texts overlap to the point of copying.",
+    "group": "data"
+  },
+  {
     "repo": "lab-shield-linux",
     "url": "https://github.com/younus-ms/lab-shield-linux",
     "language": "Python",
@@ -726,7 +1206,7 @@
       "open-data"
     ],
     "nameAr": "كتالوج مسادر",
-    "nameEn": "Masader Arabic Nlp Catalogue",
+    "nameEn": "Masader Arabic NLP Catalogue",
     "descAr": "تحليل كتالوج «مسادر» للبيانات العربية: 1,164 سجلاً ببياناتها الوصفية (اللهجة والشكل والحجم والترخيص والمهام والجهة والسنة)، و101 تحليل في ثمانية أقسام.",
     "descEn": "An analysis of the Masader catalogue of Arabic datasets: 1,164 records with full metadata (dialect, form, volume, licence, tasks, provider, year), and 101 analyses in eight sections.",
     "group": "data"
@@ -992,6 +1472,24 @@
     "group": "apps"
   },
   {
+    "repo": "noaa-open-data-dissemination",
+    "url": "https://github.com/younus-ms/noaa-open-data-dissemination",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "noaa",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "بيانات NOAA المفتوحة",
+    "nameEn": "NOAA Open Data Dissemination",
+    "descAr": "NOAA: بيانات المناخ والمحيط في 105 تحليلات بسبعة أقسام تسأل أي المنتجات تُحدَّث فعلًا؟ وأيها أقدم مما يُعلن؟",
+    "descEn": "NOAA open data: climate and ocean products in 105 analyses across seven sections asking which datasets are actually refreshed and which are older than advertised.",
+    "group": "data"
+  },
+  {
     "repo": "nuclear-lab",
     "url": "https://github.com/younus-ms/nuclear-lab",
     "language": "JavaScript",
@@ -1010,6 +1508,24 @@
     "group": "apps"
   },
   {
+    "repo": "olympic-results-and-medal-records",
+    "url": "https://github.com/younus-ms/olympic-results-and-medal-records",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "olympics",
+      "open-data"
+    ],
+    "nameAr": "نتائج الألعاب الأولمبية",
+    "nameEn": "Olympic Results and Medal Records",
+    "descAr": "نتائج الألعاب الأولمبية: 107 تحليلات للميداليات والأرقام القياسية تسأل هل اتسعت قاعدة الفائزين؟ وأي الدول تقدّمت أسرع؟",
+    "descEn": "Olympic results and medal records: 107 analyses asking whether the medal base widened and which countries improved fastest.",
+    "group": "data"
+  },
+  {
     "repo": "open-transit-feed-catalogues",
     "url": "https://github.com/younus-ms/open-transit-feed-catalogues",
     "language": "HTML",
@@ -1024,6 +1540,42 @@
     "nameEn": "Open Transit Feed Catalogues",
     "descAr": "كتالوجات تغذيات النقل: 121 تحليلًا في عشرة أقسام تسأل أي المدن تنشر GTFS فعلًا؟ وأي المشغّلين بلا ترخيص واضح؟",
     "descEn": "Transit feed catalogues: 121 analyses in ten sections asking which cities actually publish GTFS and how many operators declare no usable licence.",
+    "group": "data"
+  },
+  {
+    "repo": "openaire-research-graph",
+    "url": "https://github.com/younus-ms/openaire-research-graph",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-dat",
+      "openaire"
+    ],
+    "nameAr": "أوبن إير — خريطة البحث العلمي",
+    "nameEn": "OpenAIRE Research Graph",
+    "descAr": "OpenAIRE: الرسم البحثي الأوروبي في 106 تحليلات بثلاثة عشر قسمًا تسأل من يمول البحث؟ وكم منه مفتوح الوصول فعلًا؟",
+    "descEn": "OpenAIRE: the European research graph in 106 analyses across thirteen sections asking who funds the research and how much of it is genuinely open access.",
+    "group": "data"
+  },
+  {
+    "repo": "openiti-corpus",
+    "url": "https://github.com/younus-ms/openiti-corpus",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "englis",
+      "offline-app",
+      "open-data",
+      "openiti"
+    ],
+    "nameAr": "المدونة العربية المفتوحة",
+    "nameEn": "OpenITI Corpus",
+    "descAr": "OpenITI: المدونة العربية المفتوحة في 100 تحليل تسأل أي القرون أكثر نصًا؟ وأين تتكرر العبارات بين المؤلفين؟",
+    "descEn": "OpenITI, the open Arabic corpus: 100 analyses asking which centuries carry the most text and where phrases repeat across authors.",
     "group": "data"
   },
   {
@@ -1264,6 +1816,24 @@
     "group": "apps"
   },
   {
+    "repo": "statsbomb-free-football-data",
+    "url": "https://github.com/younus-ms/statsbomb-free-football-data",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data",
+      "statsbomb"
+    ],
+    "nameAr": "بيانات ستاتسبومب المجانية",
+    "nameEn": "StatsBomb Free Football Data",
+    "descAr": "StatsBomb: أحداث مباريات كرة القدم في 102 تحليلًا بستة عشر قسمًا تسأل من يخلق أكثر؟ وأين تنتهي الهجمات بلا تسديدة؟",
+    "descEn": "StatsBomb free football event data in 102 analyses across sixteen sections asking who creates the most and where attacks end without a shot.",
+    "group": "data"
+  },
+  {
     "repo": "stepway",
     "url": "https://github.com/younus-ms/stepway",
     "language": "JavaScript",
@@ -1279,6 +1849,24 @@
     "descAr": "تطبيق ويب عربي (RTL) لملاك رينو ستيب واي في مصر: الأعطال، لمبات التابلوه، الصيانة، وقايمة فحص قبل الشراء. يعمل بدون إنترنت بعد أول فتح.",
     "descEn": "Arabic offline-first owners guide for the Renault Stepway in Egypt: faults, dashboard lights, maintenance, pre-purchase checklist.",
     "group": "apps"
+  },
+  {
+    "repo": "team-ball-sports-match-score-dataset",
+    "url": "https://github.com/younus-ms/team-ball-sports-match-score-dataset",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data",
+      "sports-analytics"
+    ],
+    "nameAr": "بيانات مباريات الرياضات الجماعية",
+    "nameEn": "Team Ball Sports Match Score Dataset",
+    "descAr": "نتائج الرياضات الجماعية: 103 تحليلات في 13 قسمًا تسأل هل تراجع أفضلية الأرض؟ وأي الفرق تسجل أكثر خارج أرضها؟",
+    "descEn": "Team ball-sport match scores: 103 analyses in thirteen sections asking whether home advantage declined and which teams score more away from home.",
+    "group": "data"
   },
   {
     "repo": "toddler-app",
@@ -1315,6 +1903,23 @@
     "descAr": "دليل مدربين بحجز وتوصية آلية وتقييمات.",
     "descEn": "A trainer directory with booking, recommendations and ratings.",
     "group": "apps"
+  },
+  {
+    "repo": "uae-bayanat-open-data",
+    "url": "https://github.com/younus-ms/uae-bayanat-open-data",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "بيانات الإمارات المفتوحة",
+    "nameEn": "UAE Bayanat Open Data",
+    "descAr": "بيانات الإمارات المفتوحة: 104 تحليلات للبوابة الاتحادية تسأل أي الجهات تنشر أكثر؟ وأي مجموعات بلا ترخيص موحّد؟",
+    "descEn": "UAE Bayanat open data: 104 analyses of the federal portal asking which entities publish most and which datasets carry no single licence.",
+    "group": "data"
   },
   {
     "repo": "ucdp-conflict-data",
@@ -1368,6 +1973,42 @@
     "group": "data"
   },
   {
+    "repo": "un-world-population-prospects-2024",
+    "url": "https://github.com/younus-ms/un-world-population-prospects-2024",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data",
+      "un-population"
+    ],
+    "nameAr": "توقعات السكان",
+    "nameEn": "UN World Population Prospects 2024",
+    "descAr": "توقعات السكان 2024: 102 تحليل في 12 قسمًا تسأل متى تبلغ مصر ذروتها؟ وأين تختلف التوقعات بين السيناريوهات؟",
+    "descEn": "World Population Prospects 2024: 102 analyses in twelve sections asking when Egypt peaks and where the scenarios diverge.",
+    "group": "data"
+  },
+  {
+    "repo": "unesco-institute-for-statistics",
+    "url": "https://github.com/younus-ms/unesco-institute-for-statistics",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "englis",
+      "offline-app",
+      "open-data",
+      "unesco"
+    ],
+    "nameAr": "تعليم مصر والعالم",
+    "nameEn": "UNESCO Institute for Statistics",
+    "descAr": "اليونسكو للإحصاء: 105 تحليلات في سبعة أقسام تسأل هل ارتفع الإنفاق على التعليم؟ وأين تتسرّب التلاميذ من المدارس؟",
+    "descEn": "UNESCO Institute for Statistics: 105 analyses in seven sections asking whether education spending rose and where pupils drop out of school.",
+    "group": "data"
+  },
+  {
     "repo": "unicef-open-data",
     "url": "https://github.com/younus-ms/unicef-open-data",
     "language": "HTML",
@@ -1382,6 +2023,24 @@
     "nameEn": "UNICEF open data",
     "descAr": "يونيسف: 26 مؤشرًا عن الأطفال والنساء لمصر وخمس دول، و58 تحليلًا تسأل: هل تراجع موت الأطفال؟ وهل وصل التطعيم إلى الجميع؟",
     "descEn": "UNICEF: 26 child and maternal indicators for Egypt and five comparators, 58 analyses on whether child mortality fell and whether immunisation reached everyone.",
+    "group": "data"
+  },
+  {
+    "repo": "unodc-data",
+    "url": "https://github.com/younus-ms/unodc-data",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "englis",
+      "offline-ap",
+      "open-data",
+      "unodc"
+    ],
+    "nameAr": "الجريمة والعدالة في مصر",
+    "nameEn": "UNODC Data",
+    "descAr": "مكتب الأمم المتحدة للمخدرات والجريمة: 103 تحليلات تسأل أي الجرائم تُبلَّغ أكثر؟ وأين تنقص التغطية إقليميًا؟",
+    "descEn": "UNODC crime and drug data: 103 analyses asking which offences get reported most and where regional coverage is thinnest.",
     "group": "data"
   },
   {
@@ -1421,6 +2080,23 @@
     "group": "data"
   },
   {
+    "repo": "who-afro-dataset-catalogue",
+    "url": "https://github.com/younus-ms/who-afro-dataset-catalogue",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "كتالوج بيانات الصحة لأفريقيا",
+    "nameEn": "WHO Afro Dataset Catalogue",
+    "descAr": "كتالوج بيانات منظمة الصحة لأفريقيا: 141 تحليلًا تسأل كم مجموعة تعلن ترخيصها؟ وكم تتركه فارغًا؟",
+    "descEn": "WHO AFRO dataset catalogue: 141 analyses asking how many datasets declare a licence and how many leave the field empty.",
+    "group": "data"
+  },
+  {
     "repo": "who-egypt-health-overview",
     "url": "https://github.com/younus-ms/who-egypt-health-overview",
     "language": "Python",
@@ -1435,6 +2111,24 @@
     "nameEn": "WHO Egypt health overview",
     "descAr": "منظمة الصحة العالمية عن مصر: 169 تحليلًا تسأل أي الأمراض تراجعت؟ وأين يبقى عبء الصحة النفسية غير مقاس؟",
     "descEn": "WHO health data for Egypt: 169 analyses asking which diseases receded and where the mental-health burden stays unmeasured.",
+    "group": "data"
+  },
+  {
+    "repo": "who-health-gho",
+    "url": "https://github.com/younus-ms/who-health-gho",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data",
+      "whois"
+    ],
+    "nameAr": "صحة مصر والعالم",
+    "nameEn": "WHO global health observatory",
+    "descAr": "المرصد الصحي العالمي: 106 تحليلات لمؤشرات الصحة تسأل أي المؤشرات تتحسن ببطء؟ وأين تختلف التقديرات بين المصادر؟",
+    "descEn": "The WHO Global Health Observatory: 106 analyses of health indicators asking which measures improve slowly and where estimates disagree between sources.",
     "group": "data"
   },
   {
@@ -1489,6 +2183,17 @@
     "nameEn": "Younis AI",
     "descAr": "مساعد عربي لمتلازمة داون: بوتات موضوعية بمصادر، وسجل حالات.",
     "descEn": "An Arabic assistant for Down syndrome: topic bots with sources, and a case registry.",
+    "group": "apps"
+  },
+  {
+    "repo": "younis-ai-agentic-web",
+    "url": "https://github.com/younus-ms/younis-ai-agentic-web",
+    "language": "JavaScript",
+    "topics": [],
+    "nameAr": "يونس AI",
+    "nameEn": "Younis AI Agentic Web",
+    "descAr": "مساعد عربي مفتوح لأسر الأطفال ذوي متلازمة داون: ملخصات صحية قصيرة بمصادرها، أنشطة منزلية مصورة، وسجل حالات مجهول الهوية يبقى في المتصفح. الموقع مبني كموقع وكيل مفتوح حسب",
+    "descEn": "Younis AI: an open agentic website for families of children with Down syndrome (Open Agentic Web Challenge entry).",
     "group": "apps"
   },
   {
