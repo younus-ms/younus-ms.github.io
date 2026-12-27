@@ -615,6 +615,7 @@ ${sections}
     }
   }
   var btns=document.querySelectorAll('[data-set-lang]');
+  apply(root.getAttribute('data-lang') || 'ar');
   for(var i=0;i<btns.length;i++){
     btns[i].addEventListener('click',function(){
       var l=this.getAttribute('data-set-lang');
