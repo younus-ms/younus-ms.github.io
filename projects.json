@@ -125,6 +125,24 @@
     "group": "data"
   },
   {
+    "repo": "arab-development-portal-population-indicators",
+    "url": "https://github.com/younus-ms/arab-development-portal-population-indicators",
+    "language": "Python",
+    "topics": [
+      "arab-development-portal",
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-dat"
+    ],
+    "nameAr": "مؤشرات السكان",
+    "nameEn": "Arab Development Portal population indicators",
+    "descAr": "البوابة العربية للتنمية: 177 تحليلًا لمؤشرات السكان تسأل أي بلد أسرع نموًا؟ وأين يتوقف التوسع الحضري عن اللحاق بالسكان؟",
+    "descEn": "Arab Development Portal population indicators: 177 analyses asking which country grows fastest and where urban expansion fails to keep up with population.",
+    "group": "data"
+  },
+  {
     "repo": "astronomy-lab",
     "url": "https://github.com/younus-ms/astronomy-lab",
     "language": "HTML",
@@ -460,6 +478,23 @@
     "group": "data"
   },
   {
+    "repo": "egypt-idsc-data-dashboards",
+    "url": "https://github.com/younus-ms/egypt-idsc-data-dashboards",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "لوحات مؤشرات مصر (IDSC)",
+    "nameEn": "Egypt IDSC data dashboards",
+    "descAr": "لوحات مؤشرات مصر (IDSC): 116 تحليلًا تسأل أي المؤشرات توقفت عن التحديث؟ وأين تختلف الأرقام عن المصدر الأصلي؟",
+    "descEn": "Egypt's IDSC dashboards: 116 analyses asking which indicators stopped updating and where the published figures disagree with the original source.",
+    "group": "data"
+  },
+  {
     "repo": "ember-electricity",
     "url": "https://github.com/younus-ms/ember-electricity",
     "language": "HTML",
@@ -494,6 +529,23 @@
     "group": "data"
   },
   {
+    "repo": "escwa-arab-population-and-housing-censuses",
+    "url": "https://github.com/younus-ms/escwa-arab-population-and-housing-censuses",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-dat"
+    ],
+    "nameAr": "تعدادات إسكوا",
+    "nameEn": "ESCWA Arab population and housing censuses",
+    "descAr": "تعدادات إسكوا: 134 تحليلًا تسأل أي البلدان نشرت تعدادها كاملًا؟ وأين تنقص بيانات المساكن؟",
+    "descEn": "ESCWA Arab census data: 134 analyses asking which countries published a complete census and where the housing tables are missing.",
+    "group": "data"
+  },
+  {
     "repo": "europeana",
     "url": "https://github.com/younus-ms/europeana",
     "language": "HTML",
@@ -508,6 +560,23 @@
     "nameEn": "Europeana",
     "descAr": "يوروبيانا: فهرس وصفي لـ63.6 مليون شيء تراثي رقمي، و106 تحليلات تسأل: أي بلد أنتج أكثر؟ وما نسبة المادة الحرة الاستخدام؟",
     "descEn": "Europeana: a descriptive index of 63.6 million digital heritage objects, 106 analyses asking which country produced the most and how much of it is openly reusable.",
+    "group": "data"
+  },
+  {
+    "repo": "fao-giews-food-price-and-early-warning-data",
+    "url": "https://github.com/younus-ms/fao-giews-food-price-and-early-warning-data",
+    "language": "JavaScript",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-dat"
+    ],
+    "nameAr": "أسعار الغذاء والإنذار المبكر",
+    "nameEn": "FAO GIEWS food prices and early warning",
+    "descAr": "أسعار الغذاء (GIEWS): 135 تحليلًا تسأل أي المحاصيل قفز سعرها؟ وأين يظهر الإنذار المبكر قبل الأزمة؟",
+    "descEn": "FAO GIEWS food prices: 135 analyses asking which commodities jumped in price and where the early warning appears before the crisis.",
     "group": "data"
   },
   {
@@ -680,6 +749,23 @@
     "group": "apps"
   },
   {
+    "repo": "mens-olympic-basketball-atlas",
+    "url": "https://github.com/younus-ms/mens-olympic-basketball-atlas",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "أطلس كرة السلة الأولمبية للرجال",
+    "nameEn": "Men's Olympic basketball atlas",
+    "descAr": "كرة السلة الأولمبية للرجال: 109 تحليلات لنتائج الأولمبياد تسأل هل اتسعت الفجوة بين الفرق؟ وأي المنتخبات تسجل من الخارج أكثر؟",
+    "descEn": "Men's Olympic basketball: 109 analyses of Olympic results asking whether the gap between teams widened and which sides score more from outside.",
+    "group": "data"
+  },
+  {
     "repo": "minisiem",
     "url": "https://github.com/younus-ms/minisiem",
     "language": "JavaScript",
@@ -735,7 +821,13 @@
     "repo": "mobility-database-gtfs",
     "url": "https://github.com/younus-ms/mobility-database-gtfs",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "قاعدة بيانات النقل",
     "nameEn": "Mobility Database GTFS",
     "descAr": "Mobility Database: 8,206 تغذية نقل عام و104 تحليلات في 11 قسمًا تسأل أي المدن تنشر مواعيدها فعلًا؟ وأي المشغّلين بلا ترخيص؟",
@@ -810,6 +902,40 @@
     "nameEn": "NASA CERES radiation balance",
     "descAr": "ناسا CERES: توازن الإشعاع عند حد الغلاف الجوي، و110 تحليلات وست محاكاة تسأل: هل تتسع فجوة الطاقة؟ وأي منطقة تحبس الحرارة أكثر؟",
     "descEn": "NASA CERES: the top-of-atmosphere radiation balance in 110 analyses and six simulations, asking whether the energy imbalance is widening and which region traps most heat.",
+    "group": "data"
+  },
+  {
+    "repo": "nasa-earthdata-catalogue-atlas",
+    "url": "https://github.com/younus-ms/nasa-earthdata-catalogue-atlas",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "أطلس كتالوج بيانات الأرض (ناسا)",
+    "nameEn": "NASA Earthdata catalogue atlas",
+    "descAr": "كتالوج Earthdata من ناسا: 103 تحليلات لطبقة استكشاف البيانات تسأل أي المجموعات تغطي مصر؟ وأيها بلا ترخيص مفتوح؟",
+    "descEn": "NASA's Earthdata catalogue: 103 analyses of the data-exploration layer asking which collections cover Egypt and which carry no open licence.",
+    "group": "data"
+  },
+  {
+    "repo": "nasa-gibs-imagery-atlas",
+    "url": "https://github.com/younus-ms/nasa-gibs-imagery-atlas",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "أطلس صور ناسا للأرض",
+    "nameEn": "NASA GIBS imagery atlas",
+    "descAr": "صور الأرض من ناسا GIBS: 111 تحليلًا للطبقات والبلاطات تسأل أي الطبقات تُحدَّث يوميًا؟ وأين تغطي مصر بدقة كافية؟",
+    "descEn": "NASA GIBS imagery: 111 analyses of layers and tiles asking which layers refresh daily and where the coverage over Egypt is fine enough to use.",
     "group": "data"
   },
   {
@@ -992,7 +1118,14 @@
     "repo": "qatar-digital-library",
     "url": "https://github.com/younus-ms/qatar-digital-library",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data",
+      "qatar-digital-library"
+    ],
     "nameAr": "المكتبة الرقمية القطرية",
     "nameEn": "Qatar Digital Library",
     "descAr": "المكتبة الرقمية القطرية: 2.43 مليون صفحة و22,872 سجلًا وصفيًا، و106 تحليلات في 12 قسمًا تسأل أي اللغات تغطي؟ وكم صفحة بلا رخصة واضحة؟",
@@ -1003,7 +1136,13 @@
     "repo": "qnl-arabic-ocr-corpus",
     "url": "https://github.com/younus-ms/qnl-arabic-ocr-corpus",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "المكتبة القطرية — النصوص العربية",
     "nameEn": "QNL Arabic OCR corpus",
     "descAr": "مكتبة قطر الوطنية: مجموعة النصوص العربية الممسوحة في 104 تحليلات باثني عشر قسمًا تسأل أي العصور أكثر؟ وما جودة النص المستخرج؟",
@@ -1014,7 +1153,13 @@
     "repo": "re3data-research-data-repository-registry",
     "url": "https://github.com/younus-ms/re3data-research-data-repository-registry",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
     "nameAr": "سجل مستودعات البحث",
     "nameEn": "re3data research data repository registry",
     "descAr": "re3data: 104 تحليلات في ستة أقسام لسجل مستودعات البحث تسأل أي المستودعات تمنح تراخيص واضحة؟ وأي البلدان تتصدر؟",
@@ -1189,6 +1334,23 @@
     "group": "data"
   },
   {
+    "repo": "un-population-census-datasets",
+    "url": "https://github.com/younus-ms/un-population-census-datasets",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "تعدادات الأمم المتحدة",
+    "nameEn": "UN Population census datasets",
+    "descAr": "تعدادات الأمم المتحدة: 102 تحليلًا تسأل أي البلدان نشرت تعدادها؟ وما الذي يبقى غير منشور؟",
+    "descEn": "UN population census datasets in 102 analyses asking which countries published their census and what stays unpublished.",
+    "group": "data"
+  },
+  {
     "repo": "un-population-division-data-portal-api",
     "url": "https://github.com/younus-ms/un-population-division-data-portal-api",
     "language": "Python",
@@ -1240,6 +1402,40 @@
     "descAr": "مختبر المحاكاة الافتراضية والحاويات — ١٠٠ محطة على الأجهزة الافتراضية والحاويات: العزل، الصور، Docker، Kubernetes، الشبكات والذاكرة. ملف واحد أوفلاين، عربي وإنجليزي.",
     "descEn": "Virtualization & Containers Lab — 100 stations on virtual machines and containers: isolation, images, Docker, Kubernetes, networking and memory. One offline HTML file, Arabic and…",
     "group": "apps"
+  },
+  {
+    "repo": "who-afro-data-portal",
+    "url": "https://github.com/younus-ms/who-afro-data-portal",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "بوابة صحة أفريقيا",
+    "nameEn": "WHO AFRO data portal",
+    "descAr": "مركز بيانات منظمة الصحة لأفريقيا: 175 تحليلًا لمؤشرات الصحة في الإقليم تسأل أي البلدان تحسّنت؟ وأين يبقى نقص البيانات نفسه مشكلة؟",
+    "descEn": "WHO's African regional data hub: 175 analyses of health indicators across the region asking which countries improved and where missing data is itself the finding.",
+    "group": "data"
+  },
+  {
+    "repo": "who-egypt-health-overview",
+    "url": "https://github.com/younus-ms/who-egypt-health-overview",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-dat"
+    ],
+    "nameAr": "صحة مصر في منظمة الصحة العالمية",
+    "nameEn": "WHO Egypt health overview",
+    "descAr": "منظمة الصحة العالمية عن مصر: 169 تحليلًا تسأل أي الأمراض تراجعت؟ وأين يبقى عبء الصحة النفسية غير مقاس؟",
+    "descEn": "WHO health data for Egypt: 169 analyses asking which diseases receded and where the mental-health burden stays unmeasured.",
+    "group": "data"
   },
   {
     "repo": "wireless-satellite-lab",

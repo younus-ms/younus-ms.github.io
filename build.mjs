@@ -62,6 +62,16 @@ const OVERRIDES = {
   'qnl-arabic-ocr-corpus': { nameEn: 'QNL Arabic OCR corpus' },
   're3data-research-data-repository-registry': { nameEn: 're3data research data repository registry' },
   'un-population-division-data-portal-api': { nameEn: 'UN Population Division data portal' },
+  'arab-development-portal-population-indicators': { nameEn: 'Arab Development Portal population indicators' },
+  'egypt-idsc-data-dashboards': { nameEn: 'Egypt IDSC data dashboards' },
+  'escwa-arab-population-and-housing-censuses': { nameEn: 'ESCWA Arab population and housing censuses' },
+  'fao-giews-food-price-and-early-warning-data': { nameEn: 'FAO GIEWS food prices and early warning' },
+  'mens-olympic-basketball-atlas': { nameEn: "Men's Olympic basketball atlas" },
+  'nasa-earthdata-catalogue-atlas': { nameEn: 'NASA Earthdata catalogue atlas' },
+  'nasa-gibs-imagery-atlas': { nameEn: 'NASA GIBS imagery atlas' },
+  'un-population-census-datasets': { nameEn: 'UN Population census datasets' },
+  'who-afro-data-portal': { nameEn: 'WHO AFRO data portal' },
+  'who-egypt-health-overview': { nameEn: 'WHO Egypt health overview' },
   'camelbert-arabic-nlp-models': { nameAr: 'نماذج كامل للعربية', nameEn: 'CAMeLBERT Arabic NLP models' },
   'masader-arabic-nlp-catalogue': { nameAr: 'كتالوج مسادر', nameEn: 'Masader Arabic NLP catalogue' },
   'egypt-education-world-bank-api-and-unesco-uis-sdg-4': { nameAr: 'مؤشرات تعليم مصر', nameEn: 'Egypt education indicators' },
@@ -271,6 +281,7 @@ function projectName(repo, md, overrides) {
   }
   /* Drop a "— 100 interactive stations" tagline from the English name. */
   en = clean(en.replace(/\s*[—–|]\s*(?:\d|١٠٠).*$/, ''));
+  en = clean(en.replace(/\s*\(\s*(?:English|Arabic|عربي|إنجليزي)[^)]*\)?\s*$/i, ''));
   return { ar: ar || en, en: en || ar };
 }
 
