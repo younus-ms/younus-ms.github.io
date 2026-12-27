@@ -249,6 +249,23 @@
     "group": "apps"
   },
   {
+    "repo": "copernicus-global-climate-change-indicators",
+    "url": "https://github.com/younus-ms/copernicus-global-climate-change-indicators",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "مؤشرات تغير المناخ العالمي",
+    "nameEn": "Copernicus climate change indicators",
+    "descAr": "كوبرنيكوس: 126 تحليلًا لمؤشرات تغير المناخ تسأل كم بقي من ميزانية الكربون؟ وهل تسارع الاحترار فعلًا؟",
+    "descEn": "Copernicus: 126 analyses of the global climate change indicators asking how much of the carbon budget is left and whether warming has actually accelerated.",
+    "group": "data"
+  },
+  {
     "repo": "crypto-lab",
     "url": "https://github.com/younus-ms/crypto-lab",
     "language": "HTML",
@@ -304,6 +321,23 @@
     "group": "apps"
   },
   {
+    "repo": "dataversenl-dataset-inventory",
+    "url": "https://github.com/younus-ms/dataversenl-dataset-inventory",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "جرد مستودع داتافيرس الهولندي",
+    "nameEn": "DataverseNL dataset inventory",
+    "descAr": "DataverseNL: 106 تحليلات في ثمانية أقسام لجرد المستودع الهولندي تسأل من يودع أكثر؟ وأي التخصصات تفتقد ترخيصًا مفتوحًا؟",
+    "descEn": "DataverseNL: 106 analyses in eight sections over the Dutch repository inventory, asking who deposits most and which fields still lack an open licence.",
+    "group": "data"
+  },
+  {
     "repo": "date-converter",
     "url": "https://github.com/younus-ms/date-converter",
     "language": "HTML",
@@ -356,6 +390,23 @@
     "descAr": "مختبر الدرونز — ١٠٠ محطة تفاعلية في الطيران متعدد المراوح: الدفع، الثبات، البطارية، الملاحة والمهام. ملف واحد أوفلاين، عربي وإنجليزي.",
     "descEn": "Drone Lab — 100 interactive stations on multirotor flight: thrust, stability, battery, navigation and missions. One offline HTML file, Arabic and English.",
     "group": "apps"
+  },
+  {
+    "repo": "dryad-7t-ex-vivo-brain-mri-dataset",
+    "url": "https://github.com/younus-ms/dryad-7t-ex-vivo-brain-mri-dataset",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "تصوير المخ عالي الدقة (Dryad)",
+    "nameEn": "Dryad 7T ex vivo brain MRI",
+    "descAr": "Dryad: تصوير مخ بشري خارج الجسم بسبعة تسلا ودقة 100 ميكرومتر، و136 تحليلًا في 12 قسمًا تسأل ماذا تظهر الشرائح؟ وأين تختلف الكثافة؟",
+    "descEn": "Dryad: a 7-tesla ex-vivo human brain scan at 100 micrometres, with 136 analyses in twelve sections asking what the slices reveal and where tissue density differs.",
+    "group": "data"
   },
   {
     "repo": "duaa-app",
@@ -426,6 +477,23 @@
     "group": "data"
   },
   {
+    "repo": "esa-cci-greenhouse-gases-co2-and-ch4",
+    "url": "https://github.com/younus-ms/esa-cci-greenhouse-gases-co2-and-ch4",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "غازات الدفيئة من الفضاء (ESA CCI)",
+    "nameEn": "ESA CCI greenhouse gases: CO2 and CH4",
+    "descAr": "ESA CCI: ثاني أكسيد الكربون والميثان من الفضاء في 144 تحليلًا بستة أقسام تسأل هل يرتفع التركيز فوق مصر أسرع من المتوسط؟ وأين تتركّز البؤر؟",
+    "descEn": "ESA CCI: CO2 and methane seen from space in 144 analyses across six sections, asking whether concentrations over Egypt rise faster than the global mean and where the hotspots sit.",
+    "group": "data"
+  },
+  {
     "repo": "europeana",
     "url": "https://github.com/younus-ms/europeana",
     "language": "HTML",
@@ -457,6 +525,23 @@
     "nameEn": "FAOSTAT — Egypt, food and farming",
     "descAr": "فاوستات: 39 مؤشرًا زراعيًا وغذائيًا لمصر وتسع دول، و105 تحليلًا تسأل: هل يكفي إنتاج القمح؟ وأين ذهبت المساحة المزروعة؟",
     "descEn": "FAOSTAT: 39 farm and food series for Egypt and nine comparators, 105 analyses on whether wheat output keeps up and where the harvested area went.",
+    "group": "data"
+  },
+  {
+    "repo": "google-earth-engine-data-catalog",
+    "url": "https://github.com/younus-ms/google-earth-engine-data-catalog",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "كتالوج بيانات الأرض",
+    "nameEn": "Google Earth Engine data catalog",
+    "descAr": "Earth Engine: 152 تحليلًا عن كتالوج البيانات تسأل أي المجموعات تغطي مصر؟ وكم منها بترخيص مفتوح؟",
+    "descEn": "Google Earth Engine: 152 analyses of the data catalogue asking which collections cover Egypt and how many of them carry an open licence.",
     "group": "data"
   },
   {
@@ -645,6 +730,17 @@
     "descAr": "مِشي — تطبيق أندرويد لتحليل المشية بالكاميرا: يقرأ هيكل الجسم ونقاطه عبر ML Kit Pose، ومحرّك مشية يحسب الزوايا والإيقاع ويرسم التقرير. كود المصدر كامل بلغة جافا.",
     "descEn": "Mishi — an Android app that reads gait from the camera: body landmarks through ML Kit Pose, and a gait engine that computes angles and cadence and draws the report. Full Java source.",
     "group": "apps"
+  },
+  {
+    "repo": "mobility-database-gtfs",
+    "url": "https://github.com/younus-ms/mobility-database-gtfs",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "قاعدة بيانات النقل",
+    "nameEn": "Mobility Database GTFS",
+    "descAr": "Mobility Database: 8,206 تغذية نقل عام و104 تحليلات في 11 قسمًا تسأل أي المدن تنشر مواعيدها فعلًا؟ وأي المشغّلين بلا ترخيص؟",
+    "descEn": "Mobility Database: 8,206 public-transport feeds and 104 analyses in eleven sections asking which cities actually publish timetables and which operators state no licence.",
+    "group": "data"
   },
   {
     "repo": "moore-law-lab",
@@ -893,6 +989,39 @@
     "group": "apps"
   },
   {
+    "repo": "qatar-digital-library",
+    "url": "https://github.com/younus-ms/qatar-digital-library",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "المكتبة الرقمية القطرية",
+    "nameEn": "Qatar Digital Library",
+    "descAr": "المكتبة الرقمية القطرية: 2.43 مليون صفحة و22,872 سجلًا وصفيًا، و106 تحليلات في 12 قسمًا تسأل أي اللغات تغطي؟ وكم صفحة بلا رخصة واضحة؟",
+    "descEn": "Qatar Digital Library: 2.43 million pages and 22,872 catalogue records, 106 analyses in twelve sections asking which languages dominate and how many pages carry no clear licence.",
+    "group": "data"
+  },
+  {
+    "repo": "qnl-arabic-ocr-corpus",
+    "url": "https://github.com/younus-ms/qnl-arabic-ocr-corpus",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "المكتبة القطرية — النصوص العربية",
+    "nameEn": "QNL Arabic OCR corpus",
+    "descAr": "مكتبة قطر الوطنية: مجموعة النصوص العربية الممسوحة في 104 تحليلات باثني عشر قسمًا تسأل أي العصور أكثر؟ وما جودة النص المستخرج؟",
+    "descEn": "Qatar National Library: the Arabic OCR corpus in 104 analyses across twelve sections asking which periods dominate and what the extracted text quality looks like.",
+    "group": "data"
+  },
+  {
+    "repo": "re3data-research-data-repository-registry",
+    "url": "https://github.com/younus-ms/re3data-research-data-repository-registry",
+    "language": "HTML",
+    "topics": [],
+    "nameAr": "سجل مستودعات البحث",
+    "nameEn": "re3data research data repository registry",
+    "descAr": "re3data: 104 تحليلات في ستة أقسام لسجل مستودعات البحث تسأل أي المستودعات تمنح تراخيص واضحة؟ وأي البلدان تتصدر؟",
+    "descEn": "re3data: 104 analyses in six sections over the research repository registry, asking which repositories grant clear licences and which countries lead the count.",
+    "group": "data"
+  },
+  {
     "repo": "remote-support",
     "url": "https://github.com/younus-ms/remote-support",
     "language": "JavaScript",
@@ -1057,6 +1186,23 @@
     "nameEn": "Conflict Record — UCDP data",
     "descAr": "UCDP إصدار 26.1: ستة ملفات رسمية من 1946 إلى 2025 لمصر و11 دولة، ومئة تحليل تسأل: هل تراجع العنف المنظّم؟ وأين يتركّز؟",
     "descEn": "UCDP release 26.1: six official files from 1946 to 2025 for Egypt and eleven neighbours, with 100 analyses asking whether organised violence declined and where it concentrates.",
+    "group": "data"
+  },
+  {
+    "repo": "un-population-division-data-portal-api",
+    "url": "https://github.com/younus-ms/un-population-division-data-portal-api",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "سكان الأمم المتحدة: مصر والعالم",
+    "nameEn": "UN Population Division data portal",
+    "descAr": "سكان الأمم المتحدة: 160 تحليلًا مرقّمًا من بوابة الشعبة تسأل هل يتوقف النمو قبل 2100؟ وأين يختلف التوقع عن الإسقاط؟",
+    "descEn": "UN Population Division: 160 numbered analyses from the Data Portal asking whether growth stops before 2100 and where the projection parts company with the estimate.",
     "group": "data"
   },
   {

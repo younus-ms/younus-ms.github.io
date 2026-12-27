@@ -52,6 +52,16 @@ const OVERRIDES = {
   'dive-sub-lab': { nameEn: 'Diving and Submarine Lab' },
   'h01-brain-cube': { nameAr: 'مكعب المليمتر', nameEn: 'H01 brain cube' },
   'mishi-android': { nameAr: 'مِشي — تطبيق أندرويد', nameEn: 'Mishi Android app' },
+  'copernicus-global-climate-change-indicators': { nameEn: 'Copernicus climate change indicators' },
+  'dataversenl-dataset-inventory': { nameEn: 'DataverseNL dataset inventory' },
+  'dryad-7t-ex-vivo-brain-mri-dataset': { nameEn: 'Dryad 7T ex vivo brain MRI' },
+  'esa-cci-greenhouse-gases-co2-and-ch4': { nameEn: 'ESA CCI greenhouse gases: CO2 and CH4' },
+  'google-earth-engine-data-catalog': { nameEn: 'Google Earth Engine data catalog' },
+  'mobility-database-gtfs': { nameEn: 'Mobility Database GTFS' },
+  'qatar-digital-library': { nameEn: 'Qatar Digital Library' },
+  'qnl-arabic-ocr-corpus': { nameEn: 'QNL Arabic OCR corpus' },
+  're3data-research-data-repository-registry': { nameEn: 're3data research data repository registry' },
+  'un-population-division-data-portal-api': { nameEn: 'UN Population Division data portal' },
   'camelbert-arabic-nlp-models': { nameAr: 'نماذج كامل للعربية', nameEn: 'CAMeLBERT Arabic NLP models' },
   'masader-arabic-nlp-catalogue': { nameAr: 'كتالوج مسادر', nameEn: 'Masader Arabic NLP catalogue' },
   'egypt-education-world-bank-api-and-unesco-uis-sdg-4': { nameAr: 'مؤشرات تعليم مصر', nameEn: 'Egypt education indicators' },
@@ -303,7 +313,9 @@ function describe(repo, md, overrides) {
  * that they belong with the open data analyses. */
 const DATA_NAME_HINTS = /(open-data|open-transit|openstreetmap|-data$|-data-|dataset|catalogue|catalog|indicators|atlas|smithsonian|masader|camelbert|amis-|world-bank|unesco|unicef|faostat|zenodo|europeana|ucdp|ember-|nasa-|natural-earth|sportsr)/i;
 
-function groupOf(repo, overrides) {
+const ANALYSES = /\d[\d,.]*\s*(?:تحليل|تحليلات|تحليلًا)|\b\d+\s+analyses?\b/i;
+
+function groupOf(repo, overrides, desc = { ar: '', en: '' }) {
   if (overrides.group) return overrides.group;
   const t = new Set((repo.topics || []).map((x) => x.toLowerCase()));
   if (t.has('documentation') || t.has('product-plan') || t.has('dataset') || t.has('data-processing')) return 'other';
@@ -311,6 +323,9 @@ function groupOf(repo, overrides) {
   if (t.has('reader') && t.has('arabic')) return 'books';
   if (t.has('open-data') || t.has('data-analysis') || t.has('interactive-map')) return 'data';
   if (DATA_NAME_HINTS.test(repo.name)) return 'data';
+  /* The open data apps all say how many analyses they carry; the labs count
+   * stations instead, so this separates the two families when topics are absent. */
+  if (ANALYSES.test(`${desc.ar} ${desc.en}`)) return 'data';
   return 'apps';
 }
 
@@ -604,7 +619,7 @@ for (const repo of repos) {
     nameEn: names.en,
     descAr: desc.ar,
     descEn: desc.en,
-    group: groupOf(repo, ov),
+    group: groupOf(repo, ov, desc),
   });
   process.stdout.write('.');
 }
