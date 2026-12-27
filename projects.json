@@ -249,6 +249,24 @@
     "group": "data"
   },
   {
+    "repo": "barec-shared-task-2026",
+    "url": "https://github.com/younus-ms/barec-shared-task-2026",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "bareconductive",
+      "data-analysis",
+      "english",
+      "offline-app",
+      "open-data"
+    ],
+    "nameAr": "بارك المسابقة ٢٠٢٦ — مستوى المستند",
+    "nameEn": "BAREC Shared Task 2026",
+    "descAr": "قرائية المستندات العربية (بارك ٢٠٢٦): 113 تحليلًا لمجموعة المسابقة تسأل أي المستويات أصعب؟ وكيف يتوزع التصنيف على الوثائق؟",
+    "descEn": "BAREC Shared Task 2026: 113 analyses of the document readability corpus asking which levels are hardest and how the labels spread across documents.",
+    "group": "data"
+  },
+  {
     "repo": "barec-x-system-benchmark",
     "url": "https://github.com/younus-ms/barec-x-system-benchmark",
     "language": "HTML",
@@ -405,6 +423,24 @@
     "nameEn": "Common Voice Arabic Speech Dataset",
     "descAr": "Common Voice العربية: تسجيلات متطوعين في 100 تحليل باثني عشر قسمًا تسأل كم ساعة عربية فعلًا؟ وأي اللهجات أقل تسجيلًا؟",
     "descEn": "Common Voice Arabic: volunteer recordings in 100 analyses across twelve sections asking how many verified Arabic hours exist and which dialects are least recorded.",
+    "group": "data"
+  },
+  {
+    "repo": "copernicus-climate-catalog",
+    "url": "https://github.com/younus-ms/copernicus-climate-catalog",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "copernicus",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "فهرس مجموعات بيانات المناخ من كوبرنيكوس",
+    "nameEn": "Copernicus Climate Catalog",
+    "descAr": "فهرس مجموعات المناخ (كوبرنيكوس): 148 مجموعة و106 تحليلات تسأل أي المجموعات أطول سجلًا؟ وكم مجموعة تسمّي ترخيصها «أخرى»؟",
+    "descEn": "The Copernicus climate datasets catalogue: 148 collections and 106 analyses asking which run longest and how many label their licence only as other.",
     "group": "data"
   },
   {
@@ -1040,6 +1076,24 @@
     "group": "data"
   },
   {
+    "repo": "gtfs-data-sharing",
+    "url": "https://github.com/younus-ms/gtfs-data-sharing",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "gtfs",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "مشاركة بيانات GTFS",
+    "nameEn": "GTFS Data Sharing",
+    "descAr": "مشاركة بيانات GTFS: 27 مدخلًا و3,794 تغذية مقيسة في 29 عمودًا تسأل كم تغذية ما زالت حيّة؟ وكم واحدة بلا ترخيص مذكور؟",
+    "descEn": "GTFS data sharing: 27 catalogue entries and 3,794 measured feeds across 29 columns asking how many are still live and how many name no licence at all.",
+    "group": "data"
+  },
+  {
     "repo": "h01-brain-cube",
     "url": "https://github.com/younus-ms/h01-brain-cube",
     "language": "HTML",
@@ -1385,6 +1439,24 @@
     "group": "data"
   },
   {
+    "repo": "nasa-climate-data-resources",
+    "url": "https://github.com/younus-ms/nasa-climate-data-resources",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "nasa",
+      "offline-ap",
+      "open-data"
+    ],
+    "nameAr": "موارد المناخ من ناسا",
+    "nameEn": "43 — NASA climate data resources",
+    "descAr": "موارد المناخ من ناسا: 107 تحليلات لسلسلة GISTEMP وغيرها تسأل كم ارتفعت الحرارة فعلًا؟ وأي السجلات تتفق وأيها ينفرد؟",
+    "descEn": "NASA climate data resources: 107 analyses of the GISTEMP series and its neighbours asking how much the temperature actually rose and which records agree or stand alone.",
+    "group": "data"
+  },
+  {
     "repo": "nasa-earthdata-catalogue-atlas",
     "url": "https://github.com/younus-ms/nasa-earthdata-catalogue-atlas",
     "language": "HTML",
@@ -1508,6 +1580,24 @@
     "group": "apps"
   },
   {
+    "repo": "olympic-basketball-results-books-rio-2016-and-tokyo-2020",
+    "url": "https://github.com/younus-ms/olympic-basketball-results-books-rio-2016-and-tokyo-2020",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "englis",
+      "offline-app",
+      "olympics",
+      "open-data"
+    ],
+    "nameAr": "كرة السلة الأولمبية",
+    "nameEn": "Olympic Basketball Results Books Rio 2016 and Tokyo 2020",
+    "descAr": "كرة السلة الأولمبية من كتابَي النتائج الرسميين (ريو ٢٠١٦ وطوكيو ٢٠٢٠): 128 مباراة و3,072 خط لاعب و147 تحليلًا تسأل أي المنتخبات تحسّنت؟ وهل يطابق الكتاب أطلس FIBA؟",
+    "descEn": "Olympic basketball from the two official results books: 128 games, 3,072 player lines and 147 analyses asking which teams improved and whether the books match the FIBA atlas.",
+    "group": "data"
+  },
+  {
     "repo": "olympic-results-and-medal-records",
     "url": "https://github.com/younus-ms/olympic-results-and-medal-records",
     "language": "JavaScript",
@@ -1593,6 +1683,24 @@
     "nameEn": "OpenStreetMap Egypt extract",
     "descAr": "مستخرج OpenStreetMap لمصر: 21.5 مليون نقطة و2.4 مليون خط، و102 تحليل في 9 أقسام تسأل أين تتكدس الطرق والمباني؟ وأي المحافظات أكثر نقاط اهتمام؟",
     "descEn": "The OpenStreetMap Egypt extract: 21.5 million nodes and 2.4 million ways, 102 analyses in nine sections asking where roads and buildings cluster and which governorates hold the most points of interest.",
+    "group": "data"
+  },
+  {
+    "repo": "osm-download-guide",
+    "url": "https://github.com/younus-ms/osm-download-guide",
+    "language": "Python",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data",
+      "openstreetmap"
+    ],
+    "nameAr": "دليل تنزيل خرائط الشارع المفتوح",
+    "nameEn": "Osm Download Guide",
+    "descAr": "دليل تنزيل OpenStreetMap: 554 منطقة مقيسة و100 تحليل تسأل أي المناطق تُحدَّث أكثر؟ وأين لا يوجد مستخرج أصلًا؟",
+    "descEn": "The OpenStreetMap download guide: 554 measured extracts and 100 analyses asking which regions refresh most often and where no extract exists at all.",
     "group": "data"
   },
   {
@@ -1936,6 +2044,24 @@
     "nameEn": "Conflict Record — UCDP data",
     "descAr": "UCDP إصدار 26.1: ستة ملفات رسمية من 1946 إلى 2025 لمصر و11 دولة، ومئة تحليل تسأل: هل تراجع العنف المنظّم؟ وأين يتركّز؟",
     "descEn": "UCDP release 26.1: six official files from 1946 to 2025 for Egypt and eleven neighbours, with 100 analyses asking whether organised violence declined and where it concentrates.",
+    "group": "data"
+  },
+  {
+    "repo": "ucdp-conflict-encyclopedia",
+    "url": "https://github.com/younus-ms/ucdp-conflict-encyclopedia",
+    "language": "HTML",
+    "topics": [
+      "arabic",
+      "data-analysis",
+      "english",
+      "offline-ap",
+      "open-data",
+      "ucdp"
+    ],
+    "nameAr": "موسوعة النزاعات UCDP",
+    "nameEn": "71 — UCDP Conflict Encyclopedia",
+    "descAr": "موسوعة النزاعات UCDP: 137 تحليلًا لسجل النزاعات وأطرافها تسأل أي الصراعات استمرت أطول؟ وأين يتكرر الطرف نفسه عبر العقود؟",
+    "descEn": "The UCDP Conflict Encyclopedia: 137 analyses of the conflict register and its actors asking which conflicts lasted longest and where the same party recurs across decades.",
     "group": "data"
   },
   {
