@@ -18,23 +18,6 @@
     "group": "apps"
   },
   {
-    "repo": "acled-conflict-data",
-    "url": "https://github.com/younus-ms/acled-conflict-data",
-    "language": "Python",
-    "topics": [
-      "arabic",
-      "data-analysis",
-      "english",
-      "offline-app",
-      "open-data"
-    ],
-    "nameAr": "بيانات النزاع (ACLED)",
-    "nameEn": "ACLED Conflict Data",
-    "descAr": "ACLED: العنف السياسي والاحتجاج في مصر و15 دولة مجاورة، و106 تحليل تسأل أين تراجع العنف؟ وهل يتفق الملف الوطني مع المحافظات؟",
-    "descEn": "ACLED: political violence and protest across Egypt and fifteen neighbours, 106 analyses asking where violence fell and whether the national file agrees with the governorate one.",
-    "group": "data"
-  },
-  {
     "repo": "africa-atlas",
     "url": "https://github.com/younus-ms/africa-atlas",
     "language": "JavaScript",
@@ -1041,24 +1024,6 @@
     "group": "data"
   },
   {
-    "repo": "gdelt-global-event-files",
-    "url": "https://github.com/younus-ms/gdelt-global-event-files",
-    "language": "JavaScript",
-    "topics": [
-      "arabic",
-      "data-analysis",
-      "englis",
-      "gdelt",
-      "offline-app",
-      "open-data"
-    ],
-    "nameAr": "أحداث العالم (GDELT)",
-    "nameEn": "GDELT Global Event Files",
-    "descAr": "GDELT: ملفات الأحداث اليومية في 101 تحليل تسأل كيف تغيّر حجم التغطية؟ وأي الأحداث تُضخَّم إعلاميًا؟",
-    "descEn": "GDELT daily event files in 101 analyses asking how coverage volume shifted and which events the media amplified beyond their weight.",
-    "group": "data"
-  },
-  {
     "repo": "google-earth-engine-data-catalog",
     "url": "https://github.com/younus-ms/google-earth-engine-data-catalog",
     "language": "Python",
@@ -1494,7 +1459,21 @@
     "repo": "nasa-nex-gddp-egypt-climate-projections",
     "url": "https://github.com/younus-ms/nasa-nex-gddp-egypt-climate-projections",
     "language": "HTML",
-    "topics": [],
+    "topics": [
+      "arabic",
+      "climate",
+      "climate-data",
+      "climate-projections",
+      "cmip6",
+      "data-analysis",
+      "egypt",
+      "english",
+      "nasa",
+      "nex-gddp",
+      "offline-app",
+      "open-data",
+      "python"
+    ],
     "nameAr": "توقعات المناخ الإقليمية لمصر والجيران",
     "nameEn": "NASA NEX-GDDP-CMIP6 v2.0",
     "descAr": "NASA NEX-GDDP: توقعات مناخية إقليمية لمصر والجيران حتى 2100، 118 تحليلاً وتطبيق واحد يعمل بلا إنترنت",
@@ -2041,41 +2020,6 @@
     "group": "data"
   },
   {
-    "repo": "ucdp-conflict-data",
-    "url": "https://github.com/younus-ms/ucdp-conflict-data",
-    "language": "HTML",
-    "topics": [
-      "arabic",
-      "data-analysis",
-      "english",
-      "offline-app",
-      "open-data"
-    ],
-    "nameAr": "سجل النزاع — بيانات UCDP",
-    "nameEn": "Conflict Record — UCDP data",
-    "descAr": "UCDP إصدار 26.1: ستة ملفات رسمية من 1946 إلى 2025 لمصر و11 دولة، ومئة تحليل تسأل: هل تراجع العنف المنظّم؟ وأين يتركّز؟",
-    "descEn": "UCDP release 26.1: six official files from 1946 to 2025 for Egypt and eleven neighbours, with 100 analyses asking whether organised violence declined and where it concentrates.",
-    "group": "data"
-  },
-  {
-    "repo": "ucdp-conflict-encyclopedia",
-    "url": "https://github.com/younus-ms/ucdp-conflict-encyclopedia",
-    "language": "HTML",
-    "topics": [
-      "arabic",
-      "data-analysis",
-      "english",
-      "offline-ap",
-      "open-data",
-      "ucdp"
-    ],
-    "nameAr": "موسوعة النزاعات UCDP",
-    "nameEn": "71 — UCDP Conflict Encyclopedia",
-    "descAr": "موسوعة النزاعات UCDP: 137 تحليلًا لسجل النزاعات وأطرافها تسأل أي الصراعات استمرت أطول؟ وأين يتكرر الطرف نفسه عبر العقود؟",
-    "descEn": "The UCDP Conflict Encyclopedia: 137 analyses of the conflict register and its actors asking which conflicts lasted longest and where the same party recurs across decades.",
-    "group": "data"
-  },
-  {
     "repo": "un-population-census-datasets",
     "url": "https://github.com/younus-ms/un-population-census-datasets",
     "language": "Python",
@@ -2160,24 +2104,6 @@
     "nameEn": "UNICEF open data",
     "descAr": "يونيسف: 26 مؤشرًا عن الأطفال والنساء لمصر وخمس دول، و58 تحليلًا تسأل: هل تراجع موت الأطفال؟ وهل وصل التطعيم إلى الجميع؟",
     "descEn": "UNICEF: 26 child and maternal indicators for Egypt and five comparators, 58 analyses on whether child mortality fell and whether immunisation reached everyone.",
-    "group": "data"
-  },
-  {
-    "repo": "unodc-data",
-    "url": "https://github.com/younus-ms/unodc-data",
-    "language": "JavaScript",
-    "topics": [
-      "arabic",
-      "data-analysis",
-      "englis",
-      "offline-ap",
-      "open-data",
-      "unodc"
-    ],
-    "nameAr": "الجريمة والعدالة في مصر",
-    "nameEn": "UNODC Data",
-    "descAr": "مكتب الأمم المتحدة للمخدرات والجريمة: 103 تحليلات تسأل أي الجرائم تُبلَّغ أكثر؟ وأين تنقص التغطية إقليميًا؟",
-    "descEn": "UNODC crime and drug data: 103 analyses asking which offences get reported most and where regional coverage is thinnest.",
     "group": "data"
   },
   {
