@@ -129,7 +129,7 @@ footer a:hover{text-decoration:underline}
       <p class="about ar-only">هذه الصفحة فهرس مشاريعي على GitHub. كل مشروع منشور بكوده كاملًا، لا ملفات مضغوطة: افتح أي مشروع، اقرأ الكود، أو شغّله عندك.</p>
       <p class="about en-only">This page indexes my projects on GitHub. Every project is published as its full source, not an archive: open one, read the code, or run it yourself.</p>
       <p class="meta">
-        <span class="ar-only">١٣٥ مشروعًا · </span><span class="en-only">135 projects · </span>
+        <span class="ar-only">١٣٦ مشروعًا · </span><span class="en-only">136 projects · </span>
         <a href="https://github.com/younus-ms" target="_blank" rel="noopener">github.com/younus-ms</a>
       </p>
     </div>
@@ -142,7 +142,7 @@ footer a:hover{text-decoration:underline}
 
 <nav class="jump" aria-label="Sections / الأقسام">
   <div class="wrap">
-        <a href="#data"><span class="ar-only">تطبيقات تحليل البيانات المفتوحة</span><span class="en-only">Open data analysis apps</span> <span class="nav-count"><span class="ar-only">٨٦</span><span class="en-only">86</span></span></a>
+        <a href="#data"><span class="ar-only">تطبيقات تحليل البيانات المفتوحة</span><span class="en-only">Open data analysis apps</span> <span class="nav-count"><span class="ar-only">٨٧</span><span class="en-only">87</span></span></a>
         <a href="#apps"><span class="ar-only">تطبيقاتي وأدوات المحاكاة</span><span class="en-only">My applications and simulators</span> <span class="nav-count"><span class="ar-only">٤٤</span><span class="en-only">44</span></span></a>
         <a href="#books"><span class="ar-only">الكتب</span><span class="en-only">The books</span> <span class="nav-count"><span class="ar-only">٣</span><span class="en-only">3</span></span></a>
         <a href="#other"><span class="ar-only">أشياء أخرى</span><span class="en-only">Anything else</span> <span class="nav-count"><span class="ar-only">٢</span><span class="en-only">2</span></span></a>
@@ -154,7 +154,7 @@ footer a:hover{text-decoration:underline}
     <section id="data" class="group" aria-labelledby="data-h">
       <div class="group-head">
         <h2 id="data-h"><span class="ar-only">تطبيقات تحليل البيانات المفتوحة</span><span class="en-only">Open data analysis apps</span></h2>
-        <span class="count"><span class="ar-only">٨٦</span><span class="en-only">86</span></span>
+        <span class="count"><span class="ar-only">٨٧</span><span class="en-only">87</span></span>
       </div>
       <p class="blurb"><span class="ar-only">تطبيقات تحلّل بيانات رسمية مفتوحة: كل رقم فيها معاد حسابه من الملفات الأصلية، وكل تحليل يطرح سؤالًا ويجيب عنه.</span><span class="en-only">Apps that analyse official open data: every number is recomputed from the original files, and every analysis asks a question and answers it.</span></p>
       <div class="grid">
@@ -1179,6 +1179,24 @@ footer a:hover{text-decoration:underline}
         <div class="card-foot">
           <span class="badge">Python</span>
           <a class="repo" href="https://github.com/younus-ms/nasa-gibs-imagery-atlas" target="_blank" rel="noopener">
+            <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="mono" aria-hidden="true" style="--hue:278">ت</span>
+          <h3 class="name">
+            <a href="https://github.com/younus-ms/nasa-nex-gddp-egypt-climate-projections"><span class="n-ar">توقعات المناخ الإقليمية لمصر والجيران</span><span class="n-en">NASA NEX-GDDP-CMIP6 v2.0</span></a>
+          </h3>
+        </div>
+        <p class="desc ar-only">NASA NEX-GDDP: توقعات مناخية إقليمية لمصر والجيران حتى 2100، 118 تحليلاً وتطبيق واحد يعمل بلا إنترنت</p>
+        <p class="desc en-only">NASA NEX-GDDP: regional climate projections for Egypt and its neighbours to 2100, 118 analyses and one fully offline app.</p>
+        
+        <div class="card-foot">
+          <span class="badge">HTML</span>
+          <a class="repo" href="https://github.com/younus-ms/nasa-nex-gddp-egypt-climate-projections" target="_blank" rel="noopener">
             <span class="ar-only">المستودع على GitHub</span><span class="en-only">Repository on GitHub</span><span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -2642,6 +2660,7 @@ footer a:hover{text-decoration:underline}
     }
   }
   var btns=document.querySelectorAll('[data-set-lang]');
+  apply(root.getAttribute('data-lang') || 'ar');
   for(var i=0;i<btns.length;i++){
     btns[i].addEventListener('click',function(){
       var l=this.getAttribute('data-set-lang');
