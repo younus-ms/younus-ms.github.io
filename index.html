@@ -52,7 +52,7 @@ h1 .n-alt{font-weight:500;font-size:.62em;color:var(--muted);margin-inline-start
 @media (prefers-color-scheme: dark){ .lang-switch button[aria-pressed="true"]{color:#08201d} }
 
 nav.jump{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+nav.jump .wrap{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
 nav.jump .wrap::-webkit-scrollbar{display:none}
 nav.jump a{
   flex:0 0 auto;text-decoration:none;font-size:.9rem;color:var(--muted);
@@ -116,7 +116,54 @@ footer a:hover{text-decoration:underline}
   .grid{grid-template-columns:1fr}
   .card{padding:16px}
 }
+
+/* screenshots, featured strip, search */
+.shot{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;
+  border-radius:10px;border:1px solid var(--line);background:var(--chip);margin:0 0 12px;
+  transition:transform .18s ease}
+.card:hover .shot{transform:translateY(-1px)}
+.shot.ph{display:grid;place-items:center;background:hsl(var(--hue) 40% 94%);border-style:dashed}
+.shot.ph span{font-size:2rem;font-weight:700;color:hsl(var(--hue) 40% 42%)}
+.feat{max-width:1180px;margin:6px auto 0;padding:26px 20px 4px}
+.feat h2{font-size:1.12rem;margin:0 0 4px}
+.feat-sub{color:var(--muted);font-size:.92rem;margin:0 0 16px}
+.feat-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.feat-card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:inherit;
+  transition:transform .15s ease,border-color .15s ease}
+.feat-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.feat-card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;display:block;background:var(--chip)}
+.feat-body{padding:12px 14px 14px}
+.feat-body strong{display:block;font-size:1rem;line-height:1.35}
+.feat-body .alt{display:block;color:var(--muted);font-size:.82rem;margin-top:2px}
+.feat-body p{margin:6px 0 0;font-size:.86rem;color:var(--muted);line-height:1.5;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.searchbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:2px 0 8px;flex:1 0 100%;order:-1}
+.searchbar input{flex:1 1 260px;min-width:200px;padding:10px 14px;border-radius:999px;border:1px solid var(--line);
+  background:var(--panel);color:var(--ink);font:inherit;font-size:.95rem}
+.searchbar input:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+.searchbar .hits{color:var(--muted);font-size:.85rem}
+.no-results{display:none;color:var(--muted);padding:26px 4px;font-size:.95rem}
+.no-results.on{display:block}
+@media (prefers-color-scheme: dark){
+  .shot.ph{background:hsl(var(--hue) 22% 20%)}
+  .shot.ph span{color:hsl(var(--hue) 45% 72%)}
+}
+@media (max-width:520px){
+  .feat{padding:18px 14px 0}
+  .feat-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .feat-body{padding:9px 10px 11px}
+  .feat-body p{display:none}
+  .feat-body strong{font-size:.88rem}
+}
+
 </style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="محمد سالم — المشاريع · Mohamed Salem — Projects">
+<meta property="og:description" content="131 مشروعًا على GitHub: تطبيقات تحليل بيانات مفتوحة، وأدوات محاكاة، وكتب عربية تعمل دون إنترنت. 131 projects, full source, Arabic and English.">
+<meta property="og:url" content="https://younus-ms.github.io/">
+<meta property="og:image" content="https://raw.githubusercontent.com/younus-ms/agent-office/main/docs/screenshots/02-office.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <header class="hero">
@@ -140,8 +187,69 @@ footer a:hover{text-decoration:underline}
   </div>
 </header>
 
+<section class="feat" aria-labelledby="feat-h">
+  <h2 id="feat-h"><span class="ar-only">ابدأ من هنا</span><span class="en-only">Start here</span></h2>
+  <p class="feat-sub"><span class="ar-only">ستة مشاريع تشرح الباقي: كل واحدة تعمل دون إنترنت، بكودها الكامل.</span><span class="en-only">Six projects that explain the rest: each runs offline, with its full source.</span></p>
+  <div class="feat-grid">
+      <a class="feat-card" href="https://github.com/younus-ms/agent-office">
+        <img src="https://raw.githubusercontent.com/younus-ms/agent-office/main/docs/screenshots/02-office.png" alt="مكتب الوكلاء" loading="lazy" decoding="async">
+        <div class="feat-body">
+          <strong><span class="ar-only">مكتب الوكلاء</span><span class="en-only">Agent Office</span></strong>
+          <span class="alt"><span class="ar-only">Agent Office</span><span class="en-only">مكتب الوكلاء</span></span>
+          <p><span class="ar-only">مكتب وكلاء ذكاء اصطناعي محلي: أدوار ومهام ومحركات ومتابعة.</span><span class="en-only">A local office of AI agents: roles, tasks, engines and oversight.</span></p>
+        </div>
+      </a>
+      <a class="feat-card" href="https://github.com/younus-ms/younis-ai">
+        <img src="https://raw.githubusercontent.com/younus-ms/younis-ai/main/docs/screenshots/01-home.png" alt="يونس AI" loading="lazy" decoding="async">
+        <div class="feat-body">
+          <strong><span class="ar-only">يونس AI</span><span class="en-only">Younis AI</span></strong>
+          <span class="alt"><span class="ar-only">Younis AI</span><span class="en-only">يونس AI</span></span>
+          <p><span class="ar-only">مساعد عربي لمتلازمة داون: بوتات موضوعية بمصادر، وسجل حالات.</span><span class="en-only">An Arabic assistant for Down syndrome: topic bots with sources, and a case registry.</span></p>
+        </div>
+      </a>
+      <a class="feat-card" href="https://github.com/younus-ms/mishi">
+        <img src="https://raw.githubusercontent.com/younus-ms/mishi/main/screenshots/home.png" alt="مِشية" loading="lazy" decoding="async">
+        <div class="feat-body">
+          <strong><span class="ar-only">مِشية</span><span class="en-only">Mishi</span></strong>
+          <span class="alt"><span class="ar-only">Mishi</span><span class="en-only">مِشية</span></span>
+          <p><span class="ar-only">تطبيق ويب عربي يحلّل المشي من فيديو هاتف، على الجهاز نفسه. الفيديو لا يُرفع لأي خادم.</span><span class="en-only">Gait analysis from phone video. Arabic PWA that runs fully on the device; no video is uploaded.</span></p>
+        </div>
+      </a>
+      <a class="feat-card" href="https://github.com/younus-ms/mushaf">
+        <img src="https://raw.githubusercontent.com/younus-ms/mushaf/main/docs/screenshots/01-page-fatiha.png" alt="المصحف" loading="lazy" decoding="async">
+        <div class="feat-body">
+          <strong><span class="ar-only">المصحف</span><span class="en-only">Mushaf</span></strong>
+          <span class="alt"><span class="ar-only">Mushaf</span><span class="en-only">المصحف</span></span>
+          <p><span class="ar-only">قارئ مصحف المدينة كامل، ٦٠٤ صفحة و١٥ سطراً، مع التفسير الميسر — يعمل بدون إنترنت.</span><span class="en-only">A complete Madinah-mushaf reader, 604 pages with 15 lines each, with Al-Muyassar tafsir, fully offline.</span></p>
+        </div>
+      </a>
+      <a class="feat-card" href="https://github.com/younus-ms/secure-coding">
+        <img src="https://raw.githubusercontent.com/younus-ms/secure-coding/main/docs/screenshots/01-overview.png" alt="استوديو الكود الآمن" loading="lazy" decoding="async">
+        <div class="feat-body">
+          <strong><span class="ar-only">استوديو الكود الآمن</span><span class="en-only">SecureCode Studio</span></strong>
+          <span class="alt"><span class="ar-only">SecureCode Studio</span><span class="en-only">استوديو الكود الآمن</span></span>
+          <p><span class="ar-only">تمارين عملية في الأمن السيبراني وحماية البيانات، بالعربي والإنجليزي.</span><span class="en-only">Hands-on secure coding and data privacy exercises, in Arabic and English.</span></p>
+        </div>
+      </a>
+      <a class="feat-card" href="https://github.com/younus-ms/minisiem">
+        <img src="https://raw.githubusercontent.com/younus-ms/minisiem/main/docs/screenshots/02-dashboard.png" alt="ميني سيم" loading="lazy" decoding="async">
+        <div class="feat-body">
+          <strong><span class="ar-only">ميني سيم</span><span class="en-only">MiniSIEM</span></strong>
+          <span class="alt"><span class="ar-only">MiniSIEM</span><span class="en-only">ميني سيم</span></span>
+          <p><span class="ar-only">تحليل سجلات وكشف أحداث أمنية بقواعد قابلة للتعديل.</span><span class="en-only">Log analysis and security event detection with editable rules.</span></p>
+        </div>
+      </a>
+  </div>
+</section>
+
+
 <nav class="jump" aria-label="Sections / الأقسام">
   <div class="wrap">
+    <div class="searchbar">
+      <input id="q" type="search" autocomplete="off" placeholder="ابحث في المشاريع…"
+        aria-label="ابحث في المشاريع">
+      <span class="hits" id="hits"></span>
+    </div>
         <a href="#data"><span class="ar-only">تطبيقات تحليل البيانات المفتوحة</span><span class="en-only">Open data analysis apps</span> <span class="nav-count"><span class="ar-only">٨٢</span><span class="en-only">82</span></span></a>
         <a href="#apps"><span class="ar-only">تطبيقاتي وأدوات المحاكاة</span><span class="en-only">My applications and simulators</span> <span class="nav-count"><span class="ar-only">٤٤</span><span class="en-only">44</span></span></a>
         <a href="#books"><span class="ar-only">الكتب</span><span class="en-only">The books</span> <span class="nav-count"><span class="ar-only">٣</span><span class="en-only">3</span></span></a>
@@ -159,6 +267,7 @@ footer a:hover{text-decoration:underline}
       <p class="blurb"><span class="ar-only">تطبيقات تحلّل بيانات رسمية مفتوحة: كل رقم فيها معاد حسابه من الملفات الأصلية، وكل تحليل يطرح سؤالًا ويجيب عنه.</span><span class="en-only">Apps that analyse official open data: every number is recomputed from the original files, and every analysis asks a question and answers it.</span></p>
       <div class="grid">
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/nasa-climate-data-resources/main/screenshot-overview-ar.png" alt="موارد المناخ من ناسا" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:166">م</span>
           <h3 class="name">
@@ -177,6 +286,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/africa-atlas/main/docs/screenshots/01-map.png" alt="أطلس أفريقيا" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:232">أ</span>
           <h3 class="name">
@@ -195,6 +305,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/amis-agricultural-market-data/main/shots/overview-ar.png" alt="أسواق الغذاء والحبوب" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:60">أ</span>
           <h3 class="name">
@@ -213,6 +324,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/arab-development-portal/main/shots/overview-ar.png" alt="بوابة التنمية العربية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:241">ب</span>
           <h3 class="name">
@@ -231,6 +343,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/arab-development-portal-population-indicators/main/shots/en-01-overview.png" alt="مؤشرات السكان" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:312">م</span>
           <h3 class="name">
@@ -249,6 +362,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/barec-10m-arabic-corpus/main/shots/overview-ar.png" alt="BAREC-10M: مدونة عربية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:358">م</span>
           <h3 class="name">
@@ -267,6 +381,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/barec-arabic-readability-corpus/main/shots/01-overview-ar.png" alt="مدونة BAREC العربية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:294">م</span>
           <h3 class="name">
@@ -285,6 +400,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/barec-shared-task-2026/main/screenshot-overview-ar.png" alt="بارك المسابقة ٢٠٢٦ — مستوى المستند" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:262">ب</span>
           <h3 class="name">
@@ -303,6 +419,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/barec-x-system-benchmark/main/screenshots/en-overview.png" alt="مقياس الأنظمة على سلم بارك-إكس" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:40">م</span>
           <h3 class="name">
@@ -321,6 +438,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/cairo-atlas/main/docs/screenshots/01-map.png" alt="أطلس القاهرة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:174">أ</span>
           <h3 class="name">
@@ -339,6 +457,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/camelbert-arabic-nlp-models/main/shots/en-overview.png" alt="نماذج كامل للعربية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:52">ن</span>
           <h3 class="name">
@@ -357,6 +476,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/capmas-central-data-catalog/main/shots/overview-ar.png" alt="كتالوج تعداد مصر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:310">ك</span>
           <h3 class="name">
@@ -375,6 +495,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/cbe-statistics/main/shots/overview-ar.png" alt="البنك المركزي المصري — الإحصاءات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:122">ا</span>
           <h3 class="name">
@@ -393,6 +514,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/common-voice-arabic-speech-dataset/main/shots/overview-ar.png" alt="الأصوات المشتركة العربية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:257">ا</span>
           <h3 class="name">
@@ -411,6 +533,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/copernicus-climate-catalog/main/screenshot-overview-ar.png" alt="فهرس مجموعات بيانات المناخ من كوبرنيكوس" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:89">ف</span>
           <h3 class="name">
@@ -429,6 +552,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/copernicus-global-climate-change-indicators/main/shots/en-01-overview.png" alt="مؤشرات تغير المناخ العالمي" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:79">م</span>
           <h3 class="name">
@@ -447,6 +571,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/dataverse-repository-explorer/main/shots/overview-ar.png" alt="مستكشف داتافيرس" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:80">م</span>
           <h3 class="name">
@@ -465,6 +590,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/dataversenl-dataset-inventory/main/shots/overview-ar.png" alt="جرد مستودع داتافيرس الهولندي" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:315">ج</span>
           <h3 class="name">
@@ -483,6 +609,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/dryad-7t-ex-vivo-brain-mri-dataset/main/shots/01-overview-ar.png" alt="تصوير المخ عالي الدقة (Dryad)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:0">ت</span>
           <h3 class="name">
@@ -501,6 +628,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-2017-population-and-housing-census/main/shots/overview-ar.png" alt="تعداد مصر ٢٠١٧" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:28">ت</span>
           <h3 class="name">
@@ -519,6 +647,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-atlas/main/docs/screenshots/01-map.png" alt="أطلس مصر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:81">أ</span>
           <h3 class="name">
@@ -537,6 +666,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-core-agricultural-data/main/shots/overview-ar.png" alt="بيانات زراعية مصر الأساسية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:28">ب</span>
           <h3 class="name">
@@ -555,6 +685,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-education-world-bank-api-and-unesco-uis-sdg-4/main/screenshot-overview-ar.png" alt="مؤشرات تعليم مصر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:29">م</span>
           <h3 class="name">
@@ -573,6 +704,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-education-indicators-world-bank-via-hdx/main/shots/overview-ar.png" alt="تعليم مصر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:49">ت</span>
           <h3 class="name">
@@ -591,6 +723,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-electricity-transmission-network-esmap/main/shots/overview-ar.png" alt="شبكة نقل الكهرباء المصرية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:292">ش</span>
           <h3 class="name">
@@ -609,6 +742,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-faostat-crops-and-livestock-hdx/main/shots/overview-ar.png" alt="محاصيل وثروة حيوانية مصر (فاوستات)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:274">م</span>
           <h3 class="name">
@@ -627,6 +761,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-food-security-indicators-hdx/main/shots/overview-ar.png" alt="أمن غذائي مصر (HDX)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:51">أ</span>
           <h3 class="name">
@@ -645,6 +780,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-health-indicators-who-via-hdx/main/shots/overview-ar.png" alt="صحة مصر (HDX)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:308">ص</span>
           <h3 class="name">
@@ -663,6 +799,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-idsc-data-dashboards/main/shots/01_overview_ar.png" alt="لوحات مؤشرات مصر (IDSC)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:18">ل</span>
           <h3 class="name">
@@ -681,6 +818,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-ministry-of-electricity-statistics/main/shots/overview-ar.png" alt="إحصاءات وزارة الكهرباء المصرية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:225">إ</span>
           <h3 class="name">
@@ -699,6 +837,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/egypt-unesco-education-indicators-hdx/main/shots/overview-ar.png" alt="تعليم مصر — اليونسكو" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:168">ت</span>
           <h3 class="name">
@@ -717,6 +856,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/eia-international-energy-statistics/main/shots/overview-ar.png" alt="الطاقة في مصر والعالم" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:137">ا</span>
           <h3 class="name">
@@ -735,6 +875,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/ember-electricity/main/shots/01-overview-ar.png" alt="إمبر — كهرباء العالم" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:163">إ</span>
           <h3 class="name">
@@ -753,6 +894,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/energy-institute-statistical-review/main/shots/ar-overview.png" alt="مراجعة الطاقة الإحصائية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:303">م</span>
           <h3 class="name">
@@ -771,6 +913,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/esa-cci-greenhouse-gases-co2-and-ch4/main/shots/overview-ar.png" alt="غازات الدفيئة من الفضاء (ESA CCI)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:346">غ</span>
           <h3 class="name">
@@ -789,6 +932,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/escwa-arab-population-and-housing-censuses/main/shots/01-overview-en.png" alt="تعدادات إسكوا" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:36">ت</span>
           <h3 class="name">
@@ -807,6 +951,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/europeana/main/shots/overview-ar.png" alt="يوروبيانا" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:330">ي</span>
           <h3 class="name">
@@ -825,6 +970,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/fao-giews-food-price-and-early-warning-data/main/shots/en-overview.png" alt="أسعار الغذاء والإنذار المبكر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:239">أ</span>
           <h3 class="name">
@@ -843,6 +989,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/faostat/main/shots/overview-ar.png" alt="فاوستات — مصر والغذاء والزراعة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:64">ف</span>
           <h3 class="name">
@@ -861,6 +1008,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/figshare-research-outputs/main/shots/overview-ar.png" alt="مستودع فيجشير" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:90">م</span>
           <h3 class="name">
@@ -879,6 +1027,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/gastat-saudi-open-data/main/shots/01-overview-ar.png" alt="البيانات المفتوحة السعودية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:357">ا</span>
           <h3 class="name">
@@ -897,6 +1046,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/gbd-results-ihme/main/shots/overview-ar.png" alt="عبء المرض العالمي" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:306">ع</span>
           <h3 class="name">
@@ -915,6 +1065,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/google-earth-engine-data-catalog/main/shots/01-overview-ar.png" alt="كتالوج بيانات الأرض" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:210">ك</span>
           <h3 class="name">
@@ -933,6 +1084,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/gtfs-data-sharing/main/screenshot-overview-ar.png" alt="مشاركة بيانات GTFS" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:124">م</span>
           <h3 class="name">
@@ -951,6 +1103,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/iea-energy-statistics/main/shots/overview-ar.png" alt="وكالة الطاقة الدولية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:192">و</span>
           <h3 class="name">
@@ -969,6 +1122,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/imf-data/main/shots/overview-ar.png" alt="صندوق النقد الدولي: مصر والعالم" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:261">ص</span>
           <h3 class="name">
@@ -987,6 +1141,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/kitab-data-downloads/main/shots/01-overview-ar.png" alt="مشروع كِتاب" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:134">م</span>
           <h3 class="name">
@@ -1005,6 +1160,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/masader-arabic-nlp-catalogue/main/shots/en-overview-b.png" alt="كتالوج مسادر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:147">ك</span>
           <h3 class="name">
@@ -1023,6 +1179,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <div class="shot ph" aria-hidden="true" style="--hue:63"><span>أ</span></div>
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:63">أ</span>
           <h3 class="name">
@@ -1041,6 +1198,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/mobility-database-gtfs/main/shots/overview-ar.png" alt="قاعدة بيانات النقل" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:330">ق</span>
           <h3 class="name">
@@ -1059,6 +1217,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/nasa-ceres-top-of-atmosphere-radiation/main/shots/en-overview.png" alt="توازن الإشعاع الأرضي — ناسا" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:161">ت</span>
           <h3 class="name">
@@ -1077,6 +1236,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/nasa-earthdata-catalogue-atlas/main/dist/screenshots/overview_ar.png" alt="أطلس كتالوج بيانات الأرض (ناسا)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:338">أ</span>
           <h3 class="name">
@@ -1095,6 +1255,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/nasa-gibs-imagery-atlas/main/3857_L6_z6_x35_y24_NDVI_2025-07.png" alt="أطلس صور ناسا للأرض" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:98">أ</span>
           <h3 class="name">
@@ -1113,6 +1274,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/nasa-nex-gddp-egypt-climate-projections/main/screenshots/overview-en.png" alt="توقعات المناخ الإقليمية لمصر والجيران" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:278">ت</span>
           <h3 class="name">
@@ -1131,6 +1293,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/natural-earth-map-data/main/shots/overview-ar.png" alt="بيانات الخرائط الطبيعية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:114">ب</span>
           <h3 class="name">
@@ -1149,6 +1312,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/noaa-open-data-dissemination/main/shots/overview-ar.png" alt="بيانات NOAA المفتوحة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:63">ب</span>
           <h3 class="name">
@@ -1167,6 +1331,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/olympic-basketball-results-books-rio-2016-and-tokyo-2020/main/shots/overview-en.png" alt="كرة السلة الأولمبية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:208">ك</span>
           <h3 class="name">
@@ -1185,6 +1350,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/olympic-results-and-medal-records/main/shots/overview-ar.png" alt="نتائج الألعاب الأولمبية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:307">ن</span>
           <h3 class="name">
@@ -1203,6 +1369,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/open-transit-feed-catalogues/main/shots/overview-full-ar.png" alt="كتالوجات تغذيات النقل المفتوحة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:140">ك</span>
           <h3 class="name">
@@ -1221,6 +1388,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/openaire-research-graph/main/shots/overview-ar.png" alt="أوبن إير — خريطة البحث العلمي" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:36">أ</span>
           <h3 class="name">
@@ -1239,6 +1407,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/openiti-corpus/main/shots/overview-ar.png" alt="المدونة العربية المفتوحة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:33">ا</span>
           <h3 class="name">
@@ -1257,6 +1426,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/openstreetmap-egypt-extract-geofabrik/main/shots/01-overview-ar.png" alt="خرائط الشارع المفتوحة — مصر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:354">خ</span>
           <h3 class="name">
@@ -1275,6 +1445,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/osm-download-guide/main/screenshot-overview-ar.png" alt="دليل تنزيل خرائط الشارع المفتوح" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:67">د</span>
           <h3 class="name">
@@ -1293,6 +1464,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/qatar-digital-library/main/shots/overview-ar.png" alt="المكتبة الرقمية القطرية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:318">ا</span>
           <h3 class="name">
@@ -1311,6 +1483,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/qnl-arabic-ocr-corpus/main/shots/overview-ar.png" alt="المكتبة القطرية — النصوص العربية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:298">ا</span>
           <h3 class="name">
@@ -1329,6 +1502,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/re3data-research-data-repository-registry/main/shots/overview-ar.png" alt="سجل مستودعات البحث" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:340">س</span>
           <h3 class="name">
@@ -1347,6 +1521,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/smithsonian-open-access/main/shots/overview-ar.png" alt="سميثسونيان — المجموعات المفتوحة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:217">س</span>
           <h3 class="name">
@@ -1365,6 +1540,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <div class="shot ph" aria-hidden="true" style="--hue:95"><span>ب</span></div>
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:95">ب</span>
           <h3 class="name">
@@ -1383,6 +1559,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/statsbomb-free-football-data/main/shots/overview-ar.png" alt="بيانات ستاتسبومب المجانية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:149">ب</span>
           <h3 class="name">
@@ -1401,6 +1578,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/team-ball-sports-match-score-dataset/main/shots/01-overview-ar.png" alt="بيانات مباريات الرياضات الجماعية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:309">ب</span>
           <h3 class="name">
@@ -1419,6 +1597,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/uae-bayanat-open-data/main/shots/overview-ar.png" alt="بيانات الإمارات المفتوحة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:350">ب</span>
           <h3 class="name">
@@ -1437,6 +1616,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/un-population-census-datasets/main/shots/overview-ar.png" alt="تعدادات الأمم المتحدة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:215">ت</span>
           <h3 class="name">
@@ -1455,6 +1635,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/un-population-division-data-portal-api/main/shots/en_s1.png" alt="سكان الأمم المتحدة: مصر والعالم" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:112">س</span>
           <h3 class="name">
@@ -1473,6 +1654,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/un-world-population-prospects-2024/main/shots/01-overview-ar.png" alt="توقعات السكان" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:103">ت</span>
           <h3 class="name">
@@ -1491,6 +1673,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/unesco-institute-for-statistics/main/shots/overview-ar.png" alt="تعليم مصر والعالم" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:305">ت</span>
           <h3 class="name">
@@ -1509,6 +1692,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/unicef-open-data/main/shots/overview-ar.png" alt="أطفال مصر والعالم — يونيسف" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:188">أ</span>
           <h3 class="name">
@@ -1527,6 +1711,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <div class="shot ph" aria-hidden="true" style="--hue:251"><span>ب</span></div>
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:251">ب</span>
           <h3 class="name">
@@ -1545,6 +1730,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/who-afro-dataset-catalogue/main/shots/overview-ar.png" alt="كتالوج بيانات الصحة لأفريقيا" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:184">ك</span>
           <h3 class="name">
@@ -1563,6 +1749,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/who-egypt-health-overview/main/shots/en-overview.png" alt="صحة مصر في منظمة الصحة العالمية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:289">ص</span>
           <h3 class="name">
@@ -1581,6 +1768,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/who-health-gho/main/shots/overview-ar.png" alt="صحة مصر والعالم" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:172">ص</span>
           <h3 class="name">
@@ -1599,6 +1787,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/world-bank-development-indicators/main/shots/01-dashboard-ar.png" alt="البنك الدولي — مؤشرات التنمية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:28">ا</span>
           <h3 class="name">
@@ -1617,6 +1806,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/zenodo/main/shots/overview-ar.png" alt="مستودع زينودو" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:55">م</span>
           <h3 class="name">
@@ -1644,6 +1834,7 @@ footer a:hover{text-decoration:underline}
       <p class="blurb"><span class="ar-only">برامج كاملة أبنيها وأستخدمها: وكلاء، أمن، تعليم، صحة، وحسابات، وأدوات محاكاة تعمل دون إنترنت.</span><span class="en-only">Complete programs I build and use: agents, security, education, health, finance and simulators that run offline.</span></p>
       <div class="grid">
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/abacus-lab/main/screenshot-station-01.png" alt="مختبر الأباكوس والعد الذهني" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:281">م</span>
           <h3 class="name">
@@ -1662,6 +1853,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/agent-office/main/docs/screenshots/02-office.png" alt="مكتب الوكلاء" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:292">م</span>
           <h3 class="name">
@@ -1680,6 +1872,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/ai-ml-lab/main/screenshot-linear-regression.png" alt="مختبر الذكاء الاصطناعي وتعلّم الآلة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:332">م</span>
           <h3 class="name">
@@ -1698,6 +1891,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/astronomy-lab/main/docs/img/station-96.png" alt="مختبر الفلك" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:212">م</span>
           <h3 class="name">
@@ -1716,6 +1910,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/nuclear-lab/main/screenshot-linux.png" alt="مختبر الطاقة الذرية والنووية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:254">م</span>
           <h3 class="name">
@@ -1734,6 +1929,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/aviation-lab/main/screenshot.png" alt="مختبر الطيران" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:337">م</span>
           <h3 class="name">
@@ -1752,6 +1948,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/blockchain-crypto-lab/main/docs/img/home.png" alt="مختبر البلوك تشين والعملات الرقمية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:34">م</span>
           <h3 class="name">
@@ -1770,6 +1967,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/calculus-lab/main/screenshot-linux.png" alt="مختبر التفاضل والتكامل" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:218">م</span>
           <h3 class="name">
@@ -1788,6 +1986,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/card-generator/main/docs/screenshots/01-vault-setup.png" alt="مولد كروت الشحن الموحّد (CardGen)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:102">م</span>
           <h3 class="name">
@@ -1806,6 +2005,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/crypto-lab/main/screenshot-linux.png" alt="مختبر التشفير" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:121">م</span>
           <h3 class="name">
@@ -1824,6 +2024,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/cybersecurity-lab/main/screenshot-linux.png" alt="مختبر الأمن السيبراني" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:89">م</span>
           <h3 class="name">
@@ -1842,6 +2043,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/databases-lab/main/screenshot.png" alt="مختبر قواعد البيانات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:24">م</span>
           <h3 class="name">
@@ -1860,6 +2062,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/date-converter/main/docs/screenshots/01-today.png" alt="محوّل التواريخ: هجري • قبطي • ميلادي" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:153">م</span>
           <h3 class="name">
@@ -1878,6 +2081,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/dive-sub-lab/main/screenshot-home.png" alt="مختبر الغطس والغواصات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:247">م</span>
           <h3 class="name">
@@ -1896,6 +2100,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/drone-lab/main/screenshot.png" alt="مختبر الدرونز" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:344">م</span>
           <h3 class="name">
@@ -1914,6 +2119,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/h01-brain-cube/main/screenshots/01-journey-body-ar.png" alt="مكعب المليمتر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:120">م</span>
           <h3 class="name">
@@ -1932,6 +2138,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/hard-ideas-lab/main/screenshot-double-slit.png" alt="مختبر الأفكار الصعبة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:306">م</span>
           <h3 class="name">
@@ -1950,6 +2157,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/higgsfield-video/main/docs/screenshots/01-studio.png" alt="إعلان ستوديو (I3lan Studio)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:6">إ</span>
           <h3 class="name">
@@ -1968,6 +2176,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/invoice-ar/main/docs/screenshots/02-invoices.png" alt="فاتورة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:105">ف</span>
           <h3 class="name">
@@ -1986,6 +2195,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/java-development-lab/main/docs/screenshot.png" alt="مختبر تدريب جافا" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:48">م</span>
           <h3 class="name">
@@ -2004,6 +2214,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/lab-shield-linux/main/docs/images/labhub-ui.png" alt="معمل ودرع لينكس" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:176">م</span>
           <h3 class="name">
@@ -2022,6 +2233,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/maths-lab/main/screenshots/s01-ar.png" alt="مختبر الرياضيات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:259">م</span>
           <h3 class="name">
@@ -2040,6 +2252,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/minisiem/main/docs/screenshots/02-dashboard.png" alt="ميني سيم" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:349">م</span>
           <h3 class="name">
@@ -2058,6 +2271,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/mishi/main/screenshots/home.png" alt="مِشية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:328">م</span>
           <h3 class="name">
@@ -2076,6 +2290,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/mishi-android/main/ci/angle-screen.png" alt="مِشي — تطبيق أندرويد" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:330">م</span>
           <h3 class="name">
@@ -2094,6 +2309,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/moore-law-lab/main/docs/preview-ar.png" alt="معمل قانون مور" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:93">م</span>
           <h3 class="name">
@@ -2112,6 +2328,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/trainer-platform/main/docs/screenshots/01-home.png" alt="مدربي — منصة المدربين" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:51">م</span>
           <h3 class="name">
@@ -2130,6 +2347,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/nazar-vision-app/main/docs/screenshots/01-home-ar-desktop.png" alt="نظر" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:25">ن</span>
           <h3 class="name">
@@ -2148,6 +2366,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/networking-lab/main/screenshot.png" alt="مختبر الشبكات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:124">م</span>
           <h3 class="name">
@@ -2166,6 +2385,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/pdpl-shield/main/docs/screenshots/01-org.png" alt="درع PDPL" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:270">د</span>
           <h3 class="name">
@@ -2184,6 +2404,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/programming-lab/main/docs/preview.png" alt="مختبر البرمجة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:305">م</span>
           <h3 class="name">
@@ -2202,6 +2423,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/protocol-lab/main/screenshot-home.png" alt="مختبر البروتوكولات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:0">م</span>
           <h3 class="name">
@@ -2220,6 +2442,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/ai-competitions-qaraa/main/docs/screenshots/01-reading.png" alt="قراءة (Qaraa)" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:350">ق</span>
           <h3 class="name">
@@ -2238,6 +2461,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/remote-support/main/docs/screenshots/02-tech-console.png" alt="دعم فني عن بُعد" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:264">د</span>
           <h3 class="name">
@@ -2256,6 +2480,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/restaurant-cs/main/docs/screenshots/01-home.png" alt="مساعد طلبات المطاعم" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:336">م</span>
           <h3 class="name">
@@ -2274,6 +2499,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/secure-coding/main/docs/screenshots/01-overview.png" alt="استوديو الكود الآمن" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:120">ا</span>
           <h3 class="name">
@@ -2292,6 +2518,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/statistics-lab/main/screenshot-normal.png" alt="مختبر الإحصائيات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:67">م</span>
           <h3 class="name">
@@ -2310,6 +2537,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/stepway/main/screenshot.png" alt="دليل ستيب واي" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:211">د</span>
           <h3 class="name">
@@ -2328,6 +2556,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/toddler-app/main/docs/screenshots/01-home.png" alt="تطبيق تعليمي للأطفال تحت ثلاث سنوات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:306">ت</span>
           <h3 class="name">
@@ -2346,6 +2575,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/virt-lab/main/shots/index-ar.png" alt="مختبر المحاكاة الافتراضية والحاويات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:21">م</span>
           <h3 class="name">
@@ -2364,6 +2594,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/wireless-satellite-lab/main/screenshot-home.png" alt="مختبر الإشارات اللاسلكية واتصالات الأقمار الصناعية" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:348">م</span>
           <h3 class="name">
@@ -2382,6 +2613,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/younis-ai/main/docs/screenshots/01-home.png" alt="يونس AI" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:236">ي</span>
           <h3 class="name">
@@ -2400,6 +2632,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/younis-ai-agentic-web/main/docs/screenshot-desktop.png" alt="يونس AI" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:325">ي</span>
           <h3 class="name">
@@ -2418,6 +2651,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/ziyara/main/docs/screenshots/02-dashboard.png" alt="زيارة" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:206">ز</span>
           <h3 class="name">
@@ -2445,6 +2679,7 @@ footer a:hover{text-decoration:underline}
       <p class="blurb"><span class="ar-only">قارئات كتب عربية كاملة، تعمل دون إنترنت والنص كما هو دون تغيير.</span><span class="en-only">Readers for complete Arabic books, offline, with the text left unchanged.</span></p>
       <div class="grid">
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/duaa-app/main/docs/screenshots/01-duas.png" alt="تطبيق الأدعية والأسماء الحسنى" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:357">ت</span>
           <h3 class="name">
@@ -2463,6 +2698,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/mushaf/main/docs/screenshots/01-page-fatiha.png" alt="المصحف" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:314">ا</span>
           <h3 class="name">
@@ -2481,6 +2717,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/mushaf-muyassar/main/docs/screenshots/01-reader.png" alt="المصحف الميسّر المجوّد" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:284">ا</span>
           <h3 class="name">
@@ -2508,6 +2745,7 @@ footer a:hover{text-decoration:underline}
       <p class="blurb"><span class="ar-only">مذكرات بحثية وأدوات صغيرة لا تنتمي إلى بقية الأقسام.</span><span class="en-only">Research notes and small tools that fit nowhere else.</span></p>
       <div class="grid">
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/agent-office-plan/main/docs/screenshots/pg-1.png" alt="خطة عمل Agent Office" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:314">خ</span>
           <h3 class="name">
@@ -2526,6 +2764,7 @@ footer a:hover{text-decoration:underline}
       </article>
 
       <article class="card">
+        <img class="shot" src="https://raw.githubusercontent.com/younus-ms/premo/main/docs/screenshots/01-cli-help.png" alt="PreMo — تجهيز بيانات" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="mono" aria-hidden="true" style="--hue:277">ت</span>
           <h3 class="name">
@@ -2580,5 +2819,44 @@ footer a:hover{text-decoration:underline}
   }
 })();
 </script>
+
+<script>
+(function(){
+  var q=document.getElementById('q'), hits=document.getElementById('hits');
+  if(!q) return;
+  var PH={ar:'ابحث في المشاريع…',en:'Search projects…'};
+  var AL={ar:'ابحث في المشاريع',en:'Search projects'};
+  var cards=[].slice.call(document.querySelectorAll('article.card'));
+  var groups=[].slice.call(document.querySelectorAll('section.group'));
+  var empty=document.createElement('p');
+  empty.className='no-results';
+  empty.innerHTML='<span class="ar-only">لا مشروع يطابق هذا البحث.</span><span class="en-only">No project matches that search.</span>';
+  document.querySelector('main').appendChild(empty);
+  function lang(){ return document.documentElement.getAttribute('data-lang')==='en'?'en':'ar'; }
+  function setLang(){ var l=lang(); q.setAttribute('placeholder',PH[l]); q.setAttribute('aria-label',AL[l]); }
+  setLang();
+  new MutationObserver(setLang).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang','lang']});
+  function run(){
+    var s=q.value.trim().toLowerCase(), n=0;
+    cards.forEach(function(c){
+      var hit = !s || c.textContent.toLowerCase().indexOf(s)>-1;
+      c.style.display = hit?'':'none';
+      if(hit) n++;
+    });
+    groups.forEach(function(g){
+      var any=[].slice.call(g.querySelectorAll('article.card')).some(function(c){return c.style.display!=='none';});
+      g.style.display = any?'':'none';
+    });
+    empty.classList.toggle('on', n===0);
+    hits.textContent = s ? (n+' / '+cards.length) : '';
+  }
+  q.addEventListener('input', run);
+  document.addEventListener('keydown', function(e){
+    if(e.key==='/' && document.activeElement!==q){ e.preventDefault(); q.focus(); }
+    if(e.key==='Escape' && document.activeElement===q){ q.value=''; run(); q.blur(); }
+  });
+})();
+</script>
+
 </body>
 </html>
